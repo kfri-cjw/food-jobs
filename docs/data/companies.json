@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29",
+"updated": "2026-11-30",
 "source": "사람인 기업정보",
 "items": {
 "TG9PRlNGak1hV29hU3duVTc4UGFsdz09": {
@@ -12012,6 +12012,92 @@
 "industry": "빵류 제조업",
 "name": "(주)바른식방",
 "checked": "2026-11-29"
+},
+"dEVweitDNHBScGsxSVB0QkphRjhadz09": {
+"type": "중소기업",
+"revenue": "43억 4,130만원",
+"revenue_eok": 43.41,
+"industry": "기타 과실ㆍ채소 가공 및 저장 처리업",
+"name": "동호축산유통",
+"checked": "2026-11-30"
+},
+"dkpaV0xQVllENE80L2U2ZCthTU1odz09": {
+"industry": "외식업·식음료",
+"name": "주식회사베이커리카페더마벨",
+"checked": "2026-11-30"
+},
+"ZFhqVyt5Z3NDM3RHeGlVNWpJVjB3QT09": {
+"employees": 14,
+"employees_src": "국민연금",
+"industry": "뷰티·미용",
+"name": "데자뷰메디스킨 대구점",
+"checked": "2026-11-30"
+},
+"MFRkS0V1blhYdnh5Tmx1TWtpSXhVZz09": {
+"founded": 2020,
+"type": "중소기업",
+"employees": 5,
+"employees_src": "국민연금",
+"industry": "셔츠 및 블라우스 제조업",
+"name": "주식회사 무드리",
+"checked": "2026-11-30"
+},
+"SU1RS0RvVDB6YXhNSVhvL0pib1EwZz09": {
+"founded": 2016,
+"type": "중소기업",
+"employees": 7,
+"employees_src": "국민연금",
+"revenue": "155억 9,312만원",
+"revenue_eok": 155.93,
+"industry": "기타 과실ㆍ채소 가공 및 저장 처리업",
+"name": "네이처뱅크농업회사법인(주)",
+"checked": "2026-11-30"
+},
+"SkN0WVB5TjNlMkZrMlN1VXlTRW5rZz09": {
+"founded": 2012,
+"type": "중소기업",
+"employees": 4,
+"employees_src": "국민연금",
+"revenue": "5억 4,717만원",
+"revenue_eok": 5.47,
+"industry": "애니메이션 영화 및 비디오물 제작업",
+"name": "(주)플레너스",
+"checked": "2026-11-30"
+},
+"OEUwcHNWYXEyVlRBd2FtTHR2UUNKQT09": {
+"employees": 3,
+"employees_src": "국민연금",
+"industry": "외식업·식음료",
+"name": "(주)티피티(TPT)",
+"checked": "2026-11-30"
+},
+"ZE5vSlJISjJidmk1dE1MaHN1L0syUT09": {
+"founded": 2017,
+"type": "중소기업",
+"employees": 8,
+"employees_src": "국민연금",
+"revenue": "12억 1,584만원",
+"revenue_eok": 12.16,
+"industry": "서양식 음식점업",
+"name": "(주)콜라보일루아",
+"checked": "2026-11-30"
+},
+"c0lZQWNJM21lSnZOZjZwWHFzTEZvdz09": {
+"employees": 14,
+"employees_src": "국민연금",
+"industry": "외식업·식음료",
+"name": "해피베어데이(HAPPYBEARDAY)",
+"checked": "2026-11-30"
+},
+"b2JxOWdTYWoyT1VVczNSWEtHTkJ6Zz09": {
+"industry": "외식업·식음료",
+"name": "바그작(BAGJAC)대치본점",
+"checked": "2026-11-30"
+},
+"MXFWQ0YrcUF2eDdWd1o4SXQwNDNtQT09": {
+"industry": "외식업·식음료",
+"name": "루세베이커리",
+"checked": "2026-11-30"
 }
 }
 }
