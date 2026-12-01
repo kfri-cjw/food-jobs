@@ -13547,6 +13547,184 @@
 "industry": "대학교",
 "name": "(학)건국유업&햄",
 "checked": "2026-12-01"
+},
+"emp4d2NuRy9qc0Zta3ZYVUROa1o4QT09": {
+"founded": 2016,
+"type": "중소기업",
+"employees": 34,
+"employees_src": "국민연금",
+"revenue": "56억 7,225만원",
+"revenue_eok": 56.72,
+"industry": "기관 구내식당업",
+"name": "삼다푸드(주)",
+"checked": "2026-12-01"
+},
+"cEdPZUVJUUxYTmZsenMzRnh6blJrUT09": {
+"founded": 1991,
+"type": "중소기업",
+"employees": 11,
+"employees_src": "국민연금",
+"revenue": "102억 522만원",
+"revenue_eok": 102.05,
+"industry": "기타 식품 첨가물 제조업",
+"name": "신원산업(주)",
+"checked": "2026-12-01"
+},
+"RWU4SnBVSkl0NElucTBWZENORnYwdz09": {
+"founded": 2014,
+"type": "중소기업",
+"employees": 18,
+"employees_src": "국민연금",
+"revenue": "26억 7,708만원",
+"revenue_eok": 26.77,
+"industry": "커피 전문점",
+"name": "(주)신원아이엔디",
+"checked": "2026-12-01"
+},
+"THVUQkNCUUFmUmNjL2xYcTdSd1dkZz09": {
+"founded": 2020,
+"type": "중소기업",
+"employees": 8,
+"employees_src": "국민연금",
+"revenue": "11억 5,784만원",
+"revenue_eok": 11.58,
+"industry": "임업용 종묘 생산업",
+"name": "(유)경우개발",
+"checked": "2026-12-01"
+},
+"QWc3S3RHeE1zTGs5dHE1eG5ZRlo1UT09": {
+"type": "중소기업",
+"employees": 10,
+"employees_src": "국민연금",
+"revenue": "23억 4,845만원",
+"revenue_eok": 23.48,
+"industry": "기타 식사용 가공처리 조리식품 제조업",
+"name": "초정담",
+"checked": "2026-12-01"
+},
+"TlRyK3AvTGRTdlIzaXhIQWZCS242Zz09": {
+"founded": 2016,
+"type": "대기업",
+"industry": "기타 육상 운송지원 서비스업",
+"name": "쿠팡풀필먼트서비스(유)",
+"checked": "2026-12-01"
+},
+"VVhDMVdMUDByTVY1VWRMUW1xa0FXZz09": {
+"industry": "외식업·식음료",
+"name": "써브웨이영등포구청역점",
+"checked": "2026-12-01"
+},
+"MGQ3UXJXRmVxVU1DQXNHaThoNFU4Zz09": {
+"employees": 214,
+"employees_src": "국민연금",
+"industry": "의료(병원종류별)",
+"name": "영주적십자병원",
+"checked": "2026-12-01"
+},
+"QXE1VkZQNlZpa3RhN0I5UklnUlpJdz09": {
+"founded": 2013,
+"type": "중소기업",
+"employees": 26,
+"employees_src": "국민연금",
+"industry": "그 외 기타 분류 안된 가정용품 소매업",
+"name": "농업회사법인만나씨이에이(주)",
+"checked": "2026-12-01"
+},
+"TWpaZ2N6aDlvRGxCUmNER0ViM2dKQT09": {
+"founded": 2017,
+"type": "중소기업",
+"employees": 44,
+"employees_src": "국민연금",
+"revenue": "52억 3,800만원",
+"revenue_eok": 52.38,
+"industry": "차류 가공업",
+"name": "농업회사법인(주)와이케이컴퍼니",
+"checked": "2026-12-01"
+},
+"Y2JwVjFpdCtOWWxqb1kyUUJRc3dRQT09": {
+"founded": 2021,
+"type": "중소기업",
+"employees": 9,
+"employees_src": "국민연금",
+"industry": "물리, 화학 및 생물학 연구개발업",
+"name": "에이치엘비라이프케어(주)",
+"checked": "2026-12-01"
+},
+"L2pZUjZxbzF5bTJoSS8yT29EejJqQT09": {
+"founded": 2011,
+"type": "중소기업",
+"industry": "경영 컨설팅업",
+"name": "(주)글로벌스카우트",
+"checked": "2026-12-01"
+},
+"MWtIejB5NTk4STNneFcyWE4rbkR6UT09": {
+"employees": 14,
+"employees_src": "국민연금",
+"industry": "외식업·식음료",
+"name": "놋지미제빵소",
+"checked": "2026-12-01"
+},
+"WU8yM1BNdU0wWUNRN2JBT1hHRFVVUT09": {
+"founded": 2024,
+"type": "중소기업",
+"employees": 7,
+"employees_src": "국민연금",
+"revenue": "8,162만원",
+"revenue_eok": 0.82,
+"industry": "전자상거래 소매업",
+"name": "(주)날마다구매",
+"checked": "2026-12-01"
+},
+"L3pBWDcrMVNsU1d4MlZpeklrV1Uxdz09": {
+"industry": "시설관리·경비·용역",
+"name": "케이맨파워",
+"checked": "2026-12-01"
+},
+"RDVDZm5SbFZsWWdhVlVzUDVKRU5xZz09": {
+"founded": 2013,
+"type": "중소기업",
+"revenue": "15억 6,200만원",
+"revenue_eok": 15.62,
+"industry": "비주거용 건물 임대업",
+"name": "(주)메가시티",
+"checked": "2026-12-01"
+},
+"VDhsd092Q0FtZXBuTStPemJvMDBCUT09": {
+"type": "중소기업",
+"industry": "기타 기술 및 직업훈련학원",
+"name": "베버릿제과제빵학원",
+"checked": "2026-12-01"
+},
+"Uk1TTU9JRkVFWVYrSTZVMmJHZ2FiZz09": {
+"founded": 2018,
+"type": "중소기업",
+"employees": 36,
+"employees_src": "국민연금",
+"revenue": "62억 2,575만원",
+"revenue_eok": 62.26,
+"industry": "비주거용 건물 개발 및 공급업",
+"name": "홈마리나속초호텔(주)",
+"checked": "2026-12-01"
+},
+"cVYrSUEwWlU2MlZaMmdRK3hSOUpOQT09": {
+"founded": 2025,
+"type": "중소기업",
+"employees": 14,
+"employees_src": "국민연금",
+"industry": "서양식 음식점업",
+"name": "(주)워킹홀리데이",
+"checked": "2026-12-01"
+},
+"dmQ4MHllR3pueXRybEYrSVNPMFdtdz09": {
+"industry": "외식업·식음료",
+"name": "에이프런(Apron)",
+"checked": "2026-12-01"
+},
+"ZXpZOVdKUTZPRHdYNGNSb1lUUFdNQT09": {
+"type": "중소기업",
+"industry": "제과점업",
+"name": "알리스와아나이스",
+"checked": "2026-12-01"
 }
 }
 }

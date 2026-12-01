@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-01 08:01",
+ "updated_at": "2026-12-01 09:02",
  "today": "2026-12-01",
  "sources": {
   "alio": {
    "label": "잡알리오(공공기관)",
    "state": "ok",
-   "raw": 595,
+   "raw": 596,
    "count": 19,
    "message": null,
    "mode": "api",
@@ -51,9 +51,9 @@
   "saramin": {
    "label": "사람인",
    "state": "ok",
-   "raw": 2041,
-   "count": 1130,
-   "message": "SARAMIN_KEY 없음 → 검색 화면에서 수집 (상세 확인 1130/1130건)",
+   "raw": 2039,
+   "count": 1136,
+   "message": "SARAMIN_KEY 없음 → 검색 화면에서 수집 (상세 확인 1136/1136건)",
    "mode": "web",
    "fields": [
     "career",
@@ -71,10 +71,10 @@
    ]
   }
  },
- "total": 1123,
- "new_today": 239,
+ "total": 1129,
+ "new_today": 254,
  "salary": {
-  "count": 300,
+  "count": 304,
   "public_updated": "2026-11-26",
   "public_avg": {
    "all": 4020,
@@ -88,10 +88,10 @@
   }
  },
  "company": {
-  "fetched": 79,
-  "failed": 41,
-  "cached": 1455,
-  "count": 1015
+  "fetched": 21,
+  "failed": 74,
+  "cached": 1476,
+  "count": 1034
  },
  "jobs": [
   {
@@ -1469,8 +1469,6 @@
    "detail": "상품기획 · 식품가공",
    "salary": null,
    "csn": "cUFtd1hmak1YcVAyeTZZcFZJWk9zZz09",
-   "salary_note": "면접 후 결정",
-   "address": "서울시 (상세 주소지는 지원 후, 안내 예정입니다.)",
    "quals": {
     "certs": [],
     "langs": [],
@@ -1479,6 +1477,8 @@
     "text": "• 경력 1년 이상 ~ 6년 이하\n• 대학교졸업(4년)이상",
     "pref": ""
    },
+   "salary_note": "면접 후 결정",
+   "address": "서울시 (상세 주소지는 지원 후, 안내 예정입니다.)",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -3244,6 +3244,50 @@
    }
   },
   {
+   "id": "saramin:55713660",
+   "source": "saramin",
+   "title": "조리사 . 조리원 모집 (신규 및 경력자 우대)",
+   "org": "태종대요양병원",
+   "org_type": "병원·학교·복지기관",
+   "jobs": [
+    "영양사·급식·조리"
+   ],
+   "emp": [
+    "정규직"
+   ],
+   "career": "무관",
+   "career_text": "경력무관",
+   "edu": "무관",
+   "regions": [
+    "부산"
+   ],
+   "region_text": "부산 영도구",
+   "posted": "2026-12-01",
+   "deadline": "2026-12-06",
+   "deadline_note": null,
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713660",
+   "food": "직무",
+   "detail": "영양사 · 조리사 · 주방 · 식단관리 · 주방보조",
+   "salary": null,
+   "csn": "K2JIU2tuZGJYY00yYWhraGxMZWVTQT09",
+   "salary_note": "면접 후 결정",
+   "address": "부산 영도구 태종로 820-23 태종대요양병원",
+   "headcount": 1,
+   "quals": {
+    "certs": [
+     "조리기능사",
+     "컴퓨터활용능력"
+    ],
+    "langs": [],
+    "majors": [],
+    "limits": [],
+    "text": "• 경력 무관\n• 학력무관",
+    "pref": "• 전공: 예/체능계열\n• 보유역량: 국가유공자, 영어가능자, 영어능통자, 중국어 가능자, 해당직무 인턴경력, 컴퓨터활용능력 우수, 인근거주자, 운전가능자, 차량소지자, 해당직무 알바경험, 해당직무 근무경험, 문서작성 우수자, 엑셀 고급능력자, 기숙사 생활가능자, 지방근무 가능자, 2교대근무 가능자, 스케줄 근무 가능한 자\n• 자격증: 양식조리기능사, 중식조리기능사, 한식조리기능사"
+   },
+   "detail_checked": "2026-12-01",
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "saramin:55710096",
    "source": "saramin",
    "title": "커피,디저트 프랜차이즈 전문 대기업 MD굿즈 상품기획/운영",
@@ -3271,8 +3315,6 @@
    "detail": "상품관리 · 상품기획 · 음식료 · 식품·푸드 · 프랜차이즈",
    "salary": null,
    "csn": "dnA0TllIYjJwaEF2ZFdkTWxzWTV0QT09",
-   "salary_note": "면접 후 결정",
-   "address": "서울 중구 을지로 170 을지트윈타워",
    "quals": {
     "certs": [],
     "langs": [],
@@ -3281,6 +3323,8 @@
     "text": "- 학사 학위 이상 졸업자\n- MD상품 관련 경력 3년 이상 10년 미만\n- BM 또는 PM 업무 경험자",
     "pref": "- F&B, 리테일 업계 경험자 우대"
    },
+   "salary_note": "면접 후 결정",
+   "address": "서울 중구 을지로 170 을지트윈타워",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -3317,7 +3361,6 @@
    "detail": "식품 · 식품MD · 메뉴개발 · 브랜드MD · 브랜드관리",
    "salary": null,
    "csn": "UE92UzkwUlBaL3BzWWE5OVM5eHRqdz09",
-   "address": "ㆍ서울시 강남구 테헤란로104길 26 SBwith타워 (2호선 삼성역 인근)",
    "quals": {
     "certs": [],
     "langs": [],
@@ -3326,6 +3369,7 @@
     "text": "윤잇사업본부\n마케팅 담당자\nㆍ브랜드 전략 수립 및 관리 :\nF&B 브랜드 정체성(Identity) 및 차별화 전략 수립,\n브랜딩 체계화\nㆍ온·오프라인 마케팅 기획 및 실행 :\nintegrated marketing communication(IMC) 기획,\n통합 마케팅 캠페인 운영\nㆍ신규 론칭 & 매장 오픈 마케팅 :\n신규 F&B 브랜드 론칭 전략 수립, 신규 매장 오픈 팝업·\n오프라인 프로모션 총괄\nㆍ메뉴 & 시즌 프로모션 마케팅 :\n신메뉴·시즌 메뉴 기획, 판매 촉진 프로모션 설계 및 실행\nㆍ브랜드 SNS & 콘텐츠 운영 :\n공식 브랜드 채널(인스타그램, 유튜브 등) 콘텐츠 기획,\n비주얼 톤앤매너 관리\nㆍ성과 분석 및 마케팅 개선 :\n마케팅 캠페인별 고객 유입·구매 전환·매출 데이터\n분석 및 피드백 반영\nㆍF&B +동종업계 실무경험 (3년이상자)\nㆍ브랜드 전략 및 온·오프라인 마케팅 기획 역량\nㆍ신규 브랜드 론칭 및 매장 오픈 마케팅 경험\nㆍSNS 콘텐츠 기획 및 브랜드 채널 운영 경험\nㆍ신메뉴·시즌 메뉴·프로모션 기획 및 실행 경험",
     "pref": "윤잇사업본부\n마케팅 담당자\nㆍ브랜드 전략 수립 및 관리 :\nF&B 브랜드 정체성(Identity) 및 차별화 전략 수립,\n브랜딩 체계화\nㆍ온·오프라인 마케팅 기획 및 실행 :\nintegrated marketing communication(IMC) 기획,\n통합 마케팅 캠페인 운영\nㆍ신규 론칭 & 매장 오픈 마케팅 :\n신규 F&B 브랜드 론칭 전략 수립, 신규 매장 오픈 팝업·\n오프라인 프로모션 총괄\nㆍ메뉴 & 시즌 프로모션 마케팅 :\n신메뉴·시즌 메뉴 기획, 판매 촉진 프로모션 설계 및 실행\nㆍ브랜드 SNS & 콘텐츠 운영 :\n공식 브랜드 채널(인스타그램, 유튜브 등) 콘텐츠 기획,\n비주얼 톤앤매너 관리\nㆍ성과 분석 및 마케팅 개선 :\n마케팅 캠페인별 고객 유입·구매 전환·매출 데이터\n분석 및 피드백 반영"
    },
+   "address": "ㆍ서울시 강남구 테헤란로104길 26 SBwith타워 (2호선 삼성역 인근)",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -3364,8 +3408,6 @@
    "detail": "식품연구 · 건강기능식품 · 식품 · 식품MD · 식품/음료판매",
    "salary": null,
    "csn": "VHpSTlE0b2N1OWQreTZhalZoRXZZQT09",
-   "salary_note": "면접 후 결정",
-   "address": "경기 과천시 과천대로7길 65 과천상상자이타워",
    "quals": {
     "certs": [],
     "langs": [
@@ -3381,6 +3423,8 @@
     "text": "- 학력 : 4년 대졸 이상\n- 경력 : 4년 이상 대리급/ 8년 이상 과장급\n- 영어 가능자\n- 운전 가능 하신 분\n[우대]\n- 건강기능식품·식품원료 업계 경력자\n- 전공 : 식품, 유전, 바이오, 화학, 생명과학 관련 전공자 및 자연계열\n- 토익 : 800 이상, 토스 : LV 6 이상 or 오픽 IH\n- 일본어 가능자(만약 가능자라 통역가능 레벨만 우대)\n- 즉시출근 가능자, 장기근무 가능자\n• 경력 4년 이상 ~ 11년 이하\n• 대학교졸업(4년)이상",
     "pref": ""
    },
+   "salary_note": "면접 후 결정",
+   "address": "경기 과천시 과천대로7길 65 과천상상자이타워",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -3419,8 +3463,6 @@
    "detail": "식품연구 · 건강기능식품 · 식품 · 식품MD · 식품/음료판매",
    "salary": null,
    "csn": "VHpSTlE0b2N1OWQreTZhalZoRXZZQT09",
-   "salary_note": "면접 후 결정",
-   "address": "경기 과천시",
    "quals": {
     "certs": [],
     "langs": [],
@@ -3431,6 +3473,8 @@
     "text": "- 학력 : 4년 대졸 이상\n- 신입\n- 경력 : 4년 이상 대리급/ 8년 이상 과장급\n- 영어 : 이메일/화상회의 소통, 한국방문시 접대, 해외전시회 참가시 소통에 필요한 수준\n- 운전 가능 하신 분\n[우대]\n- 전공 : 식품, 유전, 바이오, 화학, 생명과학 관련 전공자 및 자연계열\n- 일본어 가능자(만약 가능자라 통역가능 레벨만 우대)\n- 즉시출근 가능자, 장기근무 가능자\n• 신입 / 경력 4년 이상 ~ 11년 이하\n• 대학교졸업(4년)이상",
     "pref": ""
    },
+   "salary_note": "면접 후 결정",
+   "address": "경기 과천시",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -3468,7 +3512,6 @@
    "detail": "세포배양 · 기계조작원 · 제조가공 · 3교대 · 식품가공",
    "salary": null,
    "csn": "S3MwUjFuOGlXYXpoQ2VQb0hGcWF1dz09",
-   "address": "서울 강서구 마곡중앙로 178, 대상(주) InnoPark",
    "quals": {
     "certs": [],
     "langs": [],
@@ -3477,6 +3520,7 @@
     "text": "• 학력 : 고등학교 졸업 이상\n• 전공 : 무관\n• 4조 3교대 근무 가능자\n• 장비 운반 및 설치 등 현장 업무 수행 가능자\n• 해외여행에 결격사유가 없고, 남성의 경우 병역의무를 필하였거나 면제인 분",
     "pref": "• 교대근무 경험자\n• 장비 운영 및 관리 업무 경험자"
    },
+   "address": "서울 강서구 마곡중앙로 178, 대상(주) InnoPark",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -3561,8 +3605,6 @@
    "detail": "영업관리 · 영업지원 · 영업직 · 영업MD · 식품/음료영업",
    "salary": null,
    "csn": "TENjYkJOa2FDaUNuU1I5NDY2TFZRdz09",
-   "salary_note": "면접 후 결정",
-   "address": "서울 강남구 봉은사로64길 5",
    "quals": {
     "certs": [],
     "langs": [],
@@ -3571,6 +3613,8 @@
     "text": "• 경력 3년 이하\n• 대학교졸업(4년)이상\n• 원활한 커뮤니케이션 및 거래처 협상 능력 보유자\n• 적극적인 영업활동 및 목표 달성 의지 보유자\n• 기본 OA 활용 및 영업실적 관리 능력 보유자",
     "pref": "• 대형마트, 온라인몰, 유통사 등 채널 영업 경험자\n• 프랜차이즈, 캐터링, 제조 채널 영업경험자\n• 채널별 매출 및 손익관리 경험자"
    },
+   "salary_note": "면접 후 결정",
+   "address": "서울 강남구 봉은사로64길 5",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -3608,9 +3652,6 @@
    "detail": "기술영업 · 영업직 · 식품/음료영업 · 화장품영업 · 기업영업",
    "salary": null,
    "csn": "WmpTVWZUWVRldWx5d253bk9zakhXZz09",
-   "salary_note": "면접 후 결정",
-   "address": "경기 성남시 분당구 운중로 131 스타식스 메트로",
-   "headcount": 1,
    "quals": {
     "certs": [
      "운전면허",
@@ -3622,6 +3663,9 @@
     "text": "• 신입\n• 대학교졸업(4년)이상, 졸업 예정자 지원가능\n• 전공: 화학공학, 식품/유전/바이오, 화학\n• 보유역량: 컴퓨터활용능력 우수, 인근거주자, 운전가능자, 해당직무 근무경험, 엑셀 고급능력자\n• 자격증: 1종보통운전면허",
     "pref": ""
    },
+   "salary_note": "면접 후 결정",
+   "address": "경기 성남시 분당구 운중로 131 스타식스 메트로",
+   "headcount": 1,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -3659,8 +3703,6 @@
    "detail": "단순생산직 · 식음료 · 식품가공",
    "salary": null,
    "csn": "WmpTVWZUWVRldWx5d253bk9zakhXZz09",
-   "salary_note": "면접 후 결정",
-   "address": "경기 평택시 청북면 오금길 14-36(후사리)",
    "quals": {
     "certs": [],
     "langs": [],
@@ -3669,6 +3711,8 @@
     "text": "• 신입 / 경력 2년 이상\n• 고등학교 졸업이상, 졸업 예정자 지원 가능",
     "pref": "• 보유역량: 인근거주자, 기숙사 생활가능자, 지방근무 가능자"
    },
+   "salary_note": "면접 후 결정",
+   "address": "경기 평택시 청북면 오금길 14-36(후사리)",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -4737,8 +4781,6 @@
    "detail": "카페 · 음식료 · 식품·푸드 · 제과제빵점",
    "salary": null,
    "csn": "L2lOb3pidUZmdHA4OTNDd2wyZ0krZz09",
-   "salary_note": "체계 - 경력 및 역량에 따라 면접 시 협의",
-   "address": "경기도 파주시 문발동 627 · 파주출판도시 內",
    "quals": {
     "certs": [],
     "langs": [],
@@ -4747,6 +4789,8 @@
     "text": "• 카페 또는 서비스업 실무 경력자\n• 책임감이 있고 현장 대응이 빠른 분\n• 고객 응대와 팀 협업에 익숙한 분\n• 주말·공휴일 스케줄 근무가 가능한 분",
     "pref": "• 카페 리더·슈퍼바이저 경력 (신규 매장 오픈 경험 우대)\n• POS 및 재고관리 경험 / 바리스타 실무 및 직원 교육 경험\n우리가 찾는 사람\n\"먼저 보고 먼저 움직이며 문제가 커지기 전에 매니저와 함께 해결할 수 있는 유연한 분을 찾습니다.\"\n채용 일정 및 공통 조건\n• 서류 접수 - 2026.11.30(월) ~ 12.07(월)\n• 면접 일정 - 추후 개별 안내\n• 출근 일정 - 채용 확정 후 협의\n• 근무 장소 - 경기도 파주시 문발동 627 · 파주출판도시 內\n• 급여 체계 - 경력 및 역량에 따라 면접 시 협의\n• 근무 형태 - 직무별 스케줄에 따라 운영 · 세부 조건은 면접 시 협의\n• 운영 시간 - 08:00 ~ 21:00 (추후 조정 가능 / 평일 휴무 기준)\n• 교통안내 - 경기도 파주시 회동길 530-20, RE:ROAD5\n(파주출판도시 · 롯데프리미엄아울렛 파주점 인근)\n* GTX-A 운정중앙역 → 081번 마을버스 → 롯데프리미엄아울렛 하차\n* 합정역 → 220"
    },
+   "salary_note": "체계 - 경력 및 역량에 따라 면접 시 협의",
+   "address": "경기도 파주시 문발동 627 · 파주출판도시 內",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -4780,8 +4824,6 @@
    "detail": "카페 · 음식료 · 식품·푸드 · 양식당 · 제과제빵점",
    "salary": null,
    "csn": "L2lOb3pidUZmdHA4OTNDd2wyZ0krZz09",
-   "salary_note": "체계 - 경력 및 역량에 따라 면접 시 협의",
-   "address": "경기도 파주시 문발동 627 · 파주출판도시 內",
    "quals": {
     "certs": [],
     "langs": [],
@@ -4790,6 +4832,8 @@
     "text": "• 카페 또는 F&B 매장 운영 경력자\n• 직원 및 스케줄 관리 경험이 있는 분\n• 현장 CS와 돌발상황에 침착하게 대응할 수 있는 분\n• 주말·공휴일 스케줄 근무가 가능한 분",
     "pref": "• 대형카페·복합문화공간 운영 경험 (신규 매장 오픈 및 안정화 경험 우대)\n• 점장·부점장·매니저·슈퍼바이저 경험\n• POS·매출·재고 및 서비스 교육 경험\n우리가 찾는 사람\n카운터 한 자리 보다, 공간 전체를 보며 ‘지금 어디에 사람이 필요한가’를 판단하고 움직일 수 있는 매니저를 찾습니다.\n채용 일정 및 공통 조건\n• 서류 접수 - 2026.11.30(월) ~ 12.07(월)\n• 면접 일정 - 추후 개별 안내\n• 출근 일정 - 채용 확정 후 협의\n• 근무 장소 - 경기도 파주시 문발동 627 · 파주출판도시 內\n• 급여 체계 - 경력 및 역량에 따라 면접 시 협의\n• 근무 형태 - 직무별 스케줄에 따라 운영 · 세부 조건은 면접 시 협의\n• 운영 시간 - 08:00 ~ 21:00 (추후 조정 가능 / 평일 휴무 기준)\n• 교통안내 - 경기도 파주시 회동길 530-20, RE:ROAD5\n(파주출판도시 · 롯데프리미엄아울렛 파주점 인근)\n* GTX-A 운정중앙역 → 081번 마을버"
    },
+   "salary_note": "체계 - 경력 및 역량에 따라 면접 시 협의",
+   "address": "경기도 파주시 문발동 627 · 파주출판도시 內",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -4823,9 +4867,6 @@
    "detail": "주방보조 · 음식료 · 식품·푸드 · 양식당 · 제과제빵점",
    "salary": null,
    "csn": "L2lOb3pidUZmdHA4OTNDd2wyZ0krZz09",
-   "salary_note": "체계 - 경력 및 역량에 따라 면접 시 협의",
-   "address": "경기도 파주시 문발동 627 · 파주출판도시 內",
-   "headcount": 2,
    "quals": {
     "certs": [],
     "langs": [],
@@ -4834,6 +4875,9 @@
     "text": "• 외식·레스토랑·카페 F&B 조리 경력 2~3년 내외\n• 기본적인 조리 및 위생관리가 가능한 분\n• 주말·공휴일 스케줄 근무가 가능한 분\n• 동료와 효율적으로 협업할 수 있는 분",
     "pref": "• 대형카페·브런치·캐주얼 다이닝 근무 경험\n• 피자·샌드위치·샐러드 등 카페 F&B 경험 (신규 매장 오픈 경험 우대)\n• 파주 근무지까지 안정적으로 출퇴근 가능한 분\n우리가 찾는 사람\n“제 일만 하면 됩니다”보다, 바쁜 순간 팀 전체의 속도를 함께 맞출 수 있는 분을 기다립니다.\n많은 관심과 지원 부탁드립니다. 감사합니다.\n채용 일정 및 공통 조건\n• 서류 접수 - 2026.11.30(월) ~ 12.07(월)\n• 면접 일정 - 추후 개별 안내\n• 출근 일정 - 채용 확정 후 협의\n• 근무 장소 - 경기도 파주시 문발동 627 · 파주출판도시 內\n• 급여 체계 - 경력 및 역량에 따라 면접 시 협의\n• 근무 형태 - 직무별 스케줄에 따라 운영 · 세부 조건은 면접 시 협의\n• 운영 시간 - 08:00 ~ 21:00 (추후 조정 가능 / 평일 휴무 기준)\n• 교통안내 - 경기도 파주시 회동길 530-20, RE:ROAD5\n(파주출판도시 · 롯데프리미엄아울렛 파주점 인근)\n* GTX-"
    },
+   "salary_note": "체계 - 경력 및 역량에 따라 면접 시 협의",
+   "address": "경기도 파주시 문발동 627 · 파주출판도시 內",
+   "headcount": 2,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -4867,9 +4911,6 @@
    "detail": "카페 · 파티쉐 · 음식료 · 식품·푸드 · 양식당",
    "salary": null,
    "csn": "L2lOb3pidUZmdHA4OTNDd2wyZ0krZz09",
-   "salary_note": "체계 - 경력 및 역량에 따라 면접 시 협의",
-   "address": "경기도 파주시 문발동 627 · 파주출판도시 內",
-   "headcount": 2,
    "quals": {
     "certs": [],
     "langs": [],
@@ -4878,6 +4919,9 @@
     "text": "• 베이커리·제과제빵 관련 실무 경력자\n• 팀 단위 생산 환경에 익숙한 분\n• 제품 품질과 위생 기준을 안정적으로 유지할 수 있는 분\n• 이른 시간대 생산 스케줄 및 주말 근무가 가능한 분",
     "pref": "• 대형카페·베이커리 전문점 근무 경험 (대형매장 대량생산 세팅 경험 우대)\n• 다품목보다 핵심 제품 중심 생산 운영에 익숙한 분\n• 레시피 표준화 및 생산 효율 개선 경험\n우리가 찾는 사람\n많이 만드는 사람보다, 정해진 기준을 정확하게 지키고 더 나은 방법을 함께 찾는 파티쉐를 기다립니다.\n채용 일정 및 공통 조건\n• 서류 접수 - 2026.11.30(월) ~ 12.07(월)\n• 면접 일정 - 추후 개별 안내\n• 출근 일정 - 채용 확정 후 협의\n• 근무 장소 - 경기도 파주시 문발동 627 · 파주출판도시 內\n• 급여 체계 - 경력 및 역량에 따라 면접 시 협의\n• 근무 형태 - 직무별 스케줄에 따라 운영 · 세부 조건은 면접 시 협의\n• 운영 시간 - 08:00 ~ 21:00 (추후 조정 가능 / 평일 휴무 기준)\n• 교통안내 - 경기도 파주시 회동길 530-20, RE:ROAD5\n(파주출판도시 · 롯데프리미엄아울렛 파주점 인근)\n* GTX-A 운정중앙역 → 081번 마을버스"
    },
+   "salary_note": "체계 - 경력 및 역량에 따라 면접 시 협의",
+   "address": "경기도 파주시 문발동 627 · 파주출판도시 內",
+   "headcount": 2,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -4911,9 +4955,6 @@
    "detail": "영양사 · 식단관리 · 영양사 · 전문병원",
    "salary": null,
    "csn": "YTl1N3JsTisvN3k5bHlsS3pNZmVmZz09",
-   "salary_note": "면접 후 결정",
-   "address": "경기 화성시 향남읍 1470-5번지 3, 4, 5, 6층 수앤수병원",
-   "headcount": 1,
    "quals": {
     "certs": [],
     "langs": [],
@@ -4922,6 +4963,9 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관\n• 자격증: 영양사",
     "pref": "• 보유역량: 해당직무 근무경험"
    },
+   "salary_note": "면접 후 결정",
+   "address": "경기 화성시 향남읍 1470-5번지 3, 4, 5, 6층 수앤수병원",
+   "headcount": 1,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -4937,7 +4981,7 @@
    "id": "saramin:55707650",
    "source": "saramin",
    "title": "[기간제] 커피프리마 생산보조 및 품질관리등",
-   "org": "동서 식품 (주)",
+   "org": "동서식품(주)",
    "org_type": "대기업·주요 식품기업",
    "jobs": [
     "품질·식품안전",
@@ -4958,13 +5002,12 @@
    "deadline_note": null,
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55707650",
    "food": "직무",
-   "detail": "품질관리 · 제조가공 · 식음료 · 식품가공",
+   "detail": "제조가공 · 품질관리 · 식음료 · 식품가공",
    "salary": {
     "kind": "posting",
     "text": "연봉 3,500만원 ~ 4,500만원(OT에 달라짐)"
    },
    "csn": "T2MraDRNTFZvMWZDcVp6OVk4N3Yvdz09",
-   "address": "인천 부평구 새벌로 55 동서식품",
    "quals": {
     "certs": [],
     "langs": [],
@@ -4973,6 +5016,7 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 고등학교졸업이상\n•\n3톤 미만 지게차 면허증 혹은 지게차 기능사",
     "pref": ""
    },
+   "address": "인천 부평구 새벌로 55 동서식품",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -4989,7 +5033,7 @@
    "id": "saramin:55707534",
    "source": "saramin",
    "title": "[기간제] 커피포장 등 생산보조 및 품질관리",
-   "org": "동서 식품 (주)",
+   "org": "동서식품(주)",
    "org_type": "대기업·주요 식품기업",
    "jobs": [
     "품질·식품안전",
@@ -5010,13 +5054,12 @@
    "deadline_note": null,
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55707534",
    "food": "직무",
-   "detail": "품질관리 · 제조가공 · 식음료 · 식품가공",
+   "detail": "제조가공 · 품질관리 · 식음료 · 식품가공",
    "salary": {
     "kind": "posting",
     "text": "연봉 3,500만원 ~ 4,500만원(OT에 달라짐)"
    },
    "csn": "T2MraDRNTFZvMWZDcVp6OVk4N3Yvdz09",
-   "address": "인천 부평구 새벌로 55 동서식품",
    "quals": {
     "certs": [],
     "langs": [],
@@ -5025,6 +5068,7 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 고등학교졸업이상",
     "pref": ""
    },
+   "address": "인천 부평구 새벌로 55 동서식품",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -5882,9 +5926,6 @@
    "detail": "생산관리 · 생산설계 · 생산 · 생산기술 · 공정관리",
    "salary": null,
    "csn": "amlVSGNZblhQL2QwblhIMG1CUkhhUT09",
-   "salary_note": "경력에 따른 협의 및 사내 기준 적용",
-   "address": "전북 김제시 봉황공단2길 107",
-   "headcount": 1,
    "quals": {
     "certs": [],
     "langs": [],
@@ -5893,6 +5934,9 @@
     "text": "• 신입 / 경력 (연수 무관)\n사원, 주임, 대리 이하 직급 희망\n• 학력무관",
     "pref": ""
    },
+   "salary_note": "경력에 따른 협의 및 사내 기준 적용",
+   "address": "전북 김제시 봉황공단2길 107",
+   "headcount": 1,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -6031,9 +6075,6 @@
    "detail": "생산관리 · 생산설계 · 생산 · 생산기술 · 공정관리",
    "salary": null,
    "csn": "amlVSGNZblhQL2QwblhIMG1CUkhhUT09",
-   "salary_note": "경력에 따른 협의 및 사내 기준 적용",
-   "address": "전북 김제시 봉황공단2길 107",
-   "headcount": 1,
    "quals": {
     "certs": [],
     "langs": [],
@@ -6042,6 +6083,9 @@
     "text": "• 신입 / 경력 (연수 무관)\n• 학력무관",
     "pref": ""
    },
+   "salary_note": "경력에 따른 협의 및 사내 기준 적용",
+   "address": "전북 김제시 봉황공단2길 107",
+   "headcount": 1,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -6081,8 +6125,6 @@
     "text": "4,500만원~6,000만원(경력에 따른 사내 기준 적용)"
    },
    "csn": "amlVSGNZblhQL2QwblhIMG1CUkhhUT09",
-   "address": "전북 김제시 봉황공단2길 107",
-   "headcount": 3,
    "quals": {
     "certs": [],
     "langs": [],
@@ -6091,6 +6133,8 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 고등학교졸업이상, 졸업 예정자 지원가능",
     "pref": ""
    },
+   "address": "전북 김제시 봉황공단2길 107",
+   "headcount": 3,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -6127,9 +6171,6 @@
    "detail": "생산관리 · 생산설계 · 생산 · 생산기술 · 공정관리",
    "salary": null,
    "csn": "amlVSGNZblhQL2QwblhIMG1CUkhhUT09",
-   "salary_note": "경력에 따른 협의 및 사내 기준 적용",
-   "address": "전북 김제시 봉황공단2길 107",
-   "headcount": 1,
    "quals": {
     "certs": [],
     "langs": [],
@@ -6138,6 +6179,9 @@
     "text": "• 경력 5년 이상 (과장, 차장, 부장급 : 경력에 따른 협의)\n• 학력무관",
     "pref": ""
    },
+   "salary_note": "경력에 따른 협의 및 사내 기준 적용",
+   "address": "전북 김제시 봉황공단2길 107",
+   "headcount": 1,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -6712,50 +6756,6 @@
     "limits": [],
     "text": "- 영문 제안서 작성 및 피치 역량\n영문 피치덱과 제안서를 직접 작성하고, 해외 고객 앞에서 발표와 질의응답을 진행할 수 있는 분\n한글 원고를 영문으로 옮기는 데 그치지 않고 기획 의도가 살아 있는 영문 카피를 쓸 수 있는 분\n(AI 도구를 활용하더라도 메시지와 톤을 스스로 판단해 다듬을 수 있어야 함)\n제안서의 스토리와 구성을 PPT로 직접 설계할 수 있는 분\n- 고객사 분석 역량\n고객사의 제품 포트폴리오, 카테고리, 타깃 시장을 분석해 제안 방향을 도출할 수 있는 분\n경쟁사와 시장 트렌드를 조사해 제안 근거로 정리할 수 있는 분\n- 식품 관련 전공자 (4년제 학사 이상)\n식품공학, 식품영양학, 식품생명공학 등\n- 건강기능식품 업계 경력 및 기본 지식\n주요 기능성 원료와 제형의 특성을 이해하고, 이를 제품 기획에 활용할 수 있는 분\nODM 제품 개발 흐름(기획, 원료 소싱, 배합·샘플, 단가 협의, 인허가, 생산)을 이해하고, 고객사 요구사항을 유관 부서와 협의해 본 경험이 있는 분\n- 해외 출장 가능자\n해외 전시회와 고객 미팅 출장이 잦은 포지션입니다.",
     "pref": "- 건강기능식품 개발 또는 식품 관련 석사 학위 소지자\n제품의 기능성 메커니즘을 설계하고, 이를 고객에게 설득력 있게 설명할 수 있는 분\n원료 관련 논문을 읽고 핵심 근거를 B2B 제안서의 언어로 풀어낼 수 있는 분\n- 해외 건강기능식품 인허가(RA) 또는 제제·배합 업무 경험자\n국가별 원료 사용 가능 여부와 함량 기준을 검토해 본 분\n제형별 배합 설계나 샘플 개발에 참여해 본 분\n- AI 도구 활용 능력 보유자 (시장 조사, 제안 자료 제작, 업무 자동화)"
-   },
-   "salary_note": "면접 후 결정",
-   "address": "서울 강남구 삼성로96길 14 중아빌딩",
-   "detail_checked": "2026-11-25",
-   "first_seen": "2026-11-25",
-   "company": {
-    "type": "중소기업",
-    "industry": "고용 알선업"
-   }
-  },
-  {
-   "id": "saramin:55660318",
-   "source": "saramin",
-   "title": "국내 CRO, MW, 7년이상, 팀장급, 부분재택가능",
-   "org": "나우팜컨설팅",
-   "org_type": "중견·중소기업",
-   "jobs": [
-    "품질·식품안전"
-   ],
-   "emp": [
-    "정규직"
-   ],
-   "career": "경력",
-   "career_text": "경력5년↑",
-   "edu": "대졸(4년) 이상",
-   "regions": [
-    "서울"
-   ],
-   "region_text": "서울 강남구",
-   "posted": "2026-11-24",
-   "deadline": "2026-12-09",
-   "deadline_note": null,
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55660318",
-   "food": "직무",
-   "detail": "임상시험 · 건강보조식품 · 의약·제약 · 의료·보건 · 바이오",
-   "salary": null,
-   "csn": "N0E0Yk5hN0p6Z0lPQTVoSk8vSGpLUT09",
-   "quals": {
-    "certs": [],
-    "langs": [],
-    "majors": [],
-    "limits": [],
-    "text": "- MW 5년이상\n- 4년제 학사 이상",
-    "pref": "- 비즈니스 영어 가능자 우대\n- 허가임상 경험자 우대"
    },
    "salary_note": "면접 후 결정",
    "address": "서울 강남구 삼성로96길 14 중아빌딩",
@@ -7509,7 +7509,6 @@
    "detail": "영양사 · 종합병원",
    "salary": null,
    "csn": "Z1NVdDFtUnFhVTJZVno2c3RjNW1RQT09",
-   "address": "경기 시흥시 복지로 57",
    "quals": {
     "certs": [
      "영양사 면허"
@@ -7520,6 +7519,7 @@
     "text": "• 경력 3년 이상\n• 대학 2,3년제 이상\n• 영양사 면허 소지자\n• 3년이상 병원 임상 경력자\n• 인증평가 경험자 우대",
     "pref": ""
    },
+   "address": "경기 시흥시 복지로 57",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -7561,8 +7561,6 @@
     "text": "월급 250만원"
    },
    "csn": "cUZzV01GZkw1MHVSa0hCc2RVbTdCUT09",
-   "address": "경기 화성시 병점구 세자로442번길 52",
-   "headcount": 1,
    "quals": {
     "certs": [],
     "langs": [],
@@ -7571,6 +7569,8 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관, 졸업 예정자 지원가능\n• 문서 작성 및 자료 정리 가능하신 분\n• 기본 엑셀 활용이 가능하신 분",
     "pref": "• 해썹 운영 문서 관리 경험 있으신 분\n• 식품 제조 현장 이해도 있으신 분\n• 경리·회계 보조 업무 경험 있으신 분\n• ERP 또는 전산 입력 경험 있으신 분"
    },
+   "address": "경기 화성시 병점구 세자로442번길 52",
+   "headcount": 1,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -8336,8 +8336,6 @@
     "text": "연봉 3,000만원"
    },
    "csn": "Q1ZHcXlmWGs5VXlQZmE0UzZHMzllZz09",
-   "address": "서울 강남구 강남대로 636 두원빌딩 6층",
-   "headcount": 1,
    "quals": {
     "certs": [
      "영양사 면허"
@@ -8348,6 +8346,8 @@
     "text": "• 경력 무관\n• 대학졸업(2,3년)이상\n• 영양사 면허증 및 한 중 일 양식 자격증 중 1개 필수\n• 기본 OA(엑셀, 한글, 워드 등) 활용 가능자",
     "pref": "• 보유역량: 인근거주자, 차량소지자, 해당직무 근무경험"
    },
+   "address": "서울 강남구 강남대로 636 두원빌딩 6층",
+   "headcount": 1,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -9280,8 +9280,6 @@
    "detail": "식품MD · 온라인MD · 기획MD · 브랜드MD · 유통MD",
    "salary": null,
    "csn": "SXZkaDFZZjhxbDlaVnpzWWh2bzhWZz09",
-   "salary_note": "면접 후 결정",
-   "address": "서울 강남구",
    "quals": {
     "certs": [],
     "langs": [],
@@ -9290,6 +9288,8 @@
     "text": "• 아마존 MD 경력 2~ 8년\n▶\n근무지 : 서울 강남구\n※※ 빠른 지원 부탁드립니다. 적임자 지원시 바로 마감예정 ((\"현재 진행중\"))인 공고임 ※※\n【 연봉 】\n협의 가능 (적임자 최우대)",
     "pref": ""
    },
+   "salary_note": "면접 후 결정",
+   "address": "서울 강남구",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -9806,6 +9806,50 @@
    }
   },
   {
+   "id": "saramin:55692261",
+   "source": "saramin",
+   "title": "국내 상위 CRO, Sr. Auditor (임상 QA) 5년이상",
+   "org": "나우팜컨설팅",
+   "org_type": "중견·중소기업",
+   "jobs": [
+    "품질·식품안전"
+   ],
+   "emp": [
+    "정규직"
+   ],
+   "career": "경력",
+   "career_text": "경력5년↑",
+   "edu": "대졸(4년) 이상",
+   "regions": [
+    "서울"
+   ],
+   "region_text": "서울 강남구",
+   "posted": "2026-11-27",
+   "deadline": "2026-12-12",
+   "deadline_note": null,
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55692261",
+   "food": "직무",
+   "detail": "임상시험 · 건강보조식품 · 의약·제약 · 의료·보건 · 바이오",
+   "salary": null,
+   "csn": "N0E0Yk5hN0p6Z0lPQTVoSk8vSGpLUT09",
+   "quals": {
+    "certs": [],
+    "langs": [],
+    "majors": [],
+    "limits": [],
+    "text": "- GCP Audit 경력 5년 이상(임상시험실시기관, CRO, 약물감시, 벤더 평가 등) 및 바이오텍·제약사·CRO QM 경력 1년 이상\n- 의뢰자(Sponsor) Audit·평가 및 규제기관 실태조사(Inspection) 대응\n- ISO 9001 및 ISO 14155 관련 품질경영시스템(QMS) 유지·관리\n- SOP 관리, Deviation/Waiver 및 CAPA 종결 관리, 품질 지표(Quality Metrics) 분석\n- 사내 품질관리 교육 및 외부 고객 대상 QA 업무(Audit, SOP 개발, 교육 등) 수행\n- 임상시험 관련 법령 및 규정·가이드라인에 대한 지식",
+    "pref": "- 약학, 생명과학, 간호학 분야 학사 학위 소지자\n- 우수한 영어 구사 능력(회화 및 작문)\n- 우수한 리더십 및 업무 체계화 역량"
+   },
+   "salary_note": "면접 후 결정",
+   "address": "서울 강남구 삼성로96길 14 중아빌딩",
+   "detail_checked": "2026-11-28",
+   "first_seen": "2026-11-28",
+   "company": {
+    "type": "중소기업",
+    "industry": "고용 알선업"
+   }
+  },
+  {
    "id": "saramin:55692986",
    "source": "saramin",
    "title": "[정규직전환/신입가능]항공 기내식 전문기업 셰프 다수 채용",
@@ -9854,50 +9898,6 @@
     "revenue_eok": 518.81,
     "founded": 2006,
     "industry": "상용 인력 공급 및 인사관리 서비스업"
-   }
-  },
-  {
-   "id": "saramin:55692261",
-   "source": "saramin",
-   "title": "국내 상위 CRO, Sr. Auditor (임상 QA) 5년이상",
-   "org": "나우팜컨설팅",
-   "org_type": "중견·중소기업",
-   "jobs": [
-    "품질·식품안전"
-   ],
-   "emp": [
-    "정규직"
-   ],
-   "career": "경력",
-   "career_text": "경력5년↑",
-   "edu": "대졸(4년) 이상",
-   "regions": [
-    "서울"
-   ],
-   "region_text": "서울 강남구",
-   "posted": "2026-11-27",
-   "deadline": "2026-12-12",
-   "deadline_note": null,
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55692261",
-   "food": "직무",
-   "detail": "임상시험 · 건강보조식품 · 의약·제약 · 의료·보건 · 바이오",
-   "salary": null,
-   "csn": "N0E0Yk5hN0p6Z0lPQTVoSk8vSGpLUT09",
-   "quals": {
-    "certs": [],
-    "langs": [],
-    "majors": [],
-    "limits": [],
-    "text": "- GCP Audit 경력 5년 이상(임상시험실시기관, CRO, 약물감시, 벤더 평가 등) 및 바이오텍·제약사·CRO QM 경력 1년 이상\n- 의뢰자(Sponsor) Audit·평가 및 규제기관 실태조사(Inspection) 대응\n- ISO 9001 및 ISO 14155 관련 품질경영시스템(QMS) 유지·관리\n- SOP 관리, Deviation/Waiver 및 CAPA 종결 관리, 품질 지표(Quality Metrics) 분석\n- 사내 품질관리 교육 및 외부 고객 대상 QA 업무(Audit, SOP 개발, 교육 등) 수행\n- 임상시험 관련 법령 및 규정·가이드라인에 대한 지식",
-    "pref": "- 약학, 생명과학, 간호학 분야 학사 학위 소지자\n- 우수한 영어 구사 능력(회화 및 작문)\n- 우수한 리더십 및 업무 체계화 역량"
-   },
-   "salary_note": "면접 후 결정",
-   "address": "서울 강남구 삼성로96길 14 중아빌딩",
-   "detail_checked": "2026-11-28",
-   "first_seen": "2026-11-28",
-   "company": {
-    "type": "중소기업",
-    "industry": "고용 알선업"
    }
   },
   {
@@ -10443,6 +10443,56 @@
     "revenue": "7억 7,238만원",
     "revenue_eok": 7.72,
     "industry": "제과점업"
+   }
+  },
+  {
+   "id": "saramin:55713014",
+   "source": "saramin",
+   "title": "베이커리 카페 '먹' 바리스타 채용",
+   "org": "(유)경우개발",
+   "org_type": "중견·중소기업",
+   "jobs": [
+    "기타"
+   ],
+   "emp": [
+    "정규직",
+    "계약직"
+   ],
+   "career": "무관",
+   "career_text": "경력무관",
+   "edu": "무관",
+   "regions": [
+    "울산"
+   ],
+   "region_text": "울산 울주군",
+   "posted": "2026-12-01",
+   "deadline": "2026-12-13",
+   "deadline_note": null,
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713014",
+   "food": "직무",
+   "detail": "바리스타 · 카페매니저 · 카페 · 음식료 · 식품·푸드",
+   "salary": null,
+   "csn": "THVUQkNCUUFmUmNjL2xYcTdSd1dkZz09",
+   "salary_note": "면접 후 결정",
+   "address": "울산 울주군 상북면 향산다개로 90",
+   "quals": {
+    "certs": [],
+    "langs": [],
+    "majors": [],
+    "limits": [],
+    "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관",
+    "pref": ""
+   },
+   "detail_checked": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "company": {
+    "type": "중소기업",
+    "employees": 8,
+    "employees_src": "국민연금",
+    "revenue": "11억 5,784만원",
+    "revenue_eok": 11.58,
+    "founded": 2020,
+    "industry": "임업용 종묘 생산업"
    }
   },
   {
@@ -12165,7 +12215,6 @@
    "detail": "식품/음료영업 · 영업MD · 영업 · 영업직 · 거래처영업",
    "salary": null,
    "csn": "TUFiSmF3NEoxWGVvTUFsdEN5ODB1UT09",
-   "address": "서울특별시 서초구 사평대로 (고속터미널역 인근)",
    "quals": {
     "certs": [],
     "langs": [],
@@ -12174,6 +12223,7 @@
     "text": "■ 이런 조건에서 근무할 예정입니다.\n근무시간 : 주5일(월~금) / 09:00~18:00\n계약기간 :\n해당기업 정규직\n/ (수습기간 3개월, 급여 100% 지급)\n급여 : 이전직장 급여대비\n경력에 따른 협의\n기타사항 : 회사내부 규정에 따라 OT수당이 월급여에 일부 포함\n근무위치 : 서울특별시 서초구 사평대로 (고속터미널역 인근)\n[기업 복리후생]\n지원금/보험 : 주요 제품 직원 할인\n리프레시 : 연차,반차,근로자의 날 휴무\n조직문화 : 회식강요안함, 야근강요안함, 자유복장, 자유로운 연차사용\n교육/생활: 워크샵, 자기계발비 지원, 점심식사 제공, 간식제공, 음료제공(차,커피), 해외 워크샵\n* 복리후생은 기업 내부 사정에 의해 변동 가능성 있음\n■ 합류 여정을 안내드립니다.\n서류 - 면접(2) - 합격\n(면접일정 서류합격자에 한해 추후 안내드립니다.)\n*입사지원서에 기재한 학력, 경력, 자격사항 등이 사실과 다를 경우, 채용취소 또는 근로계약이 해지될 수 있습니다.\n■ 지원 방법을 알려드려요.\n파트너스 채용팀 /\n010-3963-2024 로 [성함_\n이메일\n_글로벌 해외영업]\n문자 전송\n즉시지원\n또는 하단의 파트너스 양식을 다운받아 작성 후\nditto0518@jobkorea.co.kr\n로 이력서 회신 부탁드립니다.\n■ 채용팀에 문의하기\n채용 관련 문의 사항이 있으시면 언제든 편하게 연락 주시기 바랍니다.\n파트너스 채용팀 / 010-3963-2024",
     "pref": "■ 이런 조건에서 근무할 예정입니다.\n근무시간 : 주5일(월~금) / 09:00~18:00\n계약기간 :\n해당기업 정규직\n/ (수습기간 3개월, 급여 100% 지급)\n급여 : 이전직장 급여대비\n경력에 따른 협의\n기타사항 : 회사내부 규정에 따라 OT수당이 월급여에 일부 포함\n근무위치 : 서울특별시 서초구 사평대로 (고속터미널역 인근)\n[기업 복리후생]\n지원금/보험 : 주요 제품 직원 할인\n리프레시 : 연차,반차,근로자의 날 휴무\n조직문화 : 회식강요안함, 야근강요안함, 자유복장, 자유로운 연차사용\n교육/생활: 워크샵, 자기계발비 지원, 점심식사 제공, 간식제공, 음료제공(차,커피), 해외 워크샵\n* 복리후생은 기업 내부 사정에 의해 변동 가능성 있음\n■ 합류 여정을 안내드립니다.\n서류 - 면접(2) - 합격\n(면접일정 서류합격자에 한해 추후 안내드립니다.)\n*입사지원서에 기재한 학력, 경력, 자격사항 등이 사실과 다를 경우, 채용취소 또는 근로계약이 해지될 수 있습니다.\n■ 지원 방법"
    },
+   "address": "서울특별시 서초구 사평대로 (고속터미널역 인근)",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -12261,8 +12311,6 @@
    "detail": "혈액원 · 조리사 · 급식소 · 위생설비 · 요리사",
    "salary": null,
    "csn": "MGQ3UXJXRmVxVU1DQXNHaThoNFU4Zz09",
-   "salary_note": "면접 후 결정",
-   "address": "경북 영주시 대학로 327 영주적십자병원",
    "quals": {
     "certs": [],
     "langs": [],
@@ -12271,8 +12319,15 @@
     "text": "- 조리사 자격증 소지자\n※ 근무시간 : 06시~19시\n- 신입 또는 사회봉사활동(5시간 이상), 기부·헌혈 경험(1회 이상), 고등학교 이상 RCY(RED CROSS YOUTH) 경력 (3년 이상), 직무 경력(조리사 및 취사원 경력)",
     "pref": ""
    },
+   "salary_note": "면접 후 결정",
+   "address": "경북 영주시 대학로 327 영주적십자병원",
    "detail_checked": "2026-12-01",
-   "first_seen": "2026-12-01"
+   "first_seen": "2026-12-01",
+   "company": {
+    "employees": 214,
+    "employees_src": "국민연금",
+    "industry": "의료(병원종류별)"
+   }
   },
   {
    "id": "saramin:55699307",
@@ -13118,6 +13173,54 @@
    }
   },
   {
+   "id": "saramin:55713333",
+   "source": "saramin",
+   "title": "대형 식품 회사 건강기능식품 홈쇼핑 영업",
+   "org": "㈜벤처피플",
+   "org_type": "중견·중소기업",
+   "jobs": [
+    "영업·마케팅·MD",
+    "생산·공정관리"
+   ],
+   "emp": [
+    "정규직"
+   ],
+   "career": "경력",
+   "career_text": "경력 3~10년",
+   "edu": "대졸(4년) 이상",
+   "regions": [
+    "서울"
+   ],
+   "region_text": "서울 종로구",
+   "posted": "2026-11-30",
+   "deadline": "2026-12-15",
+   "deadline_note": null,
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713333",
+   "food": "직무",
+   "detail": "홈쇼핑영업 · 기타제조업",
+   "salary": null,
+   "csn": "Rmd6bWNsOHhRK0czeWF3aUE3bUNpZz09",
+   "salary_note": "면접 후 결정",
+   "address": "서울 종로구 세종로 .",
+   "quals": {
+    "certs": [],
+    "langs": [],
+    "majors": [],
+    "limits": [],
+    "text": "• 경력 3년 이상 ~ 10년 이하\n• 대학교졸업(4년)이상\n홈쇼핑 채널 영업 또는 방송 운영 관련 경력 3년 이상\n- 홈쇼핑사 MD와 상품 제안 또는 방송 편성 직접 협의 경험\n- 방송 판매 실적 분석 및 후속 운영 반영 경험\n- 홈쇼핑 방송 론칭 경험\n기본역량 : 유관부서 협업·커뮤니케이션, 판매 데이터 분석 능력\n전문역량 : 홈쇼핑사 MD 협상·방송 편성, 상품 구성·프로모션 기획, 방송별 손익 분석 및 개선안 수립 역량 우수자 우대",
+    "pref": "- 건강기능식품, 건강식품 카테고리 홈쇼핑 영업 경험\n- 온라인 종합몰 채널 운영 경험\n- 모바일 라이브커머스 운영 경험"
+   },
+   "detail_checked": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "company": {
+    "type": "중소기업",
+    "employees": 12,
+    "employees_src": "국민연금",
+    "founded": 2000,
+    "industry": "경영 컨설팅업"
+   }
+  },
+  {
    "id": "saramin:55710157",
    "source": "saramin",
    "title": "((1- 외국계 기업  - (Hygienic) Sales Engineer(대리-과장급) )",
@@ -13144,8 +13247,6 @@
    "detail": "식품 · 영업 · 거래처영업 · 기술영업 · B2B",
    "salary": null,
    "csn": "QWhIN0RUdWVLdFpHVUFMaWpUTHo0UT09",
-   "salary_note": "면접 후 결정",
-   "address": "서울시",
    "quals": {
     "certs": [
      "운전면허"
@@ -13156,6 +13257,8 @@
     "text": "- 경력: 관련 분야 B2B 기술 영업 및 비즈니스 개발 경력 3년 이상\n최소 1가지 이상에 해당하는 자 (필수)\n1) [Market] 식음료(F&B) 또는 제약/바이오 산업군 대상의 설비/장비 영업 경력자\n2) [Product] 산업군과 무관하게 펌프(Pump), 밸브(Valve), 아지테이터, 배관 등 유체이송 및 유틸리티 설비 영업 경력자\n- 운전면허: 유효한 운전면허 소지자 (결격 사유가 없는 운전 경력 필수)\n- 어학: intermediate(중급) 수준의 영어 가능자\n(영문 기술 문서 이해, 이메일 커뮤니케이션 및 본사 가이드라인 소통 가능 수준)\n- 기타: 국내외 출장에 결격 사유가 없는 자",
     "pref": "- 기계공학(Mechanical Engineering) 등 공학 계열 전공자 우대\n- 외국계 기업(Multinational Company) 근무 경험자 우대\n- 유체 역학 및 위생(Hygienic/Sanitary) 규격에 대한 이해도가 높은 자\n[근무지]\n- 서울시"
    },
+   "salary_note": "면접 후 결정",
+   "address": "서울시",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -13190,8 +13293,6 @@
    "detail": "변호사 · 식품가공",
    "salary": null,
    "csn": "WlYzUEVBSThkWHd2ZHB3Zi9TeVNoQT09",
-   "salary_note": "면접 후 결정",
-   "address": "서울 종로구 통일로 지하 126 서대문역, 재택근무 가능",
    "quals": {
     "certs": [],
     "langs": [],
@@ -13200,6 +13301,8 @@
     "text": "• 경력 3년 이상 ~ 7년 이하\n• 대학교졸업(4년)이상",
     "pref": ""
    },
+   "salary_note": "면접 후 결정",
+   "address": "서울 종로구 통일로 지하 126 서대문역, 재택근무 가능",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -13279,7 +13382,6 @@
     "text": "연봉 3,700만원"
    },
    "csn": "dVphQnF0dDFMTnEwaWdxNFdkNWU0UT09",
-   "address": "대구 북구 중앙대로 581, 하이트진로 특판대구지점",
    "quals": {
     "certs": [],
     "langs": [],
@@ -13288,6 +13390,7 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관",
     "pref": ""
    },
+   "address": "대구 북구 중앙대로 581, 하이트진로 특판대구지점",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -13633,7 +13736,6 @@
     "text": "월급 350만원 이상"
    },
    "csn": "bysrS0ZSb3F0LzZ4a0pRd05iQjdkdz09",
-   "address": "충남 계룡시 두마면 제1산단로",
    "quals": {
     "certs": [],
     "langs": [],
@@ -13642,6 +13744,7 @@
     "text": "• 신입 / 경력 (연수 무관)\n• 학력무관",
     "pref": ""
    },
+   "address": "충남 계룡시 두마면 제1산단로",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -13781,6 +13884,99 @@
     "revenue": "12억 4,199만원",
     "revenue_eok": 12.42,
     "founded": 2018,
+    "industry": "임시 및 일용 인력 공급업"
+   }
+  },
+  {
+   "id": "saramin:55712438",
+   "source": "saramin",
+   "title": "(외식대기업)커피 로스팅 음료개발",
+   "org": "(주)수커리어컨설팅",
+   "org_type": "중견·중소기업",
+   "jobs": [
+    "구매·물류·SCM",
+    "행정·사무"
+   ],
+   "emp": [
+    "정규직",
+    "계약직"
+   ],
+   "career": "경력",
+   "career_text": "경력5년↑",
+   "edu": "무관",
+   "regions": [
+    "서울"
+   ],
+   "region_text": "서울 양천구",
+   "posted": "2026-11-30",
+   "deadline": "2026-12-15",
+   "deadline_note": null,
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55712438",
+   "food": "직무",
+   "detail": "구매관리 · 구매기획 · 외자구매 · 외주관리 · 구매",
+   "salary": null,
+   "csn": "ZjU1by8zRUVVV01zQ2JPS2EvVlNTZz09",
+   "salary_note": "면접 후 결정",
+   "address": "서울 양천구 목동동로 293 현대41타워",
+   "quals": {
+    "certs": [],
+    "langs": [],
+    "majors": [],
+    "limits": [],
+    "text": "1) 원두 로스팅 경력 5년 이상 전문가\n2) 바리스타 및 카페 근무 경력 우대\n3) Q 그레이더 자격증 보유\n4) 카페 음료 및 아이스크림 개발 경력 등\n5. 근무지 : 서울 강서구 마곡 R&D센터\n6. 서류전형, 1차 면접, 최종면접\n7. 연봉 : 서류합격 후 면접과정에서의 실력과 경험 근거로 긍정적 협의\n• 경력 5년 이상\n• 학력무관",
+    "pref": ""
+   },
+   "detail_checked": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "company": {
+    "type": "중소기업",
+    "founded": 2019,
+    "industry": "경영 컨설팅업"
+   }
+  },
+  {
+   "id": "saramin:55713587",
+   "source": "saramin",
+   "title": "SCM 구매 실무(화장품·건강기능식품·식품 등)",
+   "org": "(주)스카우트플랜",
+   "org_type": "중견·중소기업",
+   "jobs": [
+    "구매·물류·SCM",
+    "영업·마케팅·MD"
+   ],
+   "emp": [
+    "정규직"
+   ],
+   "career": "경력",
+   "career_text": "경력 5~8년",
+   "edu": "무관",
+   "regions": [
+    "서울"
+   ],
+   "region_text": "서울 강남구",
+   "posted": "2026-12-01",
+   "deadline": "2026-12-16",
+   "deadline_note": null,
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713587",
+   "food": "직무",
+   "detail": "식품MD · 콘텐츠마케팅 · 퍼포먼스마케팅 · CD(크리에이티브디렉터) · SEO",
+   "salary": null,
+   "csn": "ZU5Vc0tIVVd6UnJDNHFwd3hYTUh0dz09",
+   "salary_note": "면접 후 결정",
+   "address": "서울 강남구 테헤란로 311 아남타워빌딩",
+   "quals": {
+    "certs": [],
+    "langs": [],
+    "majors": [],
+    "limits": [],
+    "text": "• 경력 5년 이상 ~ 8년 이하\n• 학력무관",
+    "pref": ""
+   },
+   "detail_checked": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "company": {
+    "type": "중소기업",
+    "founded": 2012,
     "industry": "임시 및 일용 인력 공급업"
    }
   },
@@ -14428,11 +14624,9 @@
    "deadline_note": null,
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55707757",
    "food": "직무",
-   "detail": "품질관리 · QC · QA · 조사분석",
+   "detail": "QA · QC · 품질관리 · 조사분석",
    "salary": null,
    "csn": "VXdUempua1lldzlETnNVZ3NpR1hZUT09",
-   "salary_note": "면접 후 결정",
-   "address": "서울 강남구 봉은사로 457 S&C TOWER 5, 6층",
    "quals": {
     "certs": [],
     "langs": [],
@@ -14445,6 +14639,8 @@
     "text": "• 상기 업무 또는 관련 분야 유경험자로 해당분야 2년 이상 경력자\n•\n식품안전 심사 경력자\n•\n식품/농축수산관련학과 전공자\n•\nMS Office 활용 가능자\n•\n지방출장 가능자/ 해외출장에 결격사유가 없는 자\n•\nBRC, IFS, FSSC22000, ISO9000 심사원 보유자 우대\n•\n부산권 거주자 우대 경력 2년 이상",
     "pref": ""
    },
+   "salary_note": "면접 후 결정",
+   "address": "서울 강남구 봉은사로 457 S&C TOWER 5, 6층",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -15132,8 +15328,6 @@
    "detail": "안전보건관리자 · 음식료 · 식품·푸드 · 한식당 · 중식당",
    "salary": null,
    "csn": "ak90M0NEdmpjWjRyL0JFUlZCcTBBdz09",
-   "salary_note": "면접 후 결정",
-   "address": "서울 서초구 동광로 80",
    "quals": {
     "certs": [],
     "langs": [],
@@ -15142,6 +15336,8 @@
     "text": "• 신입 가능\n• 학력무관\n• 산업안전기사 or 산업위생관리기사 자격 소지자(필수)\n• 산업안전보건법 이해도 보유",
     "pref": "• 간호사 관련 자격증 소지자\n• 관련 업무 경험자"
    },
+   "salary_note": "면접 후 결정",
+   "address": "서울 서초구 동광로 80",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -15706,6 +15902,58 @@
    }
   },
   {
+   "id": "saramin:55713793",
+   "source": "saramin",
+   "title": "신원산업(주) 식품첨가물 생산관리직 채용 (주임~대리)",
+   "org": "신원산업(주)",
+   "org_type": "중견·중소기업",
+   "jobs": [
+    "생산·공정관리"
+   ],
+   "emp": [
+    "정규직"
+   ],
+   "career": "경력",
+   "career_text": "경력3년↑",
+   "edu": "고졸 이상",
+   "regions": [
+    "충북"
+   ],
+   "region_text": "충북 음성군",
+   "posted": "2026-12-01",
+   "deadline": "2026-12-20",
+   "deadline_note": null,
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713793",
+   "food": "직무",
+   "detail": "기계조작원 · 생산관리 · 생산 · 기타제조업",
+   "salary": {
+    "kind": "posting",
+    "text": "조건 : 대리 3,500만원 이상(세전)/년 or 과장 4,000만원 이상(세전)/년 (상여금없슴)"
+   },
+   "csn": "cEdPZUVJUUxYTmZsenMzRnh6blJrUT09",
+   "address": "충북 음성군 덕호로 189",
+   "headcount": 1,
+   "quals": {
+    "certs": [],
+    "langs": [],
+    "majors": [],
+    "limits": [],
+    "text": "• 경력 3년 이상\n• 고등학교졸업이상",
+    "pref": ""
+   },
+   "detail_checked": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "company": {
+    "type": "중소기업",
+    "employees": 11,
+    "employees_src": "국민연금",
+    "revenue": "102억 522만원",
+    "revenue_eok": 102.05,
+    "founded": 1991,
+    "industry": "기타 식품 첨가물 제조업"
+   }
+  },
+  {
    "id": "saramin:55708705",
    "source": "saramin",
    "title": "[Costco Wholesale] 건강기능식품 & 일반식품 - 해외영업",
@@ -15732,8 +15980,6 @@
    "detail": "해외시장개척 · 해외영업 · 유통업 · 무역업 · 상사",
    "salary": null,
    "csn": "cFhGYjYrcXpBSk1ObVFqUGxBQ0JTdz09",
-   "salary_note": "면접 후 결정",
-   "address": "서울 강남구 도산대로 149, 진우빌딩 302호",
    "quals": {
     "certs": [
      "컴퓨터활용능력"
@@ -15744,6 +15990,8 @@
     "text": "• 경력 무관\n• 대학교졸업(4년)이상\n• 영어 능통자(원어민수준)\n• MS, AI 등 컴퓨터 활용능력\n• 해외출장 결격사유 없는 자\n• 운전가능자",
     "pref": "• Health & Beauty 카테고리 유경험자\n• 건강기능식품 & 일반식품 관련 지식 보유\n• 기본 무역실무 지식 보유\n• 기존 해외거래처 보유자\n• 해외소재 대학 졸업자"
    },
+   "salary_note": "면접 후 결정",
+   "address": "서울 강남구 도산대로 149, 진우빌딩 302호",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -15781,8 +16029,6 @@
    "detail": "식품연구 · 연구원 · 식음료 · 식품가공",
    "salary": null,
    "csn": "NFQzM0pqRzcvaUhQekFpVHF0MDdJUT09",
-   "salary_note": "ㆍ면접 후 결정",
-   "address": "ㆍ경남 사천시 사남면 공단1로 59-17 서강유업(주)",
    "quals": {
     "certs": [],
     "langs": [],
@@ -15791,6 +16037,8 @@
     "text": "인원\n개발팀\n(중앙 연구소)\nㆍ\n신제품 및 식품 소재 개발\n- 유제품, 음료 등 신제품 기획 및 레시피 개발\nㆍ\n시제품 제작 및 공정 검토\n- 신제품의 스케일업(Scale-Up) 검토 및\n제조 공정 최적화\nㆍ제품 품질 개선 및 원가 최적화\n- 기존 제품의 품질 개선 및 원가 절감 방안 연구\nㆍ연구소 적응 및 기초 업무 지원\n- 입사 후 선배 연구원과의 멘토링을 통해 기초\n업무부터 업무 범위를 넓히며 역량 강화\nㆍ학력 : 4년제 대학교 졸업 이상\n(졸업 예정자 포함)\nㆍ전공 : 자연과학계열\nㆍ경력 : 신입 또는 관련 경력 2년 이상\n보유자",
     "pref": "인원\n개발팀\n(중앙 연구소)\nㆍ\n신제품 및 식품 소재 개발\n- 유제품, 음료 등 신제품 기획 및 레시피 개발\nㆍ\n시제품 제작 및 공정 검토\n- 신제품의 스케일업(Scale-Up) 검토 및\n제조 공정 최적화\nㆍ제품 품질 개선 및 원가 최적화\n- 기존 제품의 품질 개선 및 원가 절감 방안 연구\nㆍ연구소 적응 및 기초 업무 지원\n- 입사 후 선배 연구원과의 멘토링을 통해 기초\n업무부터 업무 범위를 넓히며 역량 강화"
    },
+   "salary_note": "ㆍ면접 후 결정",
+   "address": "ㆍ경남 사천시 사남면 공단1로 59-17 서강유업(주)",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -16270,57 +16518,6 @@
     "revenue_eok": 854.85,
     "founded": 2002,
     "industry": "도시락류 제조업"
-   }
-  },
-  {
-   "id": "saramin:55631464",
-   "source": "saramin",
-   "title": "(주)덕산식품 증평공장과 함께 성장할 품질관리 담당자 모집",
-   "org": "(주)덕산식품",
-   "org_type": "중견·중소기업",
-   "jobs": [
-    "품질·식품안전",
-    "생산·공정관리"
-   ],
-   "emp": [
-    "정규직"
-   ],
-   "career": "경력",
-   "career_text": "경력3년↑",
-   "edu": "대졸(2~3년) 이상",
-   "regions": [
-    "충북"
-   ],
-   "region_text": "충북 증평군",
-   "posted": "2026-11-20",
-   "deadline": "2026-12-20",
-   "deadline_note": null,
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55631464",
-   "food": "직무",
-   "detail": "생산관리 · QC · 공정설계 · 품질분석 · 품질관리",
-   "salary": null,
-   "csn": "d0FuakJnMWg1OHUxTlRhUkM0R1BTZz09",
-   "quals": {
-    "certs": [],
-    "langs": [],
-    "majors": [],
-    "limits": [],
-    "text": "• 경력 3년 이상\n• 대학졸업(2,3년)이상\n• 식품 품질관리 실무 경험이 있으신 분\n• 생산 현장 점검과 기록이 익숙하신 분\n• 위생·품질 기준을 준수할 수 있는 분\n• 문서 작성과 보고를 꼼꼼히 하시는 분\n• 부서와 원활히 소통하며 협업하시는 분",
-    "pref": "• HACCP, FSSC22000 운영·점검 경험이 있으신 분\n• 식품 관련 법규 이해가 있으신 분\n• 외부 Audit 대응 경험이 있으신 분\n• 미생물·이화학 검사 경험이 있으신 분\n• 공정 개선 활동에 참여해보신 분"
-   },
-   "salary_note": "면접 후 결정",
-   "address": "충북 증평군 도안면 노암로 129",
-   "headcount": 1,
-   "detail_checked": "2026-11-23",
-   "first_seen": "2026-11-23",
-   "company": {
-    "type": "중소기업",
-    "employees": 57,
-    "employees_src": "국민연금",
-    "revenue": "487억 1,922만원",
-    "revenue_eok": 487.19,
-    "founded": 1989,
-    "industry": "떡류 제조업"
    }
   },
   {
@@ -17201,7 +17398,7 @@
    "deadline_note": null,
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55692103",
    "food": "직무",
-   "detail": "영업마케팅 · 해외시장개척 · B2B · B2C · 기획MD",
+   "detail": "기획MD · 브랜드MD · 식품 · 가공식품 · 영업마케팅",
    "salary": null,
    "csn": "S25tQ2puRnlka3I3WEJYbTN6b1hRZz09",
    "quals": {
@@ -18050,56 +18247,6 @@
    }
   },
   {
-   "id": "saramin:55641193",
-   "source": "saramin",
-   "title": "아워홈 경기/강원권 골프장 홀서비스/영양사/조리사/조리원 채용",
-   "org": "(주)아워홈",
-   "org_type": "대기업·주요 식품기업",
-   "jobs": [
-    "영양사·급식·조리"
-   ],
-   "emp": [
-    "정규직",
-    "계약직"
-   ],
-   "career": "무관",
-   "career_text": "경력무관",
-   "edu": "무관",
-   "regions": [
-    "서울"
-   ],
-   "region_text": "서울 강서구",
-   "posted": "2026-11-23",
-   "deadline": "2026-12-23",
-   "deadline_note": null,
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55641193",
-   "food": "직무",
-   "detail": "매장매니저 · 부주방장 · 조리사 · 주방장 · 지배인",
-   "salary": null,
-   "csn": "U2NDRG9rRTB3NGlyOWk2Q2pHN1NPdz09",
-   "quals": {
-    "certs": [],
-    "langs": [],
-    "majors": [],
-    "limits": [],
-    "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관",
-    "pref": ""
-   },
-   "salary_note": "면접 후 결정",
-   "address": "서울 강서구 마곡중앙10로 91 아워홈 마곡 식품연구센터",
-   "detail_checked": "2026-11-23",
-   "first_seen": "2026-11-23",
-   "company": {
-    "type": "대기업",
-    "employees": 7182,
-    "employees_src": "국민연금",
-    "revenue": "2조 2,070억 6,593만원",
-    "revenue_eok": 22070.66,
-    "founded": 2000,
-    "industry": "기관 구내식당업"
-   }
-  },
-  {
    "id": "saramin:55649787",
    "source": "saramin",
    "title": "[페어몬트 앰배서더 서울 호텔] 식음 F&B 부문 신입/경력 채용",
@@ -18478,6 +18625,56 @@
     "revenue": "9,125억 2,929만원",
     "revenue_eok": 9125.29,
     "founded": 1995,
+    "industry": "기관 구내식당업"
+   }
+  },
+  {
+   "id": "saramin:55641193",
+   "source": "saramin",
+   "title": "아워홈 경기/강원권 골프장 홀서비스/영양사/조리사/조리원 채용",
+   "org": "(주)아워홈",
+   "org_type": "대기업·주요 식품기업",
+   "jobs": [
+    "영양사·급식·조리"
+   ],
+   "emp": [
+    "정규직",
+    "계약직"
+   ],
+   "career": "무관",
+   "career_text": "경력무관",
+   "edu": "무관",
+   "regions": [
+    "서울"
+   ],
+   "region_text": "서울 강서구",
+   "posted": "2026-11-23",
+   "deadline": "2026-12-23",
+   "deadline_note": null,
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55641193",
+   "food": "직무",
+   "detail": "영양사 · 조리사 · 주방 · 주방장 · 요리사",
+   "salary": null,
+   "csn": "U2NDRG9rRTB3NGlyOWk2Q2pHN1NPdz09",
+   "quals": {
+    "certs": [],
+    "langs": [],
+    "majors": [],
+    "limits": [],
+    "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관",
+    "pref": ""
+   },
+   "salary_note": "면접 후 결정",
+   "address": "서울 강서구 마곡중앙10로 91 아워홈 마곡 식품연구센터",
+   "detail_checked": "2026-11-23",
+   "first_seen": "2026-11-23",
+   "company": {
+    "type": "대기업",
+    "employees": 7182,
+    "employees_src": "국민연금",
+    "revenue": "2조 2,070억 6,593만원",
+    "revenue_eok": 22070.66,
+    "founded": 2000,
     "industry": "기관 구내식당업"
    }
   },
@@ -20191,7 +20388,11 @@
    "address": "서울 강남구 삼성로119길 14 주호빌딩",
    "headcount": 2,
    "detail_checked": "2026-11-30",
-   "first_seen": "2026-11-30"
+   "first_seen": "2026-11-30",
+   "company": {
+    "type": "중소기업",
+    "industry": "제과점업"
+   }
   },
   {
    "id": "saramin:55692581",
@@ -20954,8 +21155,6 @@
    "detail": "상담간호사 · 상담실장 · 영업지원 · 식품/음료판매 · 의료기기영업",
    "salary": null,
    "csn": "dGY4VkhabTNLVWYrK015ZUVTTWxwZz09",
-   "salary_note": "면접 후 결정",
-   "address": "세종 한누리대로 2265 세종메디컬센터",
    "quals": {
     "certs": [],
     "langs": [],
@@ -20964,6 +21163,8 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관, 졸업 예정자 지원가능",
     "pref": "• 간호사 우대\n• 영양사 우대\n• 경력자 우대"
    },
+   "salary_note": "면접 후 결정",
+   "address": "세종 한누리대로 2265 세종메디컬센터",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -25491,8 +25692,6 @@
    "detail": "식품MD · 온라인MD · 브랜드MD · 유통MD · 리테일MD",
    "salary": null,
    "csn": "aHNvc1QrV1lyYXk5NWFYVVVFM2t0Zz09",
-   "salary_note": "연봉 은 협의 가능하고, 전 진장대비 당연히 올려드립니다.",
-   "address": "서울 강남구 선릉로 551 새롬빌딩",
    "quals": {
     "certs": [],
     "langs": [],
@@ -25501,6 +25700,8 @@
     "text": "- 이커머스/온라인 MD 실무 경력 3년 이상\n- 상품 소싱부터 판매까지 직접 해 보신 분\n- 스마트스토어, 쿠팡 등 오픈마켓 운영 경험이 있으신 분",
     "pref": "- 자사몰 또는 개인 스토어를 직접 운영해 보신 분\n- 해외 소싱(중국·일본 등) 경험이 있으신 분\n- 판매 데이터를 바탕으로 상품·가격 전략을 세워 보신 분\n- 새로운 툴을 써 보는 것을 좋아하시는 분"
    },
+   "salary_note": "연봉 은 협의 가능하고, 전 진장대비 당연히 올려드립니다.",
+   "address": "서울 강남구 선릉로 551 새롬빌딩",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -26392,56 +26593,6 @@
    }
   },
   {
-   "id": "saramin:55687031",
-   "source": "saramin",
-   "title": "커피프랜차이즈 [더벤티] 상품개발팀 음료/요거트 개발 경력직",
-   "org": "(주)에스앤씨세인",
-   "org_type": "중견·중소기업",
-   "jobs": [
-    "R&D·제품개발",
-    "행정·사무"
-   ],
-   "emp": [
-    "정규직"
-   ],
-   "career": "경력",
-   "career_text": "경력 1~7년",
-   "edu": "무관",
-   "regions": [
-    "서울"
-   ],
-   "region_text": "서울 구로구",
-   "posted": "2026-11-27",
-   "deadline": "2026-12-27",
-   "deadline_note": null,
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55687031",
-   "food": "직무",
-   "detail": "식품연구 · R&D · 메뉴개발 · R&D기획 · 바리스타",
-   "salary": null,
-   "csn": "MWE3MWFOZVhVWmk0WUd3RkN1YkFxQT09",
-   "quals": {
-    "certs": [],
-    "langs": [],
-    "majors": [
-     "식품"
-    ],
-    "limits": [],
-    "text": "상품개발팀\n음료개발\n대리~과장급\n(경력 4년~11년)\n주임~대리급\n(경력 1년~7년)\nㆍ카페시장 트렌드 분석을 통한\n새로운 아이디어와 사업기회 도출\nㆍ음료 메뉴기획 /\n개발\nㆍ\n제조음료 제품개발 및 TEST\nㆍ\n메뉴레시피 공정서 제조프로세수립\n원가 , 품질관리\nㆍ\n메뉴 영양성분 /원산지 업데이트\nㆍNPD 출시 및 유관부서 협업 커뮤니케이션\n[\nㆍ관련업무\n: 관련업무 1년이상 경력",
-    "pref": "ㆍ우대학과\n: 식품계열 관련학과 전공자\nㆍ\n동종업계 프랜차이즈\n기획/개발\n경력자우대\nㆍ\n요거트, 아이스크림 프랜차이즈\n기획/ 개발 경력자 우대\nㆍ식음료 관련 자격증\n※ 포트폴리오 제출 필수\n요거트 /\n아이스크림\n주임~대리급\n(경력 1년~7년)\n※\n계약기간\n채용 시 ~28.02까지\n(육아휴직 대체근무)\nㆍ 요거트&아이스크림\n제품개발 및 TEST\nㆍ국내시장 트렌드 분석 및 경쟁사\n시장동향 파악\nㆍ 메뉴 레시피,공정서,제조프로세스 수립\n원가,품질관리\nㆍ 메뉴 영양성분/원산지 업데이트\nㆍ NPD 출시 및 유관부서 협업,커뮤니케이션\n■"
-   },
-   "detail_checked": "2026-11-27",
-   "first_seen": "2026-11-27",
-   "company": {
-    "type": "중소기업",
-    "employees": 145,
-    "employees_src": "국민연금",
-    "revenue": "992억 3,860만원",
-    "revenue_eok": 992.39,
-    "founded": 2015,
-    "industry": "경영 컨설팅업"
-   }
-  },
-  {
    "id": "saramin:55687001",
    "source": "saramin",
    "title": "R&D 및 품질관리 연구원 모집합니다",
@@ -27051,57 +27202,6 @@
     "revenue_eok": 52.18,
     "founded": 2009,
     "industry": "기타 과실ㆍ채소 가공 및 저장 처리업"
-   }
-  },
-  {
-   "id": "saramin:55685842",
-   "source": "saramin",
-   "title": "(주)덕산식품 증평공장 품질관리 담당자를 찾고 있어요",
-   "org": "(주)덕산식품",
-   "org_type": "중견·중소기업",
-   "jobs": [
-    "품질·식품안전",
-    "생산·공정관리"
-   ],
-   "emp": [
-    "정규직"
-   ],
-   "career": "경력",
-   "career_text": "경력3년↑",
-   "edu": "대졸(2~3년) 이상",
-   "regions": [
-    "충북"
-   ],
-   "region_text": "충북 증평군",
-   "posted": "2026-11-27",
-   "deadline": "2026-12-27",
-   "deadline_note": null,
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55685842",
-   "food": "직무",
-   "detail": "생산관리 · QC · 공정설계 · 품질분석 · 품질관리",
-   "salary": null,
-   "csn": "d0FuakJnMWg1OHUxTlRhUkM0R1BTZz09",
-   "quals": {
-    "certs": [],
-    "langs": [],
-    "majors": [],
-    "limits": [],
-    "text": "• 경력 3년 이상\n• 대학졸업(2,3년)이상\n• 식품 품질관리 실무 경험이 있으신 분\n• 생산 현장 점검과 기록이 익숙하신 분\n• 위생·품질 기준을 준수할 수 있는 분\n• 문서 작성과 보고를 꼼꼼히 하시는 분\n• 부서와 원활히 소통하며 협업하시는 분",
-    "pref": "• HACCP, FSSC22000 운영·점검 경험이 있으신 분\n• 식품 관련 법규 이해가 있으신 분\n• 외부 Audit 대응 경험이 있으신 분\n• 미생물·이화학 검사 경험이 있으신 분\n• 공정 개선 활동에 참여해보신 분"
-   },
-   "salary_note": "면접 후 결정",
-   "address": "충북 증평군 도안면 노암로 129",
-   "headcount": 1,
-   "detail_checked": "2026-11-27",
-   "first_seen": "2026-11-27",
-   "company": {
-    "type": "중소기업",
-    "employees": 57,
-    "employees_src": "국민연금",
-    "revenue": "487억 1,922만원",
-    "revenue_eok": 487.19,
-    "founded": 1989,
-    "industry": "떡류 제조업"
    }
   },
   {
@@ -29047,7 +29147,6 @@
     "text": "연봉 3,732만원"
    },
    "csn": "bDd0L29xQmJWa3NZZXlQT3h1SnhTZz09",
-   "address": "서울 은평구 수색로 242, 흥남빌딩 3층",
    "quals": {
     "certs": [],
     "langs": [],
@@ -29056,6 +29155,7 @@
     "text": "• 신입\n• 대학졸업(2,3년)이상",
     "pref": ""
    },
+   "address": "서울 은평구 수색로 242, 흥남빌딩 3층",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -29511,52 +29611,6 @@
     "type": "중소기업",
     "founded": 2007,
     "industry": "김치류 제조업"
-   }
-  },
-  {
-   "id": "saramin:55692298",
-   "source": "saramin",
-   "title": "주얼리 판매직 (예물판매) 신입/경력 채용",
-   "org": "(주)디일공이",
-   "org_type": "중견·중소기업",
-   "jobs": [
-    "영업·마케팅·MD"
-   ],
-   "emp": [
-    "정규직",
-    "계약직"
-   ],
-   "career": "신입·경력",
-   "career_text": "신입·경력",
-   "edu": "무관",
-   "regions": [
-    "대구"
-   ],
-   "region_text": "대구 중구",
-   "posted": "2026-11-27",
-   "deadline": "2026-12-27",
-   "deadline_note": null,
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55692298",
-   "food": "직무",
-   "detail": "가구판매 · 가전판매 · 귀금속판매 · 상조영업 · 식품/음료판매",
-   "salary": null,
-   "csn": "K3RZU2tlQ1JUNkxsVXl2Wmp0Tjk2dz09",
-   "quals": {
-    "certs": [],
-    "langs": [],
-    "majors": [],
-    "limits": [],
-    "text": "• 신입 / 경력 1년 이상 ~ 3년 이하\n• 학력무관, 졸업 예정자 지원가능\n• 주말근무 필수( 주중 2일 휴무, 월차1회,반차 2회\n(주말 매출이 90%라 )\n•",
-    "pref": "• 상담에 자신있는분\n동종업계 경력 우대\n•"
-   },
-   "salary_note": "면접 후 결정",
-   "address": "대구 중구 동덕로 51",
-   "detail_checked": "2026-11-28",
-   "first_seen": "2026-11-28",
-   "company": {
-    "type": "중소기업",
-    "employees": 21,
-    "employees_src": "국민연금"
    }
   },
   {
@@ -31100,6 +31154,191 @@
    }
   },
   {
+   "id": "saramin:55713336",
+   "source": "saramin",
+   "title": "카페 스테이블모먼트 월배점 직원채용 (경력무관)",
+   "org": "(주)신원아이엔디",
+   "org_type": "중견·중소기업",
+   "jobs": [
+    "기타"
+   ],
+   "emp": [
+    "정규직"
+   ],
+   "career": "무관",
+   "career_text": "경력무관",
+   "edu": "무관",
+   "regions": [
+    "대구"
+   ],
+   "region_text": "대구 달서구",
+   "posted": "2026-11-30",
+   "deadline": "2026-12-30",
+   "deadline_note": null,
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713336",
+   "food": "직무",
+   "detail": "카페 · 음식료 · 식품·푸드 · 제과제빵점 · 프랜차이즈",
+   "salary": {
+    "kind": "posting",
+    "text": "월급 232만원"
+   },
+   "csn": "RWU4SnBVSkl0NElucTBWZENORnYwdz09",
+   "address": "대구 달서구 조암남로32길 24",
+   "quals": {
+    "certs": [],
+    "langs": [],
+    "majors": [],
+    "limits": [],
+    "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관",
+    "pref": ""
+   },
+   "detail_checked": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "company": {
+    "type": "중소기업",
+    "employees": 18,
+    "employees_src": "국민연금",
+    "revenue": "26억 7,708만원",
+    "revenue_eok": 26.77,
+    "founded": 2014,
+    "industry": "커피 전문점"
+   }
+  },
+  {
+   "id": "saramin:55713335",
+   "source": "saramin",
+   "title": "스테이블모먼트 월배점 정규직 바리스타 채용합니다(경력무관)",
+   "org": "(주)신원아이엔디",
+   "org_type": "중견·중소기업",
+   "jobs": [
+    "기타"
+   ],
+   "emp": [
+    "정규직"
+   ],
+   "career": "무관",
+   "career_text": "경력무관",
+   "edu": "무관",
+   "regions": [
+    "대구"
+   ],
+   "region_text": "대구 달서구",
+   "posted": "2026-11-30",
+   "deadline": "2026-12-30",
+   "deadline_note": null,
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713335",
+   "food": "직무",
+   "detail": "바리스타 · 카페매니저 · 카페 · 음식료 · 식품·푸드",
+   "salary": {
+    "kind": "posting",
+    "text": "월급 232만원"
+   },
+   "csn": "RWU4SnBVSkl0NElucTBWZENORnYwdz09",
+   "address": "대구 달서구 조암남로32길 24",
+   "quals": {
+    "certs": [],
+    "langs": [],
+    "majors": [],
+    "limits": [],
+    "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관",
+    "pref": "• 해당직무 근무경험\n• 스케줄 근무 가능한 자\n• 바리스타"
+   },
+   "detail_checked": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "company": {
+    "type": "중소기업",
+    "employees": 18,
+    "employees_src": "국민연금",
+    "revenue": "26억 7,708만원",
+    "revenue_eok": 26.77,
+    "founded": 2014,
+    "industry": "커피 전문점"
+   }
+  },
+  {
+   "id": "saramin:55712097",
+   "source": "saramin",
+   "title": "[신입·경력] Commerce & Product MD(3년이내)",
+   "org": "(주)와이즈엘리테일",
+   "org_type": "중견·중소기업",
+   "jobs": [
+    "영업·마케팅·MD",
+    "생산·공정관리"
+   ],
+   "emp": [
+    "정규직",
+    "계약직"
+   ],
+   "career": "무관",
+   "career_text": "경력무관",
+   "edu": "대졸(4년) 이상",
+   "regions": [
+    "서울"
+   ],
+   "region_text": "서울 서초구",
+   "posted": "2026-11-30",
+   "deadline": "2026-12-30",
+   "deadline_note": null,
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55712097",
+   "food": "직무",
+   "detail": "건강기능식품 · 식품 · 식품MD · 가공식품 · 온라인MD",
+   "salary": null,
+   "csn": "Y0dKM2lTZ0FXNlA4U2VQNG4relZ4dz09",
+   "salary_note": "면접 후 결정",
+   "address": "서울 서초구 방배천로34길 2",
+   "quals": {
+    "certs": [],
+    "langs": [],
+    "majors": [],
+    "limits": [],
+    "text": "- 신입 및 경력 지원 가능(3년이내)\n- 졸업예정자 지원 가능\n- 식품, 소비재, 브랜드 및 커머스에 관심이 있는 분\n- 상품기획, 상품개발, 제조사 협업 및 유통 경험 우대\n- 학업, 아르바이트, 인턴, 프로젝트 등에서 책임감을 가지고 역할을 수행한 경험이 있는 분\n- Excel, Google Workspace, Notion, ChatGPT,Canva,Figma등 디지털 도구 활용에 적극적인 분\n- 해외시장에 관심이 있거나 외국어 활용이 가능한 분 우대\n[GROW WITH YSEL | 와이즈엘에서의 성장]\n와이즈엘에서 MD는 단순히 상품을 등록하고 관리하는 사람이 아닙니다.\n상품의 발견부터 기획, 개발, 제조, 영업, 유통, 마케팅까지 하나의 상품이 실제 비즈니스가 되는 전반적인 과정을 경험합니다.\n장기적으로는 자신이 담당하는 상품과 브랜드를 주도적으로 성장시키고, 새로운 사업 기회까지 만들어낼 수 있는 MD로 성장하는 것을 지향합니다.\n• 경력 무관 (신입 지원 가능)\n• 대학교졸업(4년)이상, 졸업 예정자 지원가능",
+    "pref": "- 신입 및 경력 지원 가능(3년이내)\n- 졸업예정자 지원 가능\n- 식품, 소비재, 브랜드 및 커머스에 관심이 있는 분\n- 상품기획, 상품개발, 제조사 협업 및 유통 경험 우대\n- 학업, 아르바이트, 인턴, 프로젝트 등에서 책임감을 가지고 역할을 수행한 경험이 있는 분\n- Excel, Google Workspace, Notion, ChatGPT,Canva,Figma등 디지털 도구 활용에 적극적인 분\n- 해외시장에 관심이 있거나 외국어 활용이 가능한 분 우대\n[GROW WITH YSEL | 와이즈엘에서의 성장]\n와이즈엘에서 MD는 단순히 상품을 등록하고 관리하는 사람이 아닙니다.\n상품의 발견부터 기획, 개발, 제조, 영업, 유통, 마케팅까지 하나의 상품이 실제 비즈니스가 되는 전반적인 과정을 경험합니다.\n장기적으로는 자신이 담당하는 상품과 브랜드를 주도적으로 성장시키고, 새로운 사업 기회까지 만들어낼 수 있는 MD로 성장하는 것을 지향합니다."
+   },
+   "detail_checked": "2026-12-01",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "saramin:55711989",
+   "source": "saramin",
+   "title": "초정담 생산팀 정규직 채용 공고(신입 지원 가능)",
+   "org": "초정담",
+   "org_type": "중견·중소기업",
+   "jobs": [
+    "생산·공정관리"
+   ],
+   "emp": [
+    "정규직"
+   ],
+   "career": "무관",
+   "career_text": "경력무관",
+   "edu": "무관",
+   "regions": [
+    "충북"
+   ],
+   "region_text": "충북 청주시 청원구",
+   "posted": "2026-11-30",
+   "deadline": "2026-12-30",
+   "deadline_note": null,
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55711989",
+   "food": "직무",
+   "detail": "생산 · 식품가공",
+   "salary": {
+    "kind": "posting",
+    "text": "연봉 3,720만원"
+   },
+   "csn": "QWc3S3RHeE1zTGs5dHE1eG5ZRlo1UT09",
+   "detail_checked": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "company": {
+    "type": "중소기업",
+    "employees": 10,
+    "employees_src": "국민연금",
+    "revenue": "23억 4,845만원",
+    "revenue_eok": 23.48,
+    "industry": "기타 식사용 가공처리 조리식품 제조업"
+   }
+  },
+  {
    "id": "saramin:55710661",
    "source": "saramin",
    "title": "온라인 MD 모집",
@@ -31128,8 +31367,6 @@
    "detail": "건강기능식품 · 식품 · 가공식품 · 온라인MD · 기획MD",
    "salary": null,
    "csn": "S0xOdEh6QUJ0aEI3SmdiMlFYSmljUT09",
-   "salary_note": "면접 후 결정",
-   "address": "서울 성동구 아차산로11가길 7 아스테리아 303호",
    "quals": {
     "certs": [],
     "langs": [],
@@ -31138,6 +31375,8 @@
     "text": "",
     "pref": "ㆍ유관업무 경력자\nㆍ센스있고 활기차며, 능동적인 성격의 소유자\nㆍ운영솔루션 (사방넷, 오클릭) 사용 가능자 우대\nㆍ패션&리빙&유아 카테고리 경험자 우대\nㆍPhotoshop 사용가능자 우대 (상세페이지 및 디자인수정가능 스킬)"
    },
+   "salary_note": "면접 후 결정",
+   "address": "서울 성동구 아차산로11가길 7 아스테리아 303호",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01"
   },
@@ -31173,8 +31412,6 @@
     "text": "연봉 3,600만원"
    },
    "csn": "OUxhSUJrUFNCdGZwQU1BZHZCMTBuUT09",
-   "address": "부산 기장군 장안읍 오리산단로 164",
-   "headcount": 1,
    "quals": {
     "certs": [],
     "langs": [],
@@ -31183,6 +31420,8 @@
     "text": "• 신입 / 경력 1년 이상\n• 대학졸업(2,3년)이상\nMD\n(0명)",
     "pref": ""
    },
+   "address": "부산 기장군 장안읍 오리산단로 164",
+   "headcount": 1,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -31224,7 +31463,6 @@
     "text": "월급 320만원 이상 (경력에 따라 협의가능)"
    },
    "csn": "VXNCc01jZnJiaXcrelNQeE0yQTlYQT09",
-   "address": "부산 기장군 일광로 582-22",
    "quals": {
     "certs": [],
     "langs": [],
@@ -31233,6 +31471,7 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관\n📋 근무시간\n•평일 및 주말 공휴일 10:00~20:00\n•휴게시간 : 평일 15:00~17:00 (2시간)\n주말 및 공휴일: 15:30~16:30 (1시간)\n•휴무 : 월 4회 및 연차 및 공휴일 대체휴무 부여\n📋 복리후생\n•4대보험가입 및 퇴직금지급\n•매출에 따른 인센티브 지급\n•중식제공, 주차지원\n•근로자의날 및 명절 선물\n•직원할일 20%, 계열사 할인혜택",
     "pref": ""
    },
+   "address": "부산 기장군 일광로 582-22",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01"
   },
@@ -31264,9 +31503,6 @@
    "detail": "건강기능식품 · 상품관리 · 브랜드관리 · 영업마케팅 · 브랜드기획",
    "salary": null,
    "csn": "OVZPcXFLOXhkVllEUDFZNFE4clQrUT09",
-   "salary_note": "면접 후 결정",
-   "address": "충남 천안시 서북구 불당25로 226 골든스퀘어Ⅱ 305호",
-   "headcount": 1,
    "quals": {
     "certs": [],
     "langs": [],
@@ -31275,6 +31511,9 @@
     "text": "• 경력 3년 이상\n• 학력무관\n•자사몰(D2C) 또는 온라인 브랜드에서 제품 기획부터 런칭, 운영까지 끝까지 해본 유경험자 (건강식품,\n뷰티, 식품 우대)",
     "pref": ""
    },
+   "salary_note": "면접 후 결정",
+   "address": "충남 천안시 서북구 불당25로 226 골든스퀘어Ⅱ 305호",
+   "headcount": 1,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -31343,8 +31582,6 @@
    "detail": "제조 · 식품가공",
    "salary": null,
    "csn": "RGtmV1NVN0NrbW50M2h1T1NEZDFWQT09",
-   "salary_note": "면접 후 결정",
-   "address": "경기 성남시 중원구 사기막골로 122",
    "quals": {
     "certs": [],
     "langs": [],
@@ -31353,6 +31590,8 @@
     "text": "• 경력 (연수 무관)\n• 학력무관",
     "pref": "• 즉시 출근 가능자\n• 장기 근무 가능자"
    },
+   "salary_note": "면접 후 결정",
+   "address": "경기 성남시 중원구 사기막골로 122",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01"
   },
@@ -31384,8 +31623,6 @@
    "detail": "영업 · 기타제조업",
    "salary": null,
    "csn": "Rmd6bWNsOHhRK0czeWF3aUE3bUNpZz09",
-   "salary_note": "연봉 협의 가능 (기존 연봉 + α)",
-   "address": "서울 강남구 논현동 .",
    "quals": {
     "certs": [],
     "langs": [],
@@ -31394,6 +31631,8 @@
     "text": "• 경력 5년 이상\n• 대학교졸업(4년)이상\n• 학력: 대졸 이상\n• 경력: 건강기능식품 OEM/ODM 회사 영업 경력 5년 이상",
     "pref": "• 대형 건강기능식품 OEM/ODM사 영업 경력자\n• 주요 브랜드사·유통사 고객 네트워크 보유자\n• 영업 조직 관리 및 팀 리딩 경험자"
    },
+   "salary_note": "연봉 협의 가능 (기존 연봉 + α)",
+   "address": "서울 강남구 논현동 .",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -31469,8 +31708,6 @@
    "detail": "품질관리 · 무역경리 · 생산관리 · 회계 · 식품가공",
    "salary": null,
    "csn": "OXdaR0x1R0RSd2NhMmdPOVdLZGtEZz09",
-   "salary_note": "면접 후 결정",
-   "address": "경북 영천시 대전길 102",
    "quals": {
     "certs": [],
     "langs": [],
@@ -31479,6 +31716,8 @@
     "text": "• 학력: 초대졸 이상\n• 긍정적인 마인드 및 원활한 커뮤니케이션 능력 보유자\n• 신입\n• 학력무관",
     "pref": ""
    },
+   "salary_note": "면접 후 결정",
+   "address": "경북 영천시 대전길 102",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -31518,8 +31757,6 @@
    "detail": "단순생산직 · 식품가공",
    "salary": null,
    "csn": "WU9hS2orL3k2ZU1NUEN4NnNXUkdGQT09",
-   "salary_note": "면접 후 결정",
-   "address": "충북 음성군 감곡면 음성로 2354-6",
    "quals": {
     "certs": [],
     "langs": [],
@@ -31528,6 +31765,8 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 고등학교졸업이상",
     "pref": "• 보유역량: 인근거주자, 차량소지자,"
    },
+   "salary_note": "면접 후 결정",
+   "address": "충북 음성군 감곡면 음성로 2354-6",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -31568,9 +31807,6 @@
    "detail": "식품 · 식품MD · 식품/음료판매 · 가공식품 · 식품/음료영업",
    "salary": null,
    "csn": "aWVSbkpTMS9IZHh0UjlQaC9mN1llUT09",
-   "salary_note": "면접 후 결정",
-   "address": "충남 천안시 서북구 봉정로 366 상가동 403호",
-   "headcount": 1,
    "quals": {
     "certs": [],
     "langs": [],
@@ -31579,6 +31815,9 @@
     "text": "• 식품관련 업종 종사자 우대\n• 대학졸업(2,3년)이상",
     "pref": "· 학력 : 전문대졸 (2년제) 이상\n· 신입/경력 : 신입 지원 가능 / 경력 : 1~2년 이상 (사원, 대리 팀원급)\n· 1동 운전 가능자\n· 해외 여행 및 건강 상의 결격 사유가 없는자"
    },
+   "salary_note": "면접 후 결정",
+   "address": "충남 천안시 서북구 봉정로 366 상가동 403호",
+   "headcount": 1,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -31700,7 +31939,6 @@
     "text": "연봉 3,000만원"
    },
    "csn": "dGh2OG9wNVhlMW5KOWFrYXl4dU9SQT09",
-   "address": "울산 울주군 온산읍 회학3길 34 (주)화성",
    "quals": {
     "certs": [],
     "langs": [],
@@ -31709,6 +31947,7 @@
     "text": "• 경력 10년 이상 ~ 20년 이하\n• 학력무관\n• 단체급식 조리 업무의 실무 경험을 보유하신 분 (25명 내외)\n• 식품 위생 및 안전 기준을 준수하실 수 있는 분\n• 다양한 식단을 안정적으로 조리하실 수 있는 분",
     "pref": "• 사업장 사내 식당 운영 경험을 보유하신 분\n• 식재료 직접 구매 및 재고 관리 경험이 있으신 분\n• 대량 조리와 배식 운영에 능숙하신 분\n• 자차를 이용하여 출퇴근 가능하신 분"
    },
+   "address": "울산 울주군 온산읍 회학3길 34 (주)화성",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01"
   },
@@ -31786,8 +32025,6 @@
    "detail": "식품 · 축산",
    "salary": null,
    "csn": "TlFSVTF4YTR5dXphQ1BlenZVZENXUT09",
-   "salary_note": "면접 후 결정",
-   "address": "경기 광주시 도척면 도척로765번길 77-7",
    "quals": {
     "certs": [],
     "langs": [],
@@ -31796,6 +32033,8 @@
     "text": "• 경력 1년 이상\n• 학력무관\n• 자차 출 퇴근 가능한 분\n• 식품회사 근무에 결격 사유가 없는 분",
     "pref": "• 차량 소지자"
    },
+   "salary_note": "면접 후 결정",
+   "address": "경기 광주시 도척면 도척로765번길 77-7",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -31837,8 +32076,6 @@
    "detail": "건강식품판매 · 온라인MD · 화장품판매 · 쇼핑몰 · 가전판매",
    "salary": null,
    "csn": "Wkx0NnZtWHpZZ0NhZGlmbkN3Q1ExZz09",
-   "salary_note": "면접 후 결정",
-   "address": "서울 영등포구 국회대로72길 22 가든빌딩",
    "quals": {
     "certs": [
      "컴퓨터활용능력"
@@ -31849,6 +32086,8 @@
     "text": "• 경력 3년 이상\n• 집요함 : \"재고가 쌓이는 꼴을 못 봐서 어떻게든 기획전을 열어 팔아치워 본\" 경험이나 의지가 있는 분\n• 통합적 사고 : MD 업무와 마케팅 업무를 별개로 보지 않고 \"매출\"이라는 하나의 목표로 연결할 수 있는 분\n•\n개인 성과에 그치지 않고, 소싱·디자인·물류·CS 등 유관 부서를 아우르며 이끌 수 있는 분(팀장급)",
     "pref": "ㆍ영어가능자\nㆍ중국어가능자\nㆍ컴퓨터활용능력 우수자\nㆍ제 2외국어 가능자(프랑스어,스\n페인어, 이탈리어, 등)\nㆍ프리젠테이션, 엑셀 등 문서작성 능력우수자\nㆍ포토샵 능숙자\nㆍ전자기기·생활가전 수입 소싱이나 KC·전파인증 등 흐름을 이해하고 계신 분"
    },
+   "salary_note": "면접 후 결정",
+   "address": "서울 영등포구 국회대로72길 22 가든빌딩",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -31886,9 +32125,6 @@
    "detail": "무역경리 · 구매관리 · 유통업 · 무역업 · 수입유통",
    "salary": null,
    "csn": "UE0ycHNldm9PTi9xcGpZQXVQb3JTZz09",
-   "salary_note": "면접 후 결정",
-   "address": "경기 하남시 미사강변서로 25 미사 테스타타워 지식산업센터 982호,983호",
-   "headcount": 1,
    "quals": {
     "certs": [
      "컴퓨터활용능력"
@@ -31899,6 +32135,9 @@
     "text": "• 경력 (연수 무관)\n• 대학졸업(2,3년)이상\n학력: 초대졸 이상 (전공 무관)\n경력: 무관 (신입 지원 가능 / 유관업무 경력 1~3년 이상 우대)\n필수역량:\nMS Office(특히 엑셀 함수 및 데이터 정리) 활용 능력이 원활하신 분\n숫자 감각이 뛰어나고 꼼꼼하며 책임감이 강하신 분\n유관 부서 및 거래처와의 원활한 커뮤니케이션 능력을 갖추신 분",
     "pref": "이카운트(Ecount) 등 ERP 프로그램 사용 경험자\n식품·식자재 유통, 무역·물류, B2B 영업관리/경리 유관 업무 경력자\n회계·사무 관련 자격증 소지자 (전산회계, 컴퓨터활용능력 등)\n인근 거주자 및 즉시 출근 가능자"
    },
+   "salary_note": "면접 후 결정",
+   "address": "경기 하남시 미사강변서로 25 미사 테스타타워 지식산업센터 982호,983호",
+   "headcount": 1,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -31988,8 +32227,6 @@
    "detail": "식품 · 품질관리 · QC · 기계조작원 · 단순생산직",
    "salary": null,
    "csn": "WWFURDhTUlBrcWRqTDJuckF3eTVFQT09",
-   "salary_note": "면접 후 결정",
-   "address": "경기 평택시 원평로39번길 4",
    "quals": {
     "certs": [],
     "langs": [],
@@ -31998,6 +32235,8 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관\n• 초보가능\n• 자차우대",
     "pref": "• 장기 근무 가능하신\n• 근태 좋으신 분"
    },
+   "salary_note": "면접 후 결정",
+   "address": "경기 평택시 원평로39번길 4",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -32084,7 +32323,6 @@
     "text": "월급 230만원"
    },
    "csn": "OElUMzZJMEhFQUI3ZlJGSGxVdGlXZz09",
-   "address": "충북 청주시 흥덕구 신전로 76-3",
    "quals": {
     "certs": [],
     "langs": [],
@@ -32093,6 +32331,7 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관\n경력 무관(신입 지원 가능)\n운전 가능자(자차 출퇴근)",
     "pref": "제과제빵 관련 자격증 소지자(기능사,산업기사 등)\n인근거주자\n빵류 생산 및 포장 경력자 우대\n식품 제조업 유경험자\n꼼꼼하고 책임감 있는분"
    },
+   "address": "충북 청주시 흥덕구 신전로 76-3",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -32129,7 +32368,6 @@
     "text": "월급 245만원"
    },
    "csn": "MmxQQkcwS2czZDJGTkthV0lKRFlrQT09",
-   "address": "경북 경산시 자인면 읍천리 300",
    "quals": {
     "certs": [],
     "langs": [],
@@ -32138,6 +32376,7 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관",
     "pref": ""
    },
+   "address": "경북 경산시 자인면 읍천리 300",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -32178,8 +32417,6 @@
    "detail": "식품/음료영업 · 영업 · 거래처영업 · 유통영업 · 영업마케팅",
    "salary": null,
    "csn": "UE0ycHNldm9PTi9xcGpZQXVQb3JTZz09",
-   "salary_note": "면접 후 결정",
-   "address": "경기 하남시 미사강변서로 25 미사 테스타타워 지식산업센터 982호,983호",
    "quals": {
     "certs": [
      "운전면허"
@@ -32190,6 +32427,8 @@
     "text": "• 경력 5년 이상 ~ 10년 이하\n• 대학교졸업(4년)이상\n학력: 대졸 이상 (식품공학, 식품영양, 무역·상경계열 등 우대/무관)\n경력: 경력(식품·식자재·원료 B2B 영업 경력 5~10년)\n필수역량:\n거래처 담당자(개발·구매·경영진 등)와 신뢰를 쌓고 명확하게 소통할 수 있는 커뮤니케이션 역량\n견적·발주·매출 현황 관리 및 보고서 작성을 위한 기본적인 엑셀·문서 활용 능력\n목표 의식과 자기주도성을 바탕으로 현장 미팅 및 거래처 관리를 성실히 수행할 수 있는 분\n운전면허 소지자 및 외근·출장(수도권 및 지방 거래처 방문)에 결격사유가 없는 분",
     "pref": "식품 첨가물, 냉동과일·채소, 소스·음료·제과제빵 원료 등 식품 원료·식자재 B2B 영업 경험자\n식품 제조·유통·무역 업계 네트워크 보유자 또는 원료 샘플 테스트·개발 영업 경험자"
    },
+   "salary_note": "면접 후 결정",
+   "address": "경기 하남시 미사강변서로 25 미사 테스타타워 지식산업센터 982호,983호",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -32269,8 +32508,6 @@
     "text": "연봉 3,500만원"
    },
    "csn": "V215SXpZSC9QU0JMUldlWjBqRWZsZz09",
-   "address": "서울 마포구 성미산로23안길 19",
-   "headcount": 1,
    "quals": {
     "certs": [],
     "langs": [],
@@ -32279,6 +32516,8 @@
     "text": "• 신입 / 경력 (연수 무관)\n• 고등학교졸업이상",
     "pref": ""
    },
+   "address": "서울 마포구 성미산로23안길 19",
+   "headcount": 1,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -32355,7 +32594,6 @@
     "text": "연봉 2,700만원"
    },
    "csn": "dkRLdVErdGM1MUhMQ0RjUDB6K1dtZz09",
-   "address": "충북 영동군 용산면 영동산단로 28",
    "quals": {
     "certs": [],
     "langs": [],
@@ -32364,6 +32602,7 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관, 졸업 예정자 지원가능",
     "pref": "• 건강기능식품업계, 일반식품업계, 제약업계 자재 관리 근무 경험 있으신 분\n• 자차 출퇴근 가능하신 분\n• 지게차 자격증 소지 하신 분"
    },
+   "address": "충북 영동군 용산면 영동산단로 28",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -32403,8 +32642,6 @@
    "detail": "영업관리 · 식품가공",
    "salary": null,
    "csn": "YWlLc09jeDJsVmI4SWhtUXNTLy9wQT09",
-   "salary_note": "면접 후 결정",
-   "address": "경기 화성시 병점구 황계남길 118",
    "quals": {
     "certs": [],
     "langs": [],
@@ -32413,6 +32650,8 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 고등학교졸업이상",
     "pref": ""
    },
+   "salary_note": "면접 후 결정",
+   "address": "경기 화성시 병점구 황계남길 118",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -32496,7 +32735,6 @@
     "text": "연봉 4,500만원 이상"
    },
    "csn": "ZENTb3dqTXFYMEsxZjJhVFFEbXM2QT09",
-   "address": "경기 광명시 덕안로104번길 17 (일직동, 광명역엠클러스터 826호)",
    "quals": {
     "certs": [],
     "langs": [],
@@ -32505,6 +32743,7 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 대학교졸업(4년)이상\n• 식품 영업 경험자 (3년이상)\n• 조미김등의 수산물 관련 영업 경험자 우대\n• 주도적으로 영업목표 설정 및 달성 경험자\n• MS office 사용 및 운전 가능자\n• 경력직 : 4,500만원 이상(3년 이상 경력)\n• 신 입 : 협의 후 결정",
     "pref": ""
    },
+   "address": "경기 광명시 덕안로104번길 17 (일직동, 광명역엠클러스터 826호)",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -32548,7 +32787,6 @@
     "text": "월급 300만원"
    },
    "csn": "d2ZBMjFtOWlzU1h0REpDWEEwT2JVQT09",
-   "address": "서울 금천구 가산디지털2로 101 (가산동) 한라원앤타워 113호",
    "quals": {
     "certs": [],
     "langs": [],
@@ -32557,6 +32795,7 @@
     "text": "• 경력 (연수 무관)\n• 학력무관",
     "pref": ""
    },
+   "address": "서울 금천구 가산디지털2로 101 (가산동) 한라원앤타워 113호",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -32592,8 +32831,6 @@
    "detail": "영양사 · 영양사 · 식품·푸드 · 구내식당",
    "salary": null,
    "csn": "QVlFS1lkMHN1QmlCOEtXVnBNcnlHdz09",
-   "address": "부산 기장군 기장읍 기장해안로 370 반얀트리 해운대 부산",
-   "headcount": 1,
    "quals": {
     "certs": [
      "영양사 면허"
@@ -32604,6 +32841,8 @@
     "text": "• 경력 1년 이상\n• 대학졸업(2,3년)이상, 졸업 예정자 지원가능\n• 영양사 면허를 보유하신 분\n• 급식 운영 전반 이해가 있으신 분\n• 위생관리 기준 준수 가능하신 분\n• 원활한 고객 커뮤니케이션 가능하신 분\n• 기본 문서작성 및 전산 활용 가능하신 분",
     "pref": "• 단체급식 현장 운영 경험 있으신 분\n• 즉시 출근 가능하신 분\n• 식자재 발주·정산 경험 있으신 분\n• 민원 예방 및 개선 활동 가능하신 분\n• 서비스 마인드가 우수하신 분"
    },
+   "address": "부산 기장군 기장읍 기장해안로 370 반얀트리 해운대 부산",
+   "headcount": 1,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -32643,8 +32882,6 @@
    "detail": "영양사 · 영양사 · 식품·푸드 · 구내식당",
    "salary": null,
    "csn": "QVlFS1lkMHN1QmlCOEtXVnBNcnlHdz09",
-   "address": "경남 사천시 사남면 외국기업로 82 한국경남태양유전(주)",
-   "headcount": 2,
    "quals": {
     "certs": [
      "영양사 면허"
@@ -32655,6 +32892,8 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 대학졸업(2,3년)이상, 졸업 예정자 지원가능\n• 영양사 면허를 보유하신 분\n• 급식 운영 전반 이해가 있으신 분\n• 위생관리 기준 준수 가능하신 분\n• 원활한 고객 커뮤니케이션 가능하신 분\n• 기본 문서작성 및 전산 활용 가능하신 분",
     "pref": "• 단체급식 현장 운영 경험 있으신 분\n• 즉시 출근 가능하신 분\n• 식자재 발주·정산 경험 있으신 분\n• 민원 예방 및 개선 활동 가능하신 분\n• 서비스 마인드가 우수하신 분"
    },
+   "address": "경남 사천시 사남면 외국기업로 82 한국경남태양유전(주)",
+   "headcount": 2,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -32697,8 +32936,6 @@
     "text": "월 330만원"
    },
    "csn": "MzJOYU9SMXdvVW93N0QxUWFzcmVFUT09",
-   "address": "경기 용인시 처인구 이동읍 서리로 138",
-   "headcount": 1,
    "quals": {
     "certs": [],
     "langs": [],
@@ -32707,6 +32944,8 @@
     "text": "• 식품 제조·생산 관련 경력 보유자\n• 생산현장 파트장·반장 등 리더급 경험자 우대\n• HACCP 인증 사업장 근무 경험자 우대\n• 생산공정 및 생산설비에 대한 이해도가 높은 분\n• 현장 구성원들과 원활하게 소통하며 책임감 있게 업무를 이끌어갈 수 있는 분",
     "pref": "• 식품 제조·생산 관련 경력 보유자\n• 생산현장 파트장·반장 등 리더급 경험자 우대\n• HACCP 인증 사업장 근무 경험자 우대\n• 생산공정 및 생산설비에 대한 이해도가 높은 분\n• 현장 구성원들과 원활하게 소통하며 책임감 있게 업무를 이끌어갈 수 있는 분"
    },
+   "address": "경기 용인시 처인구 이동읍 서리로 138",
+   "headcount": 1,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01"
   },
@@ -32740,7 +32979,6 @@
     "text": "월급 250~ 280 (면접 후 결정)"
    },
    "csn": "ODlQaDB2dmpDWWpYUHRJcGVpZGkydz09",
-   "address": "서울 강남구 도산대로63길 15 웰스어드바이저스빌딩",
    "quals": {
     "certs": [
      "조리기능사"
@@ -32751,6 +32989,7 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관\n• ㆍ주방 근무 경험 1~3년 내외\nㆍ기본적인 칼질 및 식재료 손질 가능자\nㆍ성실하고 책임감 있게 근무하실 분\nㆍ프렌치 요리에 관심이 있고 배우려는 의지가 있는 분\n•",
     "pref": "• ㆍ프렌치 레스토랑 근무 경험자\nㆍ양식 다이닝 및 비스트로 근무 경험자\nㆍ기본적인 조리 기술과 주방 업무 이해도가 있는 분\nㆍ인근거주자\nㆍ자격증 : 양식조리기능사"
    },
+   "address": "서울 강남구 도산대로63길 15 웰스어드바이저스빌딩",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -32784,8 +33023,6 @@
    "detail": "단순생산직 · 주간근무 · 생산 · 제조 · 식품가공",
    "salary": null,
    "csn": "K2ExZGF1c016dHFiUzdMVXdzUkhxUT09",
-   "salary_note": "면접 후 결정",
-   "address": "부산 사상구 모덕로96번길 41",
    "quals": {
     "certs": [],
     "langs": [],
@@ -32794,6 +33031,8 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 고등학교졸업이상",
     "pref": ""
    },
+   "salary_note": "면접 후 결정",
+   "address": "부산 사상구 모덕로96번길 41",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -32874,9 +33113,6 @@
    "detail": "식품 · 회로설계 · 전자제어 · 장비/공구 · 생산",
    "salary": null,
    "csn": "dENwTUhLWDdLbXUvMUtUKzZkYkE4UT09",
-   "salary_note": "면접 후 결정",
-   "address": "서울 금천구 가산동 60-18 한신아이티타워2 7층 505호",
-   "headcount": 2,
    "quals": {
     "certs": [],
     "langs": [],
@@ -32885,6 +33121,9 @@
     "text": "• 신입 / 경력 (연수 무관)\n• 고등학교졸업이상, 졸업 예정자 지원가능",
     "pref": "• 보유역량: 인근거주자, 해당직무 근무경험\n• 자격증: 전기기능사"
    },
+   "salary_note": "면접 후 결정",
+   "address": "서울 금천구 가산동 60-18 한신아이티타워2 7층 505호",
+   "headcount": 2,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -32927,8 +33166,6 @@
     "text": "연봉 3,400만원"
    },
    "csn": "RXYxczdKU0JiZTVQd0Zod3hmdW1ZUT09",
-   "address": "경기 안양시 만안구 박달로 298",
-   "headcount": 1,
    "quals": {
     "certs": [],
     "langs": [],
@@ -32937,6 +33174,8 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관\n• 네트워크 기본 이해 (TCP/IP, IP·게이트웨이·DNS 설정, 스위치·공유기 구성)\n• Windows PC·서버 설치, 계정 관리, 장애 원인 파악 및 조치 가능\n• 장애 발생 시 도축장·경매장 현장 대응 가능\n※ 경력·학력은 무관하며 신입도 지원할 수 있습니다. 위 역량은 면접에서 확인합니다.",
     "pref": "• 생성형 AI(ChatGPT, Claude 등)를 업무에 능숙하게 활용하는 분 (스크립트 작성, 장애 원인 분석, 문서화 등)\n• 사내 전산 관리(네트워크·서버·PC) 실무 경력\n• Oracle DB 운영 또는 SQL 데이터 조회·추출 경험\n• ERP 운영·관리 경험 (유통·식품·제조업)\n• 정보처리기사(산업기사), 네트워크관리사, 리눅스마스터, CCNA 등 관련 자격 보유자\n• CCTV·계량장비·라벨프린터 등 현장 전자장비 유지보수 경험\n• Python, Excel VBA 등으로 업무 자동화·데이터 처리 경험\n• 축산·식품·물류 업종 근무 경험\n• 긴급 장애 시 신속한 출근이 가능한 분"
    },
+   "address": "경기 안양시 만안구 박달로 298",
+   "headcount": 1,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -32975,9 +33214,6 @@
    "detail": "영업 · 영업관리 · 영업전략 · B2B · 유통업",
    "salary": null,
    "csn": "a0JnM1pXVlVETDhtZzhOVHdNc05pQT09",
-   "salary_note": "면접 후 결정",
-   "address": "경기 과천시 과천대로7길 46 과천 Creation Tower 10층 (주)비티씨",
-   "headcount": 1,
    "quals": {
     "certs": [],
     "langs": [],
@@ -32986,6 +33222,9 @@
     "text": "• 경력 3년 이상 ~ 12년 이하\n• 대학교졸업(4년)이상",
     "pref": "• 업계에 대한 깊은 이해와 긍정적 시너지 (동종업계 경력 우대)\n관련 업계에서의 탄탄한 경험과 노하우를 바탕으로, 합류와 동시에 팀에 빠르게 녹아들어 즉각적이고 긍정적인 시너지를 내어주실 수 있는 분을 환영합니다.\n• 도전적인 기회 창출과 탁월한 실행력 (능동적 고객 발굴 및 성과 달성)\n기회가 오기를 기다리기보다 먼저 잠재 고객을 찾아 새로운 비즈니스 가치를 발굴하고, 이를 의미 있는 성과로 연결해 내는 뛰어난 실행력과 성취욕을 갖추신 분을 찾습니다.\n• 책임감 있는 주도성과 자율성 (자기 주도적 업무 지향)\n주어진 업무에만 머무르지 않고 스스로 목표와 방향을 설정하며, 자율적인 업무 환경 속에서도 자신의 프로젝트를 책임감 있게 이끌어갈 수 있는 진취적인 인재를 기다립니다."
    },
+   "salary_note": "면접 후 결정",
+   "address": "경기 과천시 과천대로7길 46 과천 Creation Tower 10층 (주)비티씨",
+   "headcount": 1,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -33023,9 +33262,6 @@
    "detail": "영업 · 영업관리 · 거래처관리 · 영업전략 · 영업마케팅",
    "salary": null,
    "csn": "a0JnM1pXVlVETDhtZzhOVHdNc05pQT09",
-   "salary_note": "면접 후 결정",
-   "address": "경기 과천시 과천대로7길 46 과천 Creation Tower 10층 (주)비티씨",
-   "headcount": 2,
    "quals": {
     "certs": [],
     "langs": [],
@@ -33034,6 +33270,9 @@
     "text": "• 경력 3년 이상 ~ 15년 이하\n• 대학교졸업(4년)이상",
     "pref": "• 업계에 대한 깊은 이해와 긍정적 시너지 (동종업계 경력 우대)\n관련 업계에서의 탄탄한 경험과 노하우를 바탕으로, 합류와 동시에 팀에 빠르게 녹아들어 즉각적이고 긍정적인 시너지를 내어주실 수 있는 분을 환영합니다.\n• 도전적인 기회 창출과 탁월한 실행력 (능동적 고객 발굴 및 성과 달성)\n기회가 오기를 기다리기보다 먼저 잠재 고객을 찾아 새로운 비즈니스 가치를 발굴하고, 이를 의미 있는 성과로 연결해 내는 뛰어난 실행력과 성취욕을 갖추신 분을 찾습니다.\n• 책임감 있는 주도성과 자율성 (자기 주도적 업무 지향)\n주어진 업무에만 머무르지 않고 스스로 목표와 방향을 설정하며, 자율적인 업무 환경 속에서도 자신의 프로젝트를 책임감 있게 이끌어갈 수 있는 진취적인 인재를 기다립니다."
    },
+   "salary_note": "면접 후 결정",
+   "address": "경기 과천시 과천대로7길 46 과천 Creation Tower 10층 (주)비티씨",
+   "headcount": 2,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -33071,66 +33310,17 @@
    "detail": "영양사 · 식품·푸드",
    "salary": null,
    "csn": "K1hVQVhkRHlUNzNheGN1UEpTT3RRdz09",
+   "quals": {
+    "certs": [],
+    "langs": [],
+    "majors": [],
+    "limits": [],
+    "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관",
+    "pref": ""
+   },
    "salary_note": "면접 후 결정",
    "address": "대구 수성구 수성로32길 90",
    "headcount": 1,
-   "quals": {
-    "certs": [],
-    "langs": [],
-    "majors": [],
-    "limits": [],
-    "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관",
-    "pref": ""
-   },
-   "detail_checked": "2026-12-01",
-   "first_seen": "2026-12-01",
-   "company": {
-    "type": "중소기업",
-    "employees": 32,
-    "employees_src": "국민연금",
-    "revenue": "54억 6,547만원",
-    "revenue_eok": 54.65,
-    "founded": 2013,
-    "industry": "기관 구내식당업"
-   }
-  },
-  {
-   "id": "saramin:55708006",
-   "source": "saramin",
-   "title": "영양사 구합니다.",
-   "org": "(주)푸드창고",
-   "org_type": "중견·중소기업",
-   "jobs": [
-    "영양사·급식·조리"
-   ],
-   "emp": [
-    "정규직"
-   ],
-   "career": "무관",
-   "career_text": "경력무관",
-   "edu": "무관",
-   "regions": [
-    "대구"
-   ],
-   "region_text": "대구 달성군",
-   "posted": "2026-11-30",
-   "deadline": "2026-12-30",
-   "deadline_note": null,
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55708006",
-   "food": "직무",
-   "detail": "영양사 · 식품·푸드",
-   "salary": null,
-   "csn": "K1hVQVhkRHlUNzNheGN1UEpTT3RRdz09",
-   "salary_note": "면접 후 결정",
-   "address": "대구 달성군 유가읍 테크노순환로12길 4",
-   "quals": {
-    "certs": [],
-    "langs": [],
-    "majors": [],
-    "limits": [],
-    "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관",
-    "pref": ""
-   },
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -33147,7 +33337,7 @@
    "id": "saramin:55707957",
    "source": "saramin",
    "title": "[원일식품] 공무팀 정규직원 모집",
-   "org": "㈜원일 식품",
+   "org": "㈜원일식품",
    "org_type": "중견·중소기업",
    "jobs": [
     "생산·공정관리"
@@ -33184,284 +33374,6 @@
    }
   },
   {
-   "id": "saramin:55707938",
-   "source": "saramin",
-   "title": "[글로벌냉동타워] 사옥 관리소장 채용",
-   "org": "(주)글로벌한상",
-   "org_type": "중견·중소기업",
-   "jobs": [
-    "기타"
-   ],
-   "emp": [
-    "정규직"
-   ],
-   "career": "무관",
-   "career_text": "경력무관",
-   "edu": "무관",
-   "regions": [
-    "경기"
-   ],
-   "region_text": "경기 하남시",
-   "posted": "2026-11-30",
-   "deadline": "2026-12-30",
-   "deadline_note": null,
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55707938",
-   "food": "직무",
-   "detail": "건물관리자 · 안전관리자 · 식품·푸드 · 한식당 · 뷔페",
-   "salary": null,
-   "csn": "TExCNlNWVVdNNy9TTFFIeUUyN2tpQT09",
-   "salary_note": "면접 후 결정",
-   "address": "경기 하남시 감일로 144",
-   "quals": {
-    "certs": [],
-    "langs": [],
-    "majors": [],
-    "limits": [],
-    "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관\n• 관련 자격증 보유자 (소방안전관리자 2급)",
-    "pref": ""
-   },
-   "detail_checked": "2026-12-01",
-   "first_seen": "2026-12-01",
-   "company": {
-    "type": "중소기업",
-    "founded": 2026,
-    "industry": "그 외 기타 식료품 제조업"
-   }
-  },
-  {
-   "id": "saramin:55707912",
-   "source": "saramin",
-   "title": "디자인 담당자 채용공고",
-   "org": "(주)삼화네트웍",
-   "org_type": "중견·중소기업",
-   "jobs": [
-    "기타"
-   ],
-   "emp": [
-    "정규직"
-   ],
-   "career": "무관",
-   "career_text": "경력무관",
-   "edu": "무관",
-   "regions": [
-    "대구"
-   ],
-   "region_text": "대구 북구",
-   "posted": "2026-11-30",
-   "deadline": "2026-12-30",
-   "deadline_note": null,
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55707912",
-   "food": "직무",
-   "detail": "광고디자인 · 디지털디자인 · 로고디자인 · 식품·푸드 · 프랜차이즈",
-   "salary": null,
-   "csn": "REtCblFEOW5UZ3drL3JJM1F3ZVhHUT09",
-   "address": "대구 북구 침산로 56, 303호",
-   "headcount": 1,
-   "quals": {
-    "certs": [],
-    "langs": [],
-    "majors": [],
-    "limits": [],
-    "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관",
-    "pref": ""
-   },
-   "detail_checked": "2026-12-01",
-   "first_seen": "2026-12-01",
-   "company": {
-    "type": "중소기업",
-    "employees": 9,
-    "employees_src": "국민연금",
-    "revenue": "48억 4,736만원",
-    "revenue_eok": 48.47,
-    "founded": 2019,
-    "industry": "데이터베이스 및 온라인정보 제공업"
-   }
-  },
-  {
-   "id": "saramin:55707742",
-   "source": "saramin",
-   "title": "식품포장재-슬릿터(가공) 생산직 모집",
-   "org": "(주)케이팩",
-   "org_type": "중견·중소기업",
-   "jobs": [
-    "생산·공정관리"
-   ],
-   "emp": [
-    "정규직"
-   ],
-   "career": "무관",
-   "career_text": "경력무관",
-   "edu": "무관",
-   "regions": [
-    "충북"
-   ],
-   "region_text": "충북 제천시",
-   "posted": "2026-11-30",
-   "deadline": "2026-12-30",
-   "deadline_note": null,
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55707742",
-   "food": "직무",
-   "detail": "기계조작원 · 프라스틱제조",
-   "salary": null,
-   "csn": "QUdWTW8zcG91RkZsYm9CeFZnL29adz09",
-   "salary_note": "면접 후 결정",
-   "address": "충북 제천시 한방엑스포로 143",
-   "headcount": 1,
-   "quals": {
-    "certs": [],
-    "langs": [],
-    "majors": [],
-    "limits": [],
-    "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관",
-    "pref": "• 보유역량: 해당직무 근무경험"
-   },
-   "detail_checked": "2026-12-01",
-   "first_seen": "2026-12-01",
-   "company": {
-    "type": "중소기업",
-    "employees": 70,
-    "employees_src": "국민연금",
-    "revenue": "502억 7,483만원",
-    "revenue_eok": 502.75,
-    "founded": 2008,
-    "industry": "플라스틱 필름 제조업"
-   }
-  },
-  {
-   "id": "saramin:55707669",
-   "source": "saramin",
-   "title": "농협목우촌 김제육가공공장 생산직원(육가공) 채용",
-   "org": "(주)농협목우촌",
-   "org_type": "대기업·주요 식품기업",
-   "jobs": [
-    "생산·공정관리"
-   ],
-   "emp": [
-    "계약직"
-   ],
-   "career": "무관",
-   "career_text": "경력무관",
-   "edu": "무관",
-   "regions": [
-    "전북"
-   ],
-   "region_text": "전북 김제시",
-   "posted": "2026-11-30",
-   "deadline": "2026-12-30",
-   "deadline_note": null,
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55707669",
-   "food": "직무",
-   "detail": "단순생산직 · 식품가공",
-   "salary": null,
-   "csn": "dDZNcXdRcFoxS2FlSm9JZHdWUkdNdz09",
-   "salary_note": "면접 후 결정",
-   "address": "전북 김제시 금산면 구성길 630 농협목우촌 김제육가공공장",
-   "quals": {
-    "certs": [],
-    "langs": [],
-    "majors": [],
-    "limits": [],
-    "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관",
-    "pref": ""
-   },
-   "detail_checked": "2026-12-01",
-   "first_seen": "2026-12-01",
-   "company": {
-    "type": "대기업",
-    "employees": 447,
-    "employees_src": "국민연금",
-    "revenue": "6,885억 3,988만원",
-    "revenue_eok": 6885.4,
-    "founded": 2006,
-    "industry": "육류 기타 가공 및 저장처리업 (가금류 제외)"
-   }
-  },
-  {
-   "id": "saramin:55707604",
-   "source": "saramin",
-   "title": "[기영푸드] 식품제조업 구매 담당 경력직(과장~부장) 채용 모집",
-   "org": "주식회사 기영푸드",
-   "org_type": "중견·중소기업",
-   "jobs": [
-    "생산·공정관리",
-    "구매·물류·SCM",
-    "행정·사무"
-   ],
-   "emp": [
-    "정규직"
-   ],
-   "career": "경력",
-   "career_text": "경력5년↑",
-   "edu": "대졸(2~3년) 이상",
-   "regions": [
-    "경기"
-   ],
-   "region_text": "경기 의왕시",
-   "posted": "2026-11-30",
-   "deadline": "2026-12-30",
-   "deadline_note": null,
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55707604",
-   "food": "직무",
-   "detail": "구매관리 · 물류관리 · 자재관리 · 재고관리 · 구매기획",
-   "salary": null,
-   "csn": "QUNlR0ZjMjFHbjZiRXB5Z3JTd21mdz09",
-   "salary_note": "면접 후 결정",
-   "address": "경기 의왕시 고래들길 35-4 (주)기영푸드",
-   "quals": {
-    "certs": [],
-    "langs": [],
-    "majors": [],
-    "limits": [],
-    "text": "• 경력 5년 이상\n•\n제조업 구매 업무에 대한 이해도가 있으신 분\n•\n원.부자재 발주, 납기 및 재고관리 업무 경험이 있으신 분\n•\n협력업체 및 유관부서와 원활한 커뮤니케이션이 가능하신 분\n•\nExcel 등 MS Office 활용이 가능하신 분\n•\n운전 가능자",
-    "pref": "• 식품 제조업 구매 경력자\n•\n식품 원료 및 포장재 구매 경험자\n•\n신규 헙력업체 발굴 및 단가협상 경험자\n•\n구매원가 절감 및 원가분석 업무 경험자\n•\nERP 또는 구매관리 시스템 사용 경험자\n•\n신공장 또는 신규 생산라인 구축.안정화 경험자\n•\n원.부자재 공급망 및 재고관리 업무 경험자"
-   },
-   "detail_checked": "2026-12-01",
-   "first_seen": "2026-12-01",
-   "company": {
-    "employees": 19,
-    "employees_src": "국민연금"
-   }
-  },
-  {
-   "id": "saramin:55707553",
-   "source": "saramin",
-   "title": "DVC F&B 포컬포인트 서울역점에서 바리스타/파티쉐를 모집합니다",
-   "org": "포컬포인트",
-   "org_type": "중견·중소기업",
-   "jobs": [
-    "기타"
-   ],
-   "emp": [
-    "정규직"
-   ],
-   "career": "무관",
-   "career_text": "경력무관",
-   "edu": "무관",
-   "regions": [
-    "서울"
-   ],
-   "region_text": "서울 용산구",
-   "posted": "2026-11-30",
-   "deadline": "2026-12-30",
-   "deadline_note": null,
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55707553",
-   "food": "직무",
-   "detail": "매장관리 · 파티쉐 · 음식료 · 식품·푸드 · 양식당",
-   "salary": {
-    "kind": "posting",
-    "text": "연봉 2,980만원(면접 후 결정)"
-   },
-   "csn": "ck5sM2VYdFpXTTdZYldUVC8rYkhsUT09",
-   "detail_checked": "2026-12-01",
-   "first_seen": "2026-12-01",
-   "company": {
-    "type": "중소기업",
-    "employees": 12,
-    "employees_src": "국민연금",
-    "industry": "외식업·식음료"
-   }
-  },
-  {
    "id": "saramin:55707452",
    "source": "saramin",
    "title": "포케올데이 연구개발 & 메뉴개발 (R&D) 팀장급 채용",
@@ -33489,8 +33401,6 @@
    "detail": "R&D · 조리사 · 주방장 · 푸드스타일리스트 · 프랜차이즈",
    "salary": null,
    "csn": "VDV3cURqeitpOXY5OVZVREd5RWxvdz09",
-   "salary_note": "면접 후 결정",
-   "address": "인천 연수구 인천타워대로 323 송도 센트로드A동 2010호",
    "quals": {
     "certs": [],
     "langs": [],
@@ -33499,6 +33409,8 @@
     "text": "• 경력 10년 이상\n• 대학졸업(2,3년)이상\n-관련 분야(외식·식품·유통 등)경력 10년 이상 보유자\n-메뉴 개발 및 상품 기획 실무경험 보유자\n-브랜드 전략 수립·기획·추진경험 보유자\n-조직 관리 및 프로젝트 리딩경험 보유자\n-학력: 전문대졸 이상(관련 전공 우대)",
     "pref": "• 외식 프랜차이즈 또는 식품 제조업R&D 경력자\n• 신규 브랜드 런칭 또는 SCM 기획경험 보유자\n• 본사 수익구조 개선 프로젝트 수행경험 보유자\n• B2C(소비자 대상) 상품 개발 및 유통·관리 경험 보유자\n• 영어: 영어필 또는 전공자"
    },
+   "salary_note": "면접 후 결정",
+   "address": "인천 연수구 인천타워대로 323 송도 센트로드A동 2010호",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -33538,8 +33450,6 @@
    "detail": "B2B · 거래처관리 · 매출관리 · 수/발주 · 식음료",
    "salary": null,
    "csn": "YkNYVHlPRzFlc1ZuRHRnUE1FazA4QT09",
-   "salary_note": "면접 후 결정",
-   "address": "서울 금천구 가산디지털1로 186 제이플라츠, 1103호",
    "quals": {
     "certs": [],
     "langs": [],
@@ -33548,6 +33458,8 @@
     "text": "• 경력 무관\n• 학력무관\n영업지원 및 거래처 대응 가능하신 분\n엑셀 등 OA 활용이 가능하신 분\n꼼꼼한 업무처리 및 일정관리가 가능하신 분",
     "pref": "식품·제조업 근무 경험이 있으신 분\nERP 사용 경험이 있으신 분\n수·발주 및 매출관리 경험이 있으신 분\n경력 단절 후, 직장 복귀를 희망하시는 분"
    },
+   "salary_note": "면접 후 결정",
+   "address": "서울 금천구 가산디지털1로 186 제이플라츠, 1103호",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -33696,6 +33608,54 @@
     "revenue_eok": 1020.7,
     "founded": 1999,
     "industry": "건강기능식품 제조업"
+   }
+  },
+  {
+   "id": "saramin:55704200",
+   "source": "saramin",
+   "title": "F&B 마케팅팀장",
+   "org": "(주)백그라운드",
+   "org_type": "중견·중소기업",
+   "jobs": [
+    "영업·마케팅·MD",
+    "행정·사무"
+   ],
+   "emp": [
+    "정규직"
+   ],
+   "career": "경력",
+   "career_text": "경력10년↑",
+   "edu": "무관",
+   "regions": [
+    "서울"
+   ],
+   "region_text": "서울 강남구",
+   "posted": "2026-11-30",
+   "deadline": "2026-12-30",
+   "deadline_note": null,
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55704200",
+   "food": "직무",
+   "detail": "브랜딩 · SNS · 상품기획 · 마케팅 · 기획",
+   "salary": null,
+   "csn": "VjFQNTZTNVY0bndJc1E5TmVvcTcyQT09",
+   "salary_note": "면접 후 결정",
+   "address": "서울",
+   "quals": {
+    "certs": [],
+    "langs": [],
+    "majors": [],
+    "limits": [],
+    "text": "- 경력 : 10~15년차(팀 리딩 경험 우대)\n- 신제품·신메뉴 출시(GTM)를 기획부터 성과 관리까지 주도한 경험\n- 판매·원가·객단가 데이터 기반 의사결정 역량\n- R&D·영업·디자인 등 유관 부서 협업 및 실행력\n- 온·오프라인 통합 캠페인(IMC) 기획·실행 경험",
+    "pref": "- 배달 플랫폼(배민·쿠팡이츠) 상품 운영·프로모션 실무 경험\n- 메뉴 엔지니어링·원가율·공헌이익 구조에 대한 이해\n- 프랜차이즈 본사-가맹점 상품 롤아웃 경험(POS·키오스크 옵션 세팅)\n- 생식·신선식품 카테고리 또는 육회·연어 등 원물 기반 상품 이해\n- 다양한 매체를 활용한 캠페인/프로모션 경험"
+   },
+   "detail_checked": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "company": {
+    "type": "중소기업",
+    "employees": 3,
+    "employees_src": "국민연금",
+    "founded": 2022,
+    "industry": "경영 컨설팅업"
    }
   },
   {
@@ -34239,6 +34199,52 @@
    }
   },
   {
+   "id": "saramin:55707604",
+   "source": "saramin",
+   "title": "[기영푸드] 식품제조업 구매 담당 경력직(과장~부장) 채용 모집",
+   "org": "주식회사 기영푸드",
+   "org_type": "중견·중소기업",
+   "jobs": [
+    "생산·공정관리",
+    "구매·물류·SCM",
+    "행정·사무"
+   ],
+   "emp": [
+    "정규직"
+   ],
+   "career": "경력",
+   "career_text": "경력5년↑",
+   "edu": "대졸(2~3년) 이상",
+   "regions": [
+    "경기"
+   ],
+   "region_text": "경기 의왕시",
+   "posted": "2026-11-30",
+   "deadline": "2026-12-30",
+   "deadline_note": null,
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55707604",
+   "food": "직무",
+   "detail": "구매관리 · 물류관리 · 자재관리 · 재고관리 · 구매기획",
+   "salary": null,
+   "csn": "QUNlR0ZjMjFHbjZiRXB5Z3JTd21mdz09",
+   "quals": {
+    "certs": [],
+    "langs": [],
+    "majors": [],
+    "limits": [],
+    "text": "• 경력 5년 이상\n•\n제조업 구매 업무에 대한 이해도가 있으신 분\n•\n원.부자재 발주, 납기 및 재고관리 업무 경험이 있으신 분\n•\n협력업체 및 유관부서와 원활한 커뮤니케이션이 가능하신 분\n•\nExcel 등 MS Office 활용이 가능하신 분\n•\n운전 가능자",
+    "pref": "• 식품 제조업 구매 경력자\n•\n식품 원료 및 포장재 구매 경험자\n•\n신규 헙력업체 발굴 및 단가협상 경험자\n•\n구매원가 절감 및 원가분석 업무 경험자\n•\nERP 또는 구매관리 시스템 사용 경험자\n•\n신공장 또는 신규 생산라인 구축.안정화 경험자\n•\n원.부자재 공급망 및 재고관리 업무 경험자"
+   },
+   "salary_note": "면접 후 결정",
+   "address": "경기 의왕시 고래들길 35-4 (주)기영푸드",
+   "detail_checked": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "company": {
+    "employees": 19,
+    "employees_src": "국민연금"
+   }
+  },
+  {
    "id": "saramin:55707410",
    "source": "saramin",
    "title": "[하람떡방] 떡류 제조공장 생산팀 정규직 채용",
@@ -34305,8 +34311,6 @@
     "text": "연봉 4,200만원"
    },
    "csn": "aHllak5vTDkrK0crTTEwTnFpNGJ0Zz09",
-   "address": "서울 서초구 서초대로 396 강남빌딩",
-   "headcount": 1,
    "quals": {
     "certs": [],
     "langs": [
@@ -34317,6 +34321,8 @@
     "text": "• 경력 2년 이상 ~ 6년 이하\n• 대학교졸업(4년)이상",
     "pref": "• Toeic 700점 이상\n• 해당 직무 유 경험자"
    },
+   "address": "서울 서초구 서초대로 396 강남빌딩",
+   "headcount": 1,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -34446,8 +34452,6 @@
     "text": "연봉 3,800만원"
    },
    "csn": "eCtUQzhBdlpxZUF6dllLMFl3TlJ2UT09",
-   "address": "경기 시흥시 공단1대로322번길 129 (주)금토일산업",
-   "headcount": 1,
    "quals": {
     "certs": [],
     "langs": [],
@@ -34456,6 +34460,8 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 대학교졸업(4년)이상\n• 보유역량: 운전가능자, 차량소지자",
     "pref": "• 자동차 1ㆍ2차사 대상 개발 영업 경력자 우대\n• 동종사 유관 업무 수행자\n• 자동차 부품 업계 전반적인 이해자\n• 문서 작성 활용 능력 우수자"
    },
+   "address": "경기 시흥시 공단1대로322번길 129 (주)금토일산업",
+   "headcount": 1,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -35144,8 +35150,6 @@
    "detail": "품질관리 · Haccp · 기타제조업",
    "salary": null,
    "csn": "YW1FWUxkSmFiWW5xZncyUXdvVGhBQT09",
-   "salary_note": "면접 후 결정",
-   "address": "부산 기장군 기장읍 배산로8번길 16 스티커스코퍼레이션",
    "quals": {
     "certs": [],
     "langs": [],
@@ -35154,6 +35158,8 @@
     "text": "• 경력 1년 이상 ~ 3년 이하\n• 대학졸업(2,3년)이상",
     "pref": "• 관련 학과 전공자(식품공학,식품영양학,생명과학)\n• HACCP 및 품질관리 업무 경험자\n• 미생물 및 이화학 시험 경험자"
    },
+   "salary_note": "면접 후 결정",
+   "address": "부산 기장군 기장읍 배산로8번길 16 스티커스코퍼레이션",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -35164,92 +35170,6 @@
     "revenue_eok": 45.67,
     "founded": 2019,
     "industry": "단미 사료 및 기타 사료 제조업"
-   }
-  },
-  {
-   "id": "saramin:55700845",
-   "source": "saramin",
-   "title": "[정규직 전환] 앤티앤스프레즐 에버랜드점/직영점/식대 별도",
-   "org": "(주)재원푸드",
-   "org_type": "중견·중소기업",
-   "jobs": [
-    "기타"
-   ],
-   "emp": [
-    "정규직",
-    "계약직"
-   ],
-   "career": "무관",
-   "career_text": "경력무관",
-   "edu": "무관",
-   "regions": [
-    "경기"
-   ],
-   "region_text": "경기 용인시 처인구",
-   "posted": "2026-11-30",
-   "deadline": "2026-12-30",
-   "deadline_note": null,
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55700845",
-   "food": "직무",
-   "detail": "제과/제빵사 · 캐셔 · 고객응대 · 매장관리 · 음식료",
-   "salary": {
-    "kind": "posting",
-    "text": "월급 244만원"
-   },
-   "csn": "S2RyTDdJT0RxZkJydGdrNWQyU05oQT09",
-   "detail_checked": "2026-11-30",
-   "first_seen": "2026-11-30",
-   "company": {
-    "type": "중소기업",
-    "employees": 88,
-    "employees_src": "국민연금",
-    "revenue": "428억 1,215만원",
-    "revenue_eok": 428.12,
-    "founded": 2001,
-    "industry": "경영 컨설팅업"
-   }
-  },
-  {
-   "id": "saramin:55700837",
-   "source": "saramin",
-   "title": "[정규직 전환] 앤티앤스 프레즐 아산병원점/직영점/카페",
-   "org": "(주)재원푸드",
-   "org_type": "중견·중소기업",
-   "jobs": [
-    "기타"
-   ],
-   "emp": [
-    "정규직",
-    "계약직"
-   ],
-   "career": "무관",
-   "career_text": "경력무관",
-   "edu": "무관",
-   "regions": [
-    "서울"
-   ],
-   "region_text": "서울 송파구",
-   "posted": "2026-11-30",
-   "deadline": "2026-12-30",
-   "deadline_note": null,
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55700837",
-   "food": "직무",
-   "detail": "제과/제빵사 · 캐셔 · 고객응대 · 매장관리 · 음식료",
-   "salary": {
-    "kind": "posting",
-    "text": "월급 233만원"
-   },
-   "csn": "S2RyTDdJT0RxZkJydGdrNWQyU05oQT09",
-   "detail_checked": "2026-11-30",
-   "first_seen": "2026-11-30",
-   "company": {
-    "type": "중소기업",
-    "employees": 88,
-    "employees_src": "국민연금",
-    "revenue": "428억 1,215만원",
-    "revenue_eok": 428.12,
-    "founded": 2001,
-    "industry": "경영 컨설팅업"
    }
   },
   {
@@ -35318,8 +35238,6 @@
    "detail": "품질검사원 · 품질분석 · 품질관리 · 품질보증 · 식품가공",
    "salary": null,
    "csn": "T1lzaWkxYWRZOHBxUTE2NmJQa3dRdz09",
-   "salary_note": "면접 후 결정",
-   "address": "충남 천안시 서북구 입장면 성진로 643",
    "quals": {
     "certs": [],
     "langs": [],
@@ -35330,6 +35248,8 @@
     "text": "• 경력 1년 이상\n• 고등학교졸업이상\n• 학력 및 경력 무관 (신입 지원 가능)\n• 기본적인 문서 작성 및 컴퓨터 활용 가능자\n• 성실하고 꼼꼼한 업무 수행 가능자",
     "pref": "• 식품 관련 전공자\n• 식품 제조업 품질관리(QC) 경력자\n• HACCP 관련 업무 경험자\n• 식품 관련 자격증 소지자"
    },
+   "salary_note": "면접 후 결정",
+   "address": "충남 천안시 서북구 입장면 성진로 643",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -35370,9 +35290,6 @@
    "detail": "생산관리 · Haccp · 품질관리 · 식품 · 식품가공",
    "salary": null,
    "csn": "d2RSeWlpTDFoQ3d3SG9ib3ViQXREZz09",
-   "salary_note": "면접 후 결정",
-   "address": "경기 시흥시 신천동 861-12",
-   "headcount": 1,
    "quals": {
     "certs": [],
     "langs": [],
@@ -35383,6 +35300,9 @@
     "text": "• 경력 3년 이상\n• 대학졸업(2,3년)이상\n• 식품, 제약, 화장품 관련 품질관리 업무 경력자\n• HACCP 운영 및 관리 실무 경험자\n• 문서 작성 및 관리 능력 보유자\n• 원활한 커뮤니케이션 및 현장관리 능력",
     "pref": "• 식품 관련 학과 졸업자\n• HACCP 인증 및 심사 대응 경험자\n• 미생물 및 이화학 분석 업무 경험자"
    },
+   "salary_note": "면접 후 결정",
+   "address": "경기 시흥시 신천동 861-12",
+   "headcount": 1,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01"
   },
@@ -35413,9 +35333,6 @@
    "detail": "단순생산직 · 식품가공",
    "salary": null,
    "csn": "YVlzaXpZWWYyeDRJTGNRZXhBRStGZz09",
-   "salary_note": "면접 후 결정",
-   "address": "경기 고양시 일산동구 성석로 217-10",
-   "headcount": 2,
    "quals": {
     "certs": [],
     "langs": [],
@@ -35424,6 +35341,9 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관\n• 꼼꼼하고 성실하며 책임감 있는 태도를 가지신 분\n• 신체 건강하며, 체력적으로 무리가 없는 분",
     "pref": "• HACCP 또는 위생 관리 관련 지식 보유자 우대\n• 인근 거주자 또는 출퇴근이 용이한 분"
    },
+   "salary_note": "면접 후 결정",
+   "address": "경기 고양시 일산동구 성석로 217-10",
+   "headcount": 2,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -35464,7 +35384,6 @@
    "detail": "QC · 품질관리 · 공정관리 · 식품가공",
    "salary": null,
    "csn": "L0lJQWdaRlhxN2tuUm5WeXhLQlhkUT09",
-   "headcount": 1,
    "quals": {
     "certs": [
      "식품기사",
@@ -35478,6 +35397,7 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 대학졸업(2,3년)이상, 졸업 예정자 지원가능\n• 전공: 식품/유전/바이오",
     "pref": "• 전공: 생명과학\n• 보유역량: 컴퓨터활용능력 우수, 인근거주자, 운전가능자, 문서작성 우수자, 지방근무 가능자, HACCP 유경험자\n• 자격증: 위생사, 식품기사, 식품산업기사"
    },
+   "headcount": 1,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -35518,8 +35438,6 @@
    "detail": "제과/제빵사 · 카페 · 음식료 · 식품·푸드 · 제과제빵점",
    "salary": null,
    "csn": "ZEcwTUUweEhtQUh3QWZPMzZNelAwUT09",
-   "salary_note": "면접 후 결정",
-   "address": "부산 부산진구 동천로 93",
    "quals": {
     "certs": [],
     "langs": [],
@@ -35528,6 +35446,8 @@
     "text": "• 경력 1년 이상 ~ 10년 이하\n• 고등학교졸업이상",
     "pref": ""
    },
+   "salary_note": "면접 후 결정",
+   "address": "부산 부산진구 동천로 93",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -35567,8 +35487,6 @@
    "detail": "생산관리 · 생산 · 식음료 · 식품가공",
    "salary": null,
    "csn": "QUtvcVNaVzlrZllMaEl0YzZOa3pldz09",
-   "salary_note": "면접 후 결정",
-   "address": "전북 익산시 왕궁면 푸드폴리스로 139",
    "quals": {
     "certs": [],
     "langs": [],
@@ -35577,6 +35495,8 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관\n• 엑셀, 워드 문서사용이 능숙하신 분\n• 팀과 원활히 소통하실 수 있는 분\n• 식품 위생기준을 준수하실 분",
     "pref": "•생산장비 사용에 관심이 많으신 분\n•식품 생산라인 경험이 있으신 분\n• 설비 점검·간단 조치 가능하신 분\n• HACCP 환경에 익숙하신 분\n• 지게차 등 장비 운용 경험 가진 분\n• 꼼꼼하게 품질을 확인하시는 분"
    },
+   "salary_note": "면접 후 결정",
+   "address": "전북 익산시 왕궁면 푸드폴리스로 139",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -35666,8 +35586,6 @@
    "detail": "매장관리 · 매출관리 · 수/발주 · 매장매니저 · 제과/제빵사",
    "salary": null,
    "csn": "dmlYRHFtK2Q2NEJ4S3ZLWU1laU1rQT09",
-   "salary_note": "면접 후 결정",
-   "address": "서울 용산구 한강대로 275-2 붕어대학 남영칼리지",
    "quals": {
     "certs": [],
     "langs": [],
@@ -35676,6 +35594,8 @@
     "text": "• 경력 1년 이상\n• 학력무관\nㆍ외식/카페/프랜차이즈 매장 관리 유경험자(1년 이상 우대)\nㆍ밝고 책임감 있는 서비스 마인드\nㆍ팀워크 및 커뮤니케이션 능력 우수자\nㆍ위생/식품 안전에 대한 기본 지식 보유자",
     "pref": "ㆍ프랜차이즈 브랜드 매장 근무 경험자\nㆍ제빵 기본 이해도\nㆍ엑셀/포스/발주 프로그램 활용 가능자\nㆍ장기근무자, 인근거주"
    },
+   "salary_note": "면접 후 결정",
+   "address": "서울 용산구 한강대로 275-2 붕어대학 남영칼리지",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01"
   },
@@ -36316,6 +36236,55 @@
    }
   },
   {
+   "id": "saramin:55708006",
+   "source": "saramin",
+   "title": "영양사 구합니다.",
+   "org": "(주)푸드창고",
+   "org_type": "중견·중소기업",
+   "jobs": [
+    "영양사·급식·조리"
+   ],
+   "emp": [
+    "정규직"
+   ],
+   "career": "무관",
+   "career_text": "경력무관",
+   "edu": "무관",
+   "regions": [
+    "대구"
+   ],
+   "region_text": "대구 달성군",
+   "posted": "2026-11-30",
+   "deadline": "2026-12-30",
+   "deadline_note": null,
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55708006",
+   "food": "직무",
+   "detail": "영양사 · 식품·푸드",
+   "salary": null,
+   "csn": "K1hVQVhkRHlUNzNheGN1UEpTT3RRdz09",
+   "quals": {
+    "certs": [],
+    "langs": [],
+    "majors": [],
+    "limits": [],
+    "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관",
+    "pref": ""
+   },
+   "salary_note": "면접 후 결정",
+   "address": "대구 달성군 유가읍 테크노순환로12길 4",
+   "detail_checked": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "company": {
+    "type": "중소기업",
+    "employees": 32,
+    "employees_src": "국민연금",
+    "revenue": "54억 6,547만원",
+    "revenue_eok": 54.65,
+    "founded": 2013,
+    "industry": "기관 구내식당업"
+   }
+  },
+  {
    "id": "saramin:55706212",
    "source": "saramin",
    "title": "포레스트요양병원 영양사 모집",
@@ -36387,8 +36356,6 @@
    "detail": "어린이집/유치원 · 영양사 · 유치원",
    "salary": null,
    "csn": "bWNITUdKd002RFFnb2JUR1hoK0JFZz09",
-   "salary_note": "면접 후 결정",
-   "address": "충남 천안시 동남구 양지2길 22",
    "quals": {
     "certs": [
      "영양사 면허"
@@ -36399,6 +36366,8 @@
     "text": "• 경력 (연수 무관)\n• 대학교졸업(4년)이상\n• 영양사 면허를 갖추고 영양 교육 경험이 있으신 분\n• 유아의 발달 특성을 고려해 교육하실 수 있는 분\n• 급식 위생과 식품 알레르기 관리 경험이 있으신 분",
     "pref": "• 유치원 영양 교육 자료를 제작해 보신 분\n• 교직원과 원활하게 소통하며 협업하시는 분"
    },
+   "salary_note": "면접 후 결정",
+   "address": "충남 천안시 동남구 양지2길 22",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01"
   },
@@ -36713,8 +36682,6 @@
    "detail": "조리사 · 주방보조 · 영양사 · 요양병원",
    "salary": null,
    "csn": "THlIK0hkUzlidEZtb2daVHFPNGdMZz09",
-   "salary_note": "면접 후 결정",
-   "address": "경남 김해시 대청로210번길 24 엔트로빌딩 7층-10층 (우리요양병원)",
    "quals": {
     "certs": [],
     "langs": [],
@@ -36723,6 +36690,8 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 대학졸업(2,3년)이상\n• 환자 식사의 위생과 안전을 중요하게 여기시는 분\n• 동료와 원활히 소통하며 협력할 수 있는 분\n• 조리와 배식 업무를 성실하게 수행하실 수 있는 분",
     "pref": "• 요양병원 급식 업무를 경험해 보신 분\n• 단체급식 조리와 배식에 익숙하신 분\n• 식재료 위생 관리에 관심과 경험이 있으신 분"
    },
+   "salary_note": "면접 후 결정",
+   "address": "경남 김해시 대청로210번길 24 엔트로빌딩 7층-10층 (우리요양병원)",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -36758,7 +36727,6 @@
    "detail": "영양사 · 전문병원",
    "salary": null,
    "csn": "UmNHanM5VElEMitMOG9IRGlmZ1ZJQT09",
-   "salary_note": "면접 후 결정",
    "quals": {
     "certs": [],
     "langs": [],
@@ -36767,6 +36735,7 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관\n■",
     "pref": ""
    },
+   "salary_note": "면접 후 결정",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -36850,8 +36819,6 @@
    "detail": "영양사 · 요양병원",
    "salary": null,
    "csn": "NFhKSXVrd1ZmeElEdmFkRU5scDloZz09",
-   "salary_note": "면접 후 결정",
-   "address": "부산 해운대구 아랫반송로1번길 27-3",
    "quals": {
     "certs": [],
     "langs": [],
@@ -36860,6 +36827,8 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 대학졸업(2,3년)이상",
     "pref": ""
    },
+   "salary_note": "면접 후 결정",
+   "address": "부산 해운대구 아랫반송로1번길 27-3",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -37053,8 +37022,6 @@
    "detail": "식품 · 생산관리 · 제조 · 단순생산직 · 제약/바이오",
    "salary": null,
    "csn": "S2dsWEtLVjFOZkdjTGEwN2t0b3JCZz09",
-   "salary_note": "면접 후 결정",
-   "address": "강원 춘천시 동산면 종자리로 33-30",
    "quals": {
     "certs": [
      "운전면허"
@@ -37065,6 +37032,8 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관",
     "pref": "• 보유역량: 차량소지자, 해당직무 근무경험\n• 자격증: 2종보통운전면허"
    },
+   "salary_note": "면접 후 결정",
+   "address": "강원 춘천시 동산면 종자리로 33-30",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -37267,6 +37236,51 @@
    }
   },
   {
+   "id": "saramin:55707938",
+   "source": "saramin",
+   "title": "[글로벌냉동타워] 사옥 관리소장 채용",
+   "org": "(주)글로벌한상",
+   "org_type": "중견·중소기업",
+   "jobs": [
+    "기타"
+   ],
+   "emp": [
+    "정규직"
+   ],
+   "career": "무관",
+   "career_text": "경력무관",
+   "edu": "무관",
+   "regions": [
+    "경기"
+   ],
+   "region_text": "경기 하남시",
+   "posted": "2026-11-30",
+   "deadline": "2026-12-30",
+   "deadline_note": null,
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55707938",
+   "food": "직무",
+   "detail": "건물관리자 · 안전관리자 · 식품·푸드 · 한식당 · 뷔페",
+   "salary": null,
+   "csn": "TExCNlNWVVdNNy9TTFFIeUUyN2tpQT09",
+   "quals": {
+    "certs": [],
+    "langs": [],
+    "majors": [],
+    "limits": [],
+    "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관\n• 관련 자격증 보유자 (소방안전관리자 2급)",
+    "pref": ""
+   },
+   "salary_note": "면접 후 결정",
+   "address": "경기 하남시 감일로 144",
+   "detail_checked": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "company": {
+    "type": "중소기업",
+    "founded": 2026,
+    "industry": "그 외 기타 식료품 제조업"
+   }
+  },
+  {
    "id": "saramin:55706684",
    "source": "saramin",
    "title": "[SUBWAY] 서브웨이 강남권역 정규직 매니저 모집(영등포구청역점",
@@ -37296,7 +37310,6 @@
     "text": "연봉 3,300만원"
    },
    "csn": "VVhDMVdMUDByTVY1VWRMUW1xa0FXZz09",
-   "address": "서울 영등포구 당산로 138",
    "quals": {
     "certs": [],
     "langs": [],
@@ -37305,8 +37318,12 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관\n• 고객 중심 서비스 마인드 있으신 분\n• 매장 위생 기준 준수 가능하신 분\n• 기원활한 의사소통과 협업 가능하신 분\n• 기본적인 pos사용 가능하신 분\n• 책임감 있게 매자 운영 가능하신 분",
     "pref": "• 프랜차이즈 매장 운영 경험 있으신 분\n• 식품 위생및 안전 관리 경험 있으신 분\n• 직원 교육 및 초킹 경험 있으신 분\n• 재고 관리 및 발주 경험 있으신 분\n• 민원 응대 및 문제 해결 능력 있으신 분"
    },
+   "address": "서울 영등포구 당산로 138",
    "detail_checked": "2026-12-01",
-   "first_seen": "2026-12-01"
+   "first_seen": "2026-12-01",
+   "company": {
+    "industry": "외식업·식음료"
+   }
   },
   {
    "id": "saramin:55704124",
@@ -37535,8 +37552,6 @@
    "detail": "바리스타 · 제과/제빵사 · 음식료 · 식품·푸드 · 구내식당",
    "salary": null,
    "csn": "MzUwcjZJOG03TndmM2VwQkNuR2xUZz09",
-   "salary_note": "면접 후 결정",
-   "address": "서울 서초구 반포대로 222 가톨릭중앙의료원 새병원 및 성의회관",
    "quals": {
     "certs": [],
     "langs": [],
@@ -37545,6 +37560,8 @@
     "text": "• 경력 : 5년 이상\n• 학력 : 고졸 이상\n• 고객과 친절하게 소통할 수 있는 분\n• 동료와 협력하며 맡은 일을 성실히 하시는 분\n• 카페 위생 기준을 익히고 꼼꼼히 지키시는 분",
     "pref": "• 카페 음료 제조나 고객 응대 경험이 있으신 분\n• 커피와 음료에 관심을 가지고 배우려는 분\n• 매장 운영과 위생 관리에 관심이 있으신 분"
    },
+   "salary_note": "면접 후 결정",
+   "address": "서울 서초구 반포대로 222 가톨릭중앙의료원 새병원 및 성의회관",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -37584,8 +37601,6 @@
    "detail": "식당 · 전문병원",
    "salary": null,
    "csn": "b2J3bExjV3hFSnJuRVkxQkk0ckl2QT09",
-   "salary_note": "면접 후 결정",
-   "address": "울산 남구 삼산동 1539-13 성모요양병원",
    "quals": {
     "certs": [],
     "langs": [],
@@ -37594,6 +37609,8 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관\n• 급식 위생 수칙을 준수하실 수 있는 분\n• 조리 및 배식 업무를 성실히 수행하실 수 있는 분",
     "pref": "• 병원 또는 단체급식 업무 경험이 있으신 분\n• 식품 위생 관리에 대한 이해가 있으신 분"
    },
+   "salary_note": "면접 후 결정",
+   "address": "울산 남구 삼산동 1539-13 성모요양병원",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01"
   },
@@ -37627,7 +37644,6 @@
     "text": "연봉 3,200만원"
    },
    "csn": "QXE1VkZQNlZpa3RhN0I5UklnUlpJdz09",
-   "address": "충북 진천군 이월면 진광로 928-27",
    "quals": {
     "certs": [],
     "langs": [],
@@ -37636,8 +37652,16 @@
     "text": "• 신입 / 경력 (연수 무관)\n• 학력무관, 졸업 예정자 지원가능",
     "pref": "• 동종업계 경력"
    },
+   "address": "충북 진천군 이월면 진광로 928-27",
    "detail_checked": "2026-12-01",
-   "first_seen": "2026-12-01"
+   "first_seen": "2026-12-01",
+   "company": {
+    "type": "중소기업",
+    "employees": 26,
+    "employees_src": "국민연금",
+    "founded": 2013,
+    "industry": "그 외 기타 분류 안된 가정용품 소매업"
+   }
   },
   {
    "id": "saramin:55703754",
@@ -37975,8 +37999,6 @@
    "detail": "손익관리 · 외부감사 · 원가관리 · 회계결산 · 회계",
    "salary": null,
    "csn": "amZUSk5TTGs0MndaeVJFN3U0cnZPdz09",
-   "salary_note": "면접 후 결정",
-   "address": "대전 유성구 대학로 87 6층, 파인빌딩",
    "quals": {
     "certs": [],
     "langs": [],
@@ -37985,6 +38007,8 @@
     "text": "• 경력 8년 이상\n• 대학교졸업(4년)이상\n• 전공: 상경계열\n• 보유역량: 운전가능자",
     "pref": "• 전공: 경영학, 회계학\n• 자격증: 재경관리사, 전산세무회계1급 (국가공인), AT(TAT 1급)"
    },
+   "salary_note": "면접 후 결정",
+   "address": "대전 유성구 대학로 87 6층, 파인빌딩",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -38023,9 +38047,6 @@
    "detail": "사무행정 · 마케팅기획 · SNS마케팅 · 콘텐츠기획 · 글로벌마케팅",
    "salary": null,
    "csn": "TlliMnAvcXVoZmNRUFplOE56UGpZUT09",
-   "salary_note": "면접 후 결정",
-   "address": "대구 수성구 지범로48길 30",
-   "headcount": 1,
    "quals": {
     "certs": [],
     "langs": [],
@@ -38034,6 +38055,9 @@
     "text": "• 경력 3년 이상\n• 대학졸업(2,3년)이상\n• 포토샵, 일러스트 필수",
     "pref": "• 보유역량: 인근거주자, 해당직무 근무경험"
    },
+   "salary_note": "면접 후 결정",
+   "address": "대구 수성구 지범로48길 30",
+   "headcount": 1,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -38074,8 +38098,6 @@
    "detail": "더존 · 관리회계 · 기업회계 · 내부감사 · 법인결산",
    "salary": null,
    "csn": "QUNlR0ZjMjFHbjZiRXB5Z3JTd21mdz09",
-   "salary_note": "면접 후 결정",
-   "address": "경기 의왕시 고래들길 35-4 (주)기영푸드",
    "quals": {
     "certs": [],
     "langs": [],
@@ -38084,6 +38106,8 @@
     "text": "- 더존 프로그램 사용 가능자\n- 자체기장 가능자\n- 관련업무 10년 이상\n- 제조업 근무 경험자\n- 외부회계감사 경험자\n- 인사/총무 업무 경험자",
     "pref": "- 엑셀 활용능력 고급\n- ERP 구축 경험자\n• 경영관리팀 부서 소속, 면접 후 결정 직급으로 함께할 예정이에요."
    },
+   "salary_note": "면접 후 결정",
+   "address": "경기 의왕시 고래들길 35-4 (주)기영푸드",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -38119,8 +38143,6 @@
    "detail": "광고마케팅 · 마케팅기획 · 식음료 · 식품가공",
    "salary": null,
    "csn": "QUtvcVNaVzlrZllMaEl0YzZOa3pldz09",
-   "salary_note": "면접 후 결정",
-   "address": "전북 익산시 왕궁면 푸드폴리스로 139",
    "quals": {
     "certs": [],
     "langs": [],
@@ -38129,6 +38151,8 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관\n• 마케팅 기획과 실행을 해보신 분\n• 데이터로 성과를 해석할 수 있는 분\n• 문서로 논리를 정리할 수 있는 분\n• 브랜드 관점으로 사고하시는 분",
     "pref": "• 건강식품 브랜드에 관심 많으신 분\n• 온라인 채널 운영 경험이 있으신 분\n• 콘텐츠 제작 협업을 해보신 분\n• 시장·경쟁사 리서치에 익숙하신 분\n• 새로운 시도를 즐기시는 분"
    },
+   "salary_note": "면접 후 결정",
+   "address": "전북 익산시 왕궁면 푸드폴리스로 139",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -38169,8 +38193,6 @@
    "detail": "제약영업 · 제약/바이오 · 건강보조식품 · 의약·제약 · 바이오",
    "salary": null,
    "csn": "YWtjVkcvLzdRVDQ3bmxqcmh5TGFWUT09",
-   "salary_note": "면접 후 결정",
-   "address": "경기 과천시 과천대로7길 12 프리즘스퀘어2 안국약품빌딩",
    "quals": {
     "certs": [],
     "langs": [],
@@ -38179,6 +38201,8 @@
     "text": "- 학사 이상\n- 경력 3년 이상 ~ 6년 이하\n- 영어 커뮤니케이션 가능자\n- 영어 문서 작성 및 독해 능력 우수자\n- MS Office 활용 능력 보유자 및 자료 정리/분석에 강점 보유자",
     "pref": "- 제약/의료기기/바이오 분야 수출 및 해외영업관리 경험자 우대\n- 해외 Distributor 커뮤니케이션 및 무역 실무 경험자 우대\n- 비즈니스 영어 및 영문 이메일 작성 가능자 우대"
    },
+   "salary_note": "면접 후 결정",
+   "address": "경기 과천시 과천대로7길 12 프리즘스퀘어2 안국약품빌딩",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -38216,8 +38240,6 @@
    "detail": "퍼포먼스마케팅 · 건강보조식품",
    "salary": null,
    "csn": "Y2JwVjFpdCtOWWxqb1kyUUJRc3dRQT09",
-   "salary_note": "면접 후 결정",
-   "address": "서울 강남구 역삼로38길 8, 1층",
    "quals": {
     "certs": [],
     "langs": [],
@@ -38226,8 +38248,17 @@
     "text": "• 경력 5년 이상 ~ 10년 이하\n• 대학교졸업(4년)이상\n1. (필수)온라인 퍼포먼스 마케팅, 특히 헬스케어·건기식·푸드 커머스 환경에서 5년 이상 실무 경험을 보유하신 분\n- 자사몰에서 Paid Media(DA, SA) 퍼포먼스 캠페인을 직접 기획·운영하며 예산 집행해 본 경험 소유\n- 데이터 인사이트를 바탕으로 후킹(Hooking) 포인트가 명확한 광고 소재 기획 및 제작이 가능하신 분\n2. 매체 성과 지표 및 GA4 등 분석 툴을 활용해 성과를 진단하고, 수치로 증명되는 성장 전략을 수립할 수 있으신 분\n3. A/B 테스트, ROAS 개선, 전환율 최적화(CRO)에 능숙하며, 이를 통해 실제 성과를 창출한 경험을 보유한 분\n4. 커머스 플랫폼(Cafe24, 올리브영, 쿠팡 등)의 트래픽 구조와 쇼핑 경험 최적화에 대한 높은 이해도를 갖추신 분",
     "pref": "1. 신생 브랜드 또는 신규 카테고리의 초기 시장 안착 및 매출 스케일업(0 to 1, 1 to 10)을 경험해 보신 분\n2. Paid Social 광고(Meta, 네이버 등) 를 통해 커머스 직접 전환 및 앱 유저 유입 캠페인을 성공적으로 운영해 보신 분\n3. CRM 및 Lifecycle 마케팅(카카오톡, SMS, 이메일 등)을 연계하여 고객 재구매 유도 및 LTV 상승을 실행해 보신 분\n4. 의료기기, 건강기능식품, 일반가공식품 등 헬스케어 도메인의 표시·광고 심의 기준에 대한 이해도가 있으신 분\n5. Cafe24 기반 자사몰 운영 구조 및 주요 마케팅 솔루션(픽셀, 전환 API 등) 세팅에 능숙하신 분"
    },
+   "salary_note": "면접 후 결정",
+   "address": "서울 강남구 역삼로38길 8, 1층",
    "detail_checked": "2026-12-01",
-   "first_seen": "2026-12-01"
+   "first_seen": "2026-12-01",
+   "company": {
+    "type": "중소기업",
+    "employees": 9,
+    "employees_src": "국민연금",
+    "founded": 2021,
+    "industry": "물리, 화학 및 생물학 연구개발업"
+   }
   },
   {
    "id": "saramin:55704117",
@@ -38279,58 +38310,6 @@
    }
   },
   {
-   "id": "saramin:55701000",
-   "source": "saramin",
-   "title": "온라인 쇼핑몰 MD 대리급 이상 (건식, 식품) 모집",
-   "org": "(주)리컴퍼니",
-   "org_type": "중견·중소기업",
-   "jobs": [
-    "생산·공정관리",
-    "영업·마케팅·MD",
-    "행정·사무"
-   ],
-   "emp": [
-    "정규직",
-    "계약직"
-   ],
-   "career": "경력",
-   "career_text": "경력5년↑",
-   "edu": "무관",
-   "regions": [
-    "서울"
-   ],
-   "region_text": "서울 강동구",
-   "posted": "2026-11-30",
-   "deadline": "2026-12-30",
-   "deadline_note": null,
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701000",
-   "food": "직무",
-   "detail": "영업MD · 영업마케팅 · 영업전략 · 온라인판매 · 기획MD",
-   "salary": null,
-   "csn": "U3F3bC91ZlFqRGVXVXEvaWRrT3QvZz09",
-   "quals": {
-    "certs": [
-     "컴퓨터활용능력"
-    ],
-    "langs": [],
-    "majors": [],
-    "limits": [],
-    "text": "ㆍ학력 : 무관\n온라인 식품 MD 대리급 이상 (건식, 식품)모집",
-    "pref": "ㆍ 오픈마켓 / 종합몰 운영 경험 보유\nㆍ 샤방넷, EC모니터 운영 유경험자\nㆍ 인근거주자\nㆍ 컴퓨터활용능력(문서작성, 프리젠테이션) 우수자\nㆍ 온라인 광고 및 매출분석 경험 보유자"
-   },
-   "detail_checked": "2026-11-30",
-   "first_seen": "2026-11-30",
-   "company": {
-    "type": "중소기업",
-    "employees": 42,
-    "employees_src": "국민연금",
-    "revenue": "100억 4,160만원",
-    "revenue_eok": 100.42,
-    "founded": 2012,
-    "industry": "전자상거래 소매업"
-   }
-  },
-  {
    "id": "saramin:55705603",
    "source": "saramin",
    "title": "[경북 경주] 동원홈푸드 조리사 구인합니다.(숙소 지원)",
@@ -38358,9 +38337,6 @@
    "detail": "조리사 · 요리사 · 음식료 · 식품·푸드 · 구내식당",
    "salary": null,
    "csn": "a2YrK04xQVdSTnI2TjBidzdwd2hVUT09",
-   "salary_note": "면접 후 결정 (경력 및 회사 내규에 따른 연봉 책정)",
-   "address": "경북 경주시 보문로 280-34 경주교원드림센터",
-   "headcount": 2,
    "quals": {
     "certs": [
      "조리기능사"
@@ -38371,6 +38347,9 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 대학졸업(2,3년)이상, 졸업 예정자 지원가능\n• 조리기능사 자격증 1EA 필수",
     "pref": "• 보유역량: 해당직무 인턴경력, 인근거주자, 차량소지자, 해당직무 근무경험, 우수사원 수상자"
    },
+   "salary_note": "면접 후 결정 (경력 및 회사 내규에 따른 연봉 책정)",
+   "address": "경북 경주시 보문로 280-34 경주교원드림센터",
+   "headcount": 2,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -38827,6 +38806,55 @@
    }
   },
   {
+   "id": "saramin:55707912",
+   "source": "saramin",
+   "title": "디자인 담당자 채용공고",
+   "org": "(주)삼화네트웍",
+   "org_type": "중견·중소기업",
+   "jobs": [
+    "기타"
+   ],
+   "emp": [
+    "정규직"
+   ],
+   "career": "무관",
+   "career_text": "경력무관",
+   "edu": "무관",
+   "regions": [
+    "대구"
+   ],
+   "region_text": "대구 북구",
+   "posted": "2026-11-30",
+   "deadline": "2026-12-30",
+   "deadline_note": null,
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55707912",
+   "food": "직무",
+   "detail": "광고디자인 · 디지털디자인 · 로고디자인 · 식품·푸드 · 프랜차이즈",
+   "salary": null,
+   "csn": "REtCblFEOW5UZ3drL3JJM1F3ZVhHUT09",
+   "quals": {
+    "certs": [],
+    "langs": [],
+    "majors": [],
+    "limits": [],
+    "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관",
+    "pref": ""
+   },
+   "address": "대구 북구 침산로 56, 303호",
+   "headcount": 1,
+   "detail_checked": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "company": {
+    "type": "중소기업",
+    "employees": 9,
+    "employees_src": "국민연금",
+    "revenue": "48억 4,736만원",
+    "revenue_eok": 48.47,
+    "founded": 2019,
+    "industry": "데이터베이스 및 온라인정보 제공업"
+   }
+  },
+  {
    "id": "saramin:55706258",
    "source": "saramin",
    "title": "경북 문경 '놋지미제빵소' 홈서비스 오픈매장 매니저 모집",
@@ -38857,7 +38885,6 @@
     "text": "월급 350만원 (주유비 월 10만 별도지급)"
    },
    "csn": "MWtIejB5NTk4STNneFcyWE4rbkR6UT09",
-   "address": "경북 문경시 흥덕동",
    "quals": {
     "certs": [
      "컴퓨터활용능력"
@@ -38868,8 +38895,14 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관\n• 보유역량: 컴퓨터활용능력 우수, 문서작성 우수자",
     "pref": "-배달의민족 사장님 시스템 사용 겸험자\n-배달 전문매장 운영 경력자\n-베이커리 및 카페 근무 경력자\n-상품 기획 및 재고관리 능력 보유자"
    },
+   "address": "경북 문경시 흥덕동",
    "detail_checked": "2026-12-01",
-   "first_seen": "2026-12-01"
+   "first_seen": "2026-12-01",
+   "company": {
+    "employees": 14,
+    "employees_src": "국민연금",
+    "industry": "외식업·식음료"
+   }
   },
   {
    "id": "saramin:55705013",
@@ -38902,7 +38935,6 @@
     "text": "월급 300만원"
    },
    "csn": "WU8yM1BNdU0wWUNRN2JBT1hHRFVVUT09",
-   "address": "전남광주 여수시 문수로 33, 1층",
    "quals": {
     "certs": [],
     "langs": [],
@@ -38911,8 +38943,18 @@
     "text": "• 경력 무관\n• 학력무관\n• 영상촬영 및 영상편집(프리미어프로)",
     "pref": "• 콘텐츠 제작 및 기획 경험이 많은 자\n•독창적인 아이디어와 센스있으신분\n•관련 업무 유경험자 우대\n•영상 제작 및 최신 트렌드에 대한 깊은 이해도와 크리에이티브한 시각을 가진 자\n•프리미어프로 활용가능자"
    },
+   "address": "전남광주 여수시 문수로 33, 1층",
    "detail_checked": "2026-12-01",
-   "first_seen": "2026-12-01"
+   "first_seen": "2026-12-01",
+   "company": {
+    "type": "중소기업",
+    "employees": 7,
+    "employees_src": "국민연금",
+    "revenue": "8,162만원",
+    "revenue_eok": 0.82,
+    "founded": 2024,
+    "industry": "전자상거래 소매업"
+   }
   },
   {
    "id": "saramin:55702979",
@@ -39003,7 +39045,53 @@
    "address": "전남광주 서구 화개1로79번길 K타워",
    "headcount": 1,
    "detail_checked": "2026-11-30",
-   "first_seen": "2026-11-30"
+   "first_seen": "2026-11-30",
+   "company": {
+    "type": "중소기업",
+    "revenue": "15억 6,200만원",
+    "revenue_eok": 15.62,
+    "founded": 2013,
+    "industry": "비주거용 건물 임대업"
+   }
+  },
+  {
+   "id": "saramin:55707553",
+   "source": "saramin",
+   "title": "DVC F&B 포컬포인트 서울역점에서 바리스타/파티쉐를 모집합니다",
+   "org": "포컬포인트",
+   "org_type": "중견·중소기업",
+   "jobs": [
+    "기타"
+   ],
+   "emp": [
+    "정규직"
+   ],
+   "career": "무관",
+   "career_text": "경력무관",
+   "edu": "무관",
+   "regions": [
+    "서울"
+   ],
+   "region_text": "서울 용산구",
+   "posted": "2026-11-30",
+   "deadline": "2026-12-30",
+   "deadline_note": null,
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55707553",
+   "food": "직무",
+   "detail": "매장관리 · 파티쉐 · 음식료 · 식품·푸드 · 양식당",
+   "salary": {
+    "kind": "posting",
+    "text": "연봉 2,980만원(면접 후 결정)"
+   },
+   "csn": "ck5sM2VYdFpXTTdZYldUVC8rYkhsUT09",
+   "detail_checked": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "company": {
+    "type": "중소기업",
+    "employees": 12,
+    "employees_src": "국민연금",
+    "industry": "외식업·식음료"
+   }
   },
   {
    "id": "saramin:55703093",
@@ -39086,7 +39174,6 @@
     "text": "연봉 3,000만원"
    },
    "csn": "VDhsd092Q0FtZXBuTStPemJvMDBCUT09",
-   "address": "서울 송파구 백제고분로41길 8-8, 3층 301호",
    "quals": {
     "certs": [],
     "langs": [],
@@ -39095,8 +39182,13 @@
     "text": "• 경력 2년 이상\n• 대학졸업(2,3년)이상, 졸업 예정자 지원가능\n• 제과제빵 관련 경험 보유자예요\n• 교육 및 강의 경험이 있는 분이에요\n• 학생 지도에 열정이 있는 분이에요\n• 팀워크 및 소통 능력 우수해요\n• 전문적 지식과 기술 보유자예요",
     "pref": "• 제과제빵 국비 수업 경력 우대해요\n• 다양한 제과제빵 기술 보유자예요\n• 커피 및 음료 지식 있는 분이에요\n• 학생 관리 경험이 있는 분이에요"
    },
+   "address": "서울 송파구 백제고분로41길 8-8, 3층 301호",
    "detail_checked": "2026-12-01",
-   "first_seen": "2026-12-01"
+   "first_seen": "2026-12-01",
+   "company": {
+    "type": "중소기업",
+    "industry": "기타 기술 및 직업훈련학원"
+   }
   },
   {
    "id": "saramin:55707861",
@@ -39127,7 +39219,16 @@
    "csn": "Uk1TTU9JRkVFWVYrSTZVMmJHZ2FiZz09",
    "salary_note": "면접 후 결정",
    "detail_checked": "2026-12-01",
-   "first_seen": "2026-12-01"
+   "first_seen": "2026-12-01",
+   "company": {
+    "type": "중소기업",
+    "employees": 36,
+    "employees_src": "국민연금",
+    "revenue": "62억 2,575만원",
+    "revenue_eok": 62.26,
+    "founded": 2018,
+    "industry": "비주거용 건물 개발 및 공급업"
+   }
   },
   {
    "id": "saramin:55701962",
@@ -39407,7 +39508,6 @@
     "text": "월 [330]만원 (경력에 따른 협의)"
    },
    "csn": "cVYrSUEwWlU2MlZaMmdRK3hSOUpOQT09",
-   "address": "부산 수영구 민락수변로 29, 바다마루 7층",
    "quals": {
     "certs": [],
     "langs": [],
@@ -39416,8 +39516,16 @@
     "text": "양식 주방 경력 [3]년 이상\n이탈리안(피자·파스타) 주방 경력자 우대\n생면 파스타 경험자 우대\n새 메뉴를 같이 고민하고 만들어갈 열정 있는 분",
     "pref": ""
    },
+   "address": "부산 수영구 민락수변로 29, 바다마루 7층",
    "detail_checked": "2026-12-01",
-   "first_seen": "2026-12-01"
+   "first_seen": "2026-12-01",
+   "company": {
+    "type": "중소기업",
+    "employees": 14,
+    "employees_src": "국민연금",
+    "founded": 2025,
+    "industry": "서양식 음식점업"
+   }
   },
   {
    "id": "saramin:55710503",
@@ -39450,7 +39558,14 @@
    },
    "csn": "cVYrSUEwWlU2MlZaMmdRK3hSOUpOQT09",
    "detail_checked": "2026-12-01",
-   "first_seen": "2026-12-01"
+   "first_seen": "2026-12-01",
+   "company": {
+    "type": "중소기업",
+    "employees": 14,
+    "employees_src": "국민연금",
+    "founded": 2025,
+    "industry": "서양식 음식점업"
+   }
   },
   {
    "id": "saramin:55705042",
@@ -39482,7 +39597,6 @@
     "text": "월급 260만원 *수습 3개월 급여 100% 지급*"
    },
    "csn": "ZGJadjVMbHFST1dOS2hidUcwQmltUT09",
-   "address": "서울특별시 종로구 자하문로28길 3 1층 플뢰르 드 팡",
    "quals": {
     "certs": [
      "제과·제빵기능사"
@@ -39493,6 +39607,7 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관\n• 경력 무관\n• 학력 및 관련 전공 무관\n• 제과·제빵 자격증 보유 여부 무관\n• 제빵 업무를 처음부터 배우고 싶은 분\n• 정해진 출근시간과 근무 일정을 성실하게 지킬 수 있는 분\n• 반복되는 생산 업무를 꼼꼼하게 수행할 수 있는 분\n• 동료들과 원활하게 소통하며 함께 일할 수 있는 분",
     "pref": "• 제과·제빵 관련 학과 또는 교육기관 수료자\n• 제과·제빵 기능사 자격증 보유자\n• 베이커리, 카페 또는 식품 생산 업무 경험자\n• 반죽, 성형, 발효, 오븐 등 제빵 공정 경험자\n• 장기간 안정적으로 근무할 수 있는 분\n• 근무지 인근 거주자 또는 이른 시간 출근이 가능한 분"
    },
+   "address": "서울특별시 종로구 자하문로28길 3 1층 플뢰르 드 팡",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -39576,7 +39691,10 @@
    "address": "경기 수원시 영통구 센트럴파크로127번길 138, 1층 Apron",
    "headcount": 1,
    "detail_checked": "2026-11-30",
-   "first_seen": "2026-11-30"
+   "first_seen": "2026-11-30",
+   "company": {
+    "industry": "외식업·식음료"
+   }
   },
   {
    "id": "saramin:55608206",
@@ -39625,6 +39743,274 @@
     "founded": 1999,
     "industry": "의학 및 약학 연구개발업"
    }
+  },
+  {
+   "id": "saramin:55713824",
+   "source": "saramin",
+   "title": "[삼다푸드-위탁급식] 운영팀 경력사원 모집",
+   "org": "삼다푸드(주)",
+   "org_type": "중견·중소기업",
+   "jobs": [
+    "영양사·급식·조리"
+   ],
+   "emp": [
+    "정규직"
+   ],
+   "career": "경력",
+   "career_text": "경력5년↑",
+   "edu": "대졸(2~3년) 이상",
+   "regions": [
+    "서울"
+   ],
+   "region_text": "서울 서초구",
+   "posted": "2026-12-01",
+   "deadline": "2026-12-31",
+   "deadline_note": null,
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713824",
+   "food": "직무",
+   "detail": "케이터링 · 급식소 · 영양사 · 식품·푸드 · 케이터링",
+   "salary": {
+    "kind": "posting",
+    "text": "연봉 4,500만원"
+   },
+   "csn": "emp4d2NuRy9qc0Zta3ZYVUROa1o4QT09",
+   "detail_checked": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "company": {
+    "type": "중소기업",
+    "employees": 34,
+    "employees_src": "국민연금",
+    "revenue": "56억 7,225만원",
+    "revenue_eok": 56.72,
+    "founded": 2016,
+    "industry": "기관 구내식당업"
+   }
+  },
+  {
+   "id": "saramin:55713811",
+   "source": "saramin",
+   "title": "(주)나이스밀 점장·관리자 채용합니다",
+   "org": "(주)나이스밀",
+   "org_type": "중견·중소기업",
+   "jobs": [
+    "기타"
+   ],
+   "emp": [
+    "정규직"
+   ],
+   "career": "신입·경력",
+   "career_text": "신입·경력",
+   "edu": "고졸 이상",
+   "regions": [
+    "대구"
+   ],
+   "region_text": "대구 달서구",
+   "posted": "2026-12-01",
+   "deadline": "2026-12-31",
+   "deadline_note": null,
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713811",
+   "food": "직무",
+   "detail": "매장매니저 · 매장관리 · 카페매니저 · 홀매니저 · 식품·푸드",
+   "salary": {
+    "kind": "posting",
+    "text": "연봉 4,198만원"
+   },
+   "csn": "aWZWbUp4R3haS3hUVnNjQkpKK3loZz09",
+   "address": "대구 달서구 화암로 375",
+   "headcount": 3,
+   "quals": {
+    "certs": [],
+    "langs": [],
+    "majors": [],
+    "limits": [],
+    "text": "• 신입 / 경력 3년 이상 ~ 10년 이하\n• 고등학교졸업이상\n- 고졸이상\n- 외식업 또는 서비스업 경력자\n- 책임감과 리더십을 갖춘 분\n- 고객 서비스 마인드를 보유한 분\n- 운전 가능자(우대)\n- 타지역 근무 가능자 우대\n- 주말 및 공휴일 근무 가능자",
+    "pref": "- 한우 전문점·고깃집 근무 경력\n- 점장 또는 매장관리 경력 3년 이상\n- 다점포 관리 경험자\n- 위생관리 경험자\n- POS 및 매출관리 프로그램 활용 가능자\n- 장기근무 가능자\n- 수도권, 지방 근무 가능자(수도권, 대구·경북·문경 등)\n- 식품·푸드 매장 근무 경험 있으신 분\n- 점장·관리자 역할 수행해보신 분\n• 매출·손익 관리 경험을 가진 분\n* 엑셀을 사용가능자\n- CS 개선 활동에 익숙하신 분\n- 신입도 배우며 성장하실 수 있는 분"
+   },
+   "detail_checked": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "company": {
+    "type": "중소기업",
+    "employees": 3,
+    "employees_src": "국민연금",
+    "revenue": "24억 6,538만원",
+    "revenue_eok": 24.65,
+    "founded": 2009,
+    "industry": "사업 및 무형 재산권 중개업"
+   }
+  },
+  {
+   "id": "saramin:55713707",
+   "source": "saramin",
+   "title": "베이커리차차 제과/제빵사 정규직 사원 모집합니다.(경력무관)",
+   "org": "베이커리차차",
+   "org_type": "중견·중소기업",
+   "jobs": [
+    "기타"
+   ],
+   "emp": [
+    "정규직"
+   ],
+   "career": "무관",
+   "career_text": "경력무관",
+   "edu": "무관",
+   "regions": [
+    "경기"
+   ],
+   "region_text": "경기 성남시 분당구",
+   "posted": "2026-12-01",
+   "deadline": "2026-12-31",
+   "deadline_note": null,
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713707",
+   "food": "직무",
+   "detail": "제과/제빵사 · 음식료 · 식품·푸드 · 제과제빵점",
+   "salary": null,
+   "csn": "NXlERnFOT01ESFExRlo0TUY2L1ExQT09",
+   "salary_note": "면접 후 결정",
+   "address": "경기 성남시 분당구 수내1동 29 대명상가",
+   "quals": {
+    "certs": [],
+    "langs": [],
+    "majors": [],
+    "limits": [],
+    "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관",
+    "pref": ""
+   },
+   "detail_checked": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "company": {
+    "type": "기타",
+    "employees": 11,
+    "employees_src": "국민연금",
+    "industry": "기타 간이 음식점업"
+   }
+  },
+  {
+   "id": "saramin:55713429",
+   "source": "saramin",
+   "title": "[다함푸드]경영지원팀 운영담당 모집(사업장 운영관리)",
+   "org": "(주)다함푸드",
+   "org_type": "중견·중소기업",
+   "jobs": [
+    "행정·사무"
+   ],
+   "emp": [
+    "정규직"
+   ],
+   "career": "신입·경력",
+   "career_text": "신입·경력",
+   "edu": "무관",
+   "regions": [
+    "대구"
+   ],
+   "region_text": "대구 달서구",
+   "posted": "2026-12-01",
+   "deadline": "2026-12-31",
+   "deadline_note": null,
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713429",
+   "food": "직무",
+   "detail": "사무직 · 문서작성 · 서류관리 · 전화응대 · Excel",
+   "salary": null,
+   "csn": "WmpnSTFFTHJuT0FGUldVUmJSYVlqdz09",
+   "salary_note": "면접 후 결정",
+   "address": "대구 달서구 성서공단로 332-10",
+   "quals": {
+    "certs": [],
+    "langs": [],
+    "majors": [],
+    "limits": [],
+    "text": "• 신입 / 경력 1년 이상 ~ 5년 이하\n• 학력무관",
+    "pref": ""
+   },
+   "detail_checked": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "company": {
+    "type": "중소기업",
+    "employees": 10,
+    "employees_src": "국민연금",
+    "founded": 2020,
+    "industry": "도시락류 제조업"
+   }
+  },
+  {
+   "id": "saramin:55713342",
+   "source": "saramin",
+   "title": "[장안동]제약,건강식품,헬스케어, 카페 포장용기,영업 담당자",
+   "org": "(주)아조아",
+   "org_type": "중견·중소기업",
+   "jobs": [
+    "영업·마케팅·MD"
+   ],
+   "emp": [
+    "계약직"
+   ],
+   "career": "경력",
+   "career_text": "경력",
+   "edu": "대졸(2~3년) 이상",
+   "regions": [
+    "서울"
+   ],
+   "region_text": "서울 동대문구",
+   "posted": "2026-12-01",
+   "deadline": "2026-12-31",
+   "deadline_note": null,
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713342",
+   "food": "직무",
+   "detail": "영업MD · 영업MD · 영업 · 영업직 · 영업관리",
+   "salary": null,
+   "csn": "aTlXMTd4bVBkdTU2ejFvd0lUTXkrZz09",
+   "address": "서울 동대문구 장안동 316-1 아조아빌딩 2층 주)아조아",
+   "quals": {
+    "certs": [
+     "운전면허"
+    ],
+    "langs": [],
+    "majors": [],
+    "limits": [],
+    "text": "• 경력 3년 이상 ~ 10년 이하\n• 운전 가능자\n• 보유역량: 해당직무 근무경험 (과장급이상)",
+    "pref": "• 자격증: 2종보통운전면허\n[회사소개]\n당사는 플라스틱 제조업 공장을 기반을 두고있으며 제약 및 건강식품, 카페 배달용 보틀, 굿즈 등 다양한 플라스틱 용기를 제조,유통하는\n기업입니다. 영업망을 확대하고자 영업필드에서 활동하실 분을 모집합니다.\n* 영업대상 업체\n- 제약회사\n- 제약 및 건강식품 충전(제조)회사\n- F&B 프랜차이즈 본사(가맹본부)\n- F&B 거래하는 물류센터"
+   },
+   "detail_checked": "2026-12-01",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "saramin:55713341",
+   "source": "saramin",
+   "title": "[장안동/해외영업부]F&B,제약,건강식품,헬스케어, 플라스틱 용기",
+   "org": "(주)아조아",
+   "org_type": "중견·중소기업",
+   "jobs": [
+    "영업·마케팅·MD"
+   ],
+   "emp": [
+    "계약직"
+   ],
+   "career": "경력",
+   "career_text": "경력",
+   "edu": "대졸(2~3년) 이상",
+   "regions": [
+    "서울"
+   ],
+   "region_text": "서울 동대문구",
+   "posted": "2026-12-01",
+   "deadline": "2026-12-31",
+   "deadline_note": null,
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713341",
+   "food": "직무",
+   "detail": "영업MD · 영업MD · 영업 · 영업직 · 영업관리",
+   "salary": null,
+   "csn": "aTlXMTd4bVBkdTU2ejFvd0lUTXkrZz09",
+   "salary_note": "면접 후 협의",
+   "address": "서울 동대문구 장안동 316-1 아조아빌딩 2층 주)아조아",
+   "quals": {
+    "certs": [],
+    "langs": [],
+    "majors": [],
+    "limits": [],
+    "text": "영어를 활용한 해외 바이어와의 업무 커뮤니케이션이 가능한 분\n해외출장에 결격사유가 없는 분\n해외영업 및 신규 거래처 발굴에 적극적인 분\n이메일, 메신저, 화상미팅 등을 통한 비즈니스 커뮤니케이션이 가능한 분\n제조업과 제품에 대한 이해와 학습 의지가 있는 분\n※ 경력보다 실제 커뮤니케이션 능력과 영업 실행력을 중요하게 평가합니다.",
+    "pref": "제조업 또는 B2B 해외영업 경험자\n플라스틱·패키징·식품용기·화장품용기 관련 업종 경험자\n수출입 및 무역 실무 경험자\n해외 전시회 참가 및 바이어 상담 경험자\n신규 해외거래처를 직접 발굴하여 거래로 연결한 경험이 있는 분\n영어 외 중국어 등 제2외국어 가능자\n이런 분을 찾습니다\n기존 거래처의 주문을 관리하는 것에 그치지 않고,\n“우리 제품을 어느 국가, 어떤 기업에 판매할 수 있을까?”를 스스로 찾고 실행할 수 있는 분\n을 찾습니다.\n완성된 해외영업 조직에서 정해진 업무만 수행하기보다 회사와 함께 새로운 해외시장을 만들어가는 일에 흥미가 있는 분을 환영합니다."
+   },
+   "detail_checked": "2026-12-01",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "saramin:55709000",
@@ -39978,14 +40364,58 @@
    }
   },
   {
+   "id": "saramin:55701721",
+   "source": "saramin",
+   "title": "[쿠팡CFS] 물류센터 운영 및 공정 관리자 (Area Manager)",
+   "org": "쿠팡풀필먼트서비스(유)",
+   "org_type": "대기업·주요 식품기업",
+   "jobs": [
+    "생산·공정관리",
+    "구매·물류·SCM",
+    "품질·식품안전"
+   ],
+   "emp": [
+    "정규직"
+   ],
+   "career": "무관",
+   "career_text": "경력무관",
+   "edu": "무관",
+   "regions": [
+    "경기"
+   ],
+   "region_text": "경기 이천시",
+   "posted": "2026-12-01",
+   "deadline": "2026-12-31",
+   "deadline_note": null,
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701721",
+   "food": "직무",
+   "detail": "Haccp · 생산관리 · QC · QA · 포장이사",
+   "salary": null,
+   "csn": "TlRyK3AvTGRTdlIzaXhIQWZCS242Zz09",
+   "quals": {
+    "certs": [],
+    "langs": [],
+    "majors": [],
+    "limits": [],
+    "text": "직무",
+    "pref": "근무지\n물류센터 운영\n및 공정 관리자\n(Area Manager)\n직무소개\nArea Manager는 물류센터 내 담당 공정의 운영\n성과를 관리하고, 안전·품질·생산성 목표 달성을 위한\n현장 운영을 총괄합니다.\n입고 및 출고 프로세스를 관리하며 현장 인력을\n효율적으로 운영하여 안정적인 물류 서비스를\n제공합니다. 또한 운영 데이터를 기반으로 성과를\n관리하고 지속적인 프로세스 개선을 추진합니다.\n다양한 유관 부서와 협업하며 물류센터 운영 효율\n향상에 기여합니다."
+   },
+   "detail_checked": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "company": {
+    "type": "대기업",
+    "founded": 2016,
+    "industry": "기타 육상 운송지원 서비스업"
+   }
+  },
+  {
    "id": "saramin:55707946",
    "source": "saramin",
    "title": "[K뷰티] 글로벌마케팅/영업/지원담당자 모집",
    "org": "(주)와우바이오텍",
    "org_type": "대기업·주요 식품기업",
    "jobs": [
-    "영업·마케팅·MD",
-    "생산·공정관리"
+    "영업·마케팅·MD"
    ],
    "emp": [
     "정규직"
@@ -40002,7 +40432,7 @@
    "deadline_note": null,
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55707946",
    "food": "직무",
-   "detail": "건강기능식품 · 건강식품판매 · 온라인MD · 영업 · 거래처관리",
+   "detail": "영업지원 · 건강식품판매 · 해외영업 · 거래처관리 · 기업영업",
    "salary": null,
    "csn": "U2g1MkpoSTlzeHBNY1pSYXdrMklHZz09",
    "quals": {
@@ -40067,46 +40497,6 @@
     "founded": 2021,
     "industry": "건강보조용 액화식품 제조업"
    }
-  },
-  {
-   "id": "saramin:55701721",
-   "source": "saramin",
-   "title": "[쿠팡CFS] 물류센터 운영 및 공정 관리자 (Area Manager)",
-   "org": "쿠팡풀필먼트서비스(유)",
-   "org_type": "중견·중소기업",
-   "jobs": [
-    "생산·공정관리",
-    "구매·물류·SCM",
-    "품질·식품안전"
-   ],
-   "emp": [
-    "정규직"
-   ],
-   "career": "무관",
-   "career_text": "경력무관",
-   "edu": "무관",
-   "regions": [
-    "경기"
-   ],
-   "region_text": "경기 이천시",
-   "posted": "2026-12-01",
-   "deadline": "2026-12-31",
-   "deadline_note": null,
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701721",
-   "food": "직무",
-   "detail": "Haccp · 생산관리 · QC · QA · 포장이사",
-   "salary": null,
-   "csn": "TlRyK3AvTGRTdlIzaXhIQWZCS242Zz09",
-   "quals": {
-    "certs": [],
-    "langs": [],
-    "majors": [],
-    "limits": [],
-    "text": "직무",
-    "pref": "근무지\n물류센터 운영\n및 공정 관리자\n(Area Manager)\n직무소개\nArea Manager는 물류센터 내 담당 공정의 운영\n성과를 관리하고, 안전·품질·생산성 목표 달성을 위한\n현장 운영을 총괄합니다.\n입고 및 출고 프로세스를 관리하며 현장 인력을\n효율적으로 운영하여 안정적인 물류 서비스를\n제공합니다. 또한 운영 데이터를 기반으로 성과를\n관리하고 지속적인 프로세스 개선을 추진합니다.\n다양한 유관 부서와 협업하며 물류센터 운영 효율\n향상에 기여합니다."
-   },
-   "detail_checked": "2026-12-01",
-   "first_seen": "2026-12-01"
   },
   {
    "id": "saramin:55702252",
@@ -40399,48 +40789,6 @@
     "revenue_eok": 417.9,
     "founded": 2002,
     "industry": "기관 구내식당업"
-   }
-  },
-  {
-   "id": "saramin:55681998",
-   "source": "saramin",
-   "title": "[세종메딕스] 경력 제약 MD 담당 채용",
-   "org": "(주)세종메딕스",
-   "org_type": "중견·중소기업",
-   "jobs": [
-    "영업·마케팅·MD"
-   ],
-   "emp": [
-    "정규직",
-    "계약직"
-   ],
-   "career": "경력",
-   "career_text": "경력2년↑",
-   "edu": "대졸(4년) 이상",
-   "regions": [
-    "서울"
-   ],
-   "region_text": "서울 송파구",
-   "posted": "2026-11-26",
-   "deadline": "2026-12-31",
-   "deadline_note": null,
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55681998",
-   "food": "직무",
-   "detail": "상품관리 · 영업관리 · 영업지원 · 건강식품판매 · 영업마케팅",
-   "salary": null,
-   "csn": "VDV5bDdqZnVFblZDeWVwMWpHc3JTUT09",
-   "salary_note": "면접 후 결정",
-   "address": "서울 송파구 동남로 134 명노빌딩 6F 세종메딕스",
-   "detail_checked": "2026-11-27",
-   "first_seen": "2026-11-27",
-   "company": {
-    "type": "중소기업",
-    "employees": 52,
-    "employees_src": "국민연금",
-    "revenue": "165억 7,914만원",
-    "revenue_eok": 165.79,
-    "founded": 2001,
-    "industry": "의약품 도매업"
    }
   },
   {
@@ -43979,7 +44327,6 @@
     "text": "연봉 3,185만원"
    },
    "csn": "M3BoTnVaY3g0NzR1OFRjUHpMQ2hRQT09",
-   "address": "서울 영등포구 양평로 58 당산동 그랜드 컨벤션 센타",
    "quals": {
     "certs": [],
     "langs": [],
@@ -43988,6 +44335,7 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관\n• 고객 응대에 성실히 임하신 분\n• 위생 기준을 준수 가능하신 분\n• 팀과 원활히 소통 가능하신 분\n• 기본적인 서비스 마인드 있으신 분\n• 근무 규정을 책임감 있게 지키신 분",
     "pref": "• 외식업 매장 근무 경험 있으신 분\n• 샌드위치 제조 경험 보유하신 분\n• 피크타임 업무 대응 가능하신 분\n• 정리정돈을 꼼꼼히 하신 분\n• 장기 근무 의지 있으신 분"
    },
+   "address": "서울 영등포구 양평로 58 당산동 그랜드 컨벤션 센타",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -44187,8 +44535,6 @@
     "text": "조건: 주4일: 연봉 2,880만원"
    },
    "csn": "ZDRFdno2d0k2OFRma0ZXb01va0F3Zz09",
-   "address": "부산 중구 구덕로34번길 3, 1층 남포대동약국",
-   "headcount": 1,
    "quals": {
     "certs": [],
     "langs": [],
@@ -44197,6 +44543,8 @@
     "text": "[필수] 중국어 원어민 수준 구사자",
     "pref": "[필수] 중국어 원어민 수준 구사자"
    },
+   "address": "부산 중구 구덕로34번길 3, 1층 남포대동약국",
+   "headcount": 1,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01"
   },
@@ -44229,8 +44577,6 @@
    "detail": "브랜드마케팅 · 온라인마케팅 · 퍼포먼스마케팅 · CRM마케팅 · 마케팅기획",
    "salary": null,
    "csn": "TmxIYjcrTm4vQWFVa01qQVBXRFJTdz09",
-   "salary_note": "면접 후 결정",
-   "address": "서울 강남구 테헤란로78길 14-11 돌채타워 4층",
    "quals": {
     "certs": [],
     "langs": [],
@@ -44239,6 +44585,8 @@
     "text": "• 경력 (연수 무관)\n• 학력무관",
     "pref": ""
    },
+   "salary_note": "면접 후 결정",
+   "address": "서울 강남구 테헤란로78길 14-11 돌채타워 4층",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01"
   },
@@ -44271,8 +44619,6 @@
    "detail": "사무직 · 총무 · 사무행정 · 경영지원 · 영양사",
    "salary": null,
    "csn": "cE9YUFJuN21pOFpCNHJaSXFXSzZKdz09",
-   "salary_note": "면접 후 결정",
-   "address": "서울 서초구 서초대로50길 8 관정빌딩 1층, 카페 유로카",
    "quals": {
     "certs": [],
     "langs": [],
@@ -44281,6 +44627,8 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관",
     "pref": ""
    },
+   "salary_note": "면접 후 결정",
+   "address": "서울 서초구 서초대로50길 8 관정빌딩 1층, 카페 유로카",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -44363,9 +44711,6 @@
    "detail": "연구원 · 미생물 · 기술연구 · 브랜드관리 · 기술기획",
    "salary": null,
    "csn": "ZWlqYWgrUVhwdUZxaHhPVGdhOWdMZz09",
-   "salary_note": "면접 후 결정",
-   "address": "충북 충주시 노은면 솔고개로 712",
-   "headcount": 2,
    "quals": {
     "certs": [],
     "langs": [],
@@ -44374,6 +44719,9 @@
     "text": "• 신입 / 경력 1년 이상 ~ 20년 이하\n• 대학졸업(2,3년)이상 (공학과 졸업자 우대)",
     "pref": ""
    },
+   "salary_note": "면접 후 결정",
+   "address": "충북 충주시 노은면 솔고개로 712",
+   "headcount": 2,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -44678,9 +45026,6 @@
    "detail": "알곤용접 · 기계설비",
    "salary": null,
    "csn": "bTBiQ2R2WUh0Rm5MMTEvbFpVMSt5dz09",
-   "salary_note": "면접 후 결정",
-   "address": "충북 청주시 청원구 북이면 신대석성로 352-2",
-   "headcount": 4,
    "quals": {
     "certs": [],
     "langs": [],
@@ -44689,6 +45034,9 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관\n• 식품기계 제작과 설치 업무에 관심이 있으신 분\n• 용접 작업의 안전수칙을 성실히 지킬 수 있는 분\n• 작업 지시를 이해하고 동료와 협업하실 수 있는 분",
     "pref": "• 식품기계 제작이나 설치 경험을 보유하신 분\n• 플랜트 배관이나 구조물 용접 경험이 있으신 분\n• 기계 도면을 읽고 작업에 활용할 수 있는 분\n• 용접 관련 자격이나 교육 이수 경험을 가진 분"
    },
+   "salary_note": "면접 후 결정",
+   "address": "충북 청주시 청원구 북이면 신대석성로 352-2",
+   "headcount": 4,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -44725,8 +45073,6 @@
     "text": "연봉 3,300만원"
    },
    "csn": "REtTbEZsN2ZCQytQdS81T3Z0OEJQZz09",
-   "address": "경기 용인시 처인구 처인성로 103",
-   "headcount": 1,
    "quals": {
     "certs": [],
     "langs": [],
@@ -44735,6 +45081,8 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 고등학교졸업이상",
     "pref": "• 전공: 농수산/해양학, 기계/자동차/조선공학\n• 보유역량: 운전가능자, 해당직무 근무경험, 기숙사 생활가능자, 2차 전지 경력자\n• 자격증: 사출금형설계기사, 건설기계조종사면허증(3톤이상지게차)"
    },
+   "address": "경기 용인시 처인구 처인성로 103",
+   "headcount": 1,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01"
   },
@@ -44765,9 +45113,6 @@
    "detail": "생산관리 · 식품가공",
    "salary": null,
    "csn": "ZWlqYWgrUVhwdUZxaHhPVGdhOWdMZz09",
-   "salary_note": "면접 후 결정",
-   "address": "충북 충주시 노은면 솔고개로 712",
-   "headcount": 2,
    "quals": {
     "certs": [],
     "langs": [],
@@ -44776,6 +45121,9 @@
     "text": "• 경력 (연수 무관)\n• 대학졸업(2,3년)이상, 졸업 예정자 지원가능",
     "pref": ""
    },
+   "salary_note": "면접 후 결정",
+   "address": "충북 충주시 노은면 솔고개로 712",
+   "headcount": 2,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -44818,8 +45166,6 @@
     "text": "월급 220만원"
    },
    "csn": "WUFEQ1pZUGdRQ3NTWVBvcHRLaUF0Zz09",
-   "address": "인천 서구 백범로934번길 12",
-   "headcount": 2,
    "quals": {
     "certs": [],
     "langs": [],
@@ -44828,6 +45174,8 @@
     "text": "• 신입\n• 학력무관\n• 식품 위생 수칙을 성실히 준수하실 수 있는 분\n• 정해진 제조 절차를 꼼꼼히 따르실 수 있는 분\n• 동료와 원활하게 소통하며 협업 가능하신 분",
     "pref": "• 제과 및 디저트 제조에 관심이 있으신 분\n• 식품 제조 현장의 위생 관리에 관심이 있으신 분\n• 반복 작업에서도 정확성을 유지하실 수 있는 분"
    },
+   "address": "인천 서구 백범로934번길 12",
+   "headcount": 2,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -44867,8 +45215,6 @@
    "detail": "안전관리자 · 엘리베이터 · 위험성평가 · 건강보조식품",
    "salary": null,
    "csn": "MFJvZ2dyeGdpaTYxSzlycVU5NlVYdz09",
-   "salary_note": "면접 후 결정",
-   "address": "경기 화성시 팔탄면 온천로237번길 86-3",
    "quals": {
     "certs": [],
     "langs": [],
@@ -44877,6 +45223,8 @@
     "text": "• 경력 3년 이상 ~ 7년 이하\n• 학력무관\n• 산업안전산업기사\n• 위험물산업기사",
     "pref": "• 전기산업기사\n• 소방설비산업기사\n• 차량보유자\n• 유관경력 보유자"
    },
+   "salary_note": "면접 후 결정",
+   "address": "경기 화성시 팔탄면 온천로237번길 86-3",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -45023,6 +45371,55 @@
     "employees": 11,
     "employees_src": "국민연금",
     "industry": "교육업"
+   }
+  },
+  {
+   "id": "saramin:55700860",
+   "source": "saramin",
+   "title": "[유명 샌드위치 프랜차이즈] 정규직 매니저",
+   "org": "퍼솔코리아(유)",
+   "org_type": "중견·중소기업",
+   "jobs": [
+    "영업·마케팅·MD"
+   ],
+   "emp": [
+    "정규직"
+   ],
+   "career": "무관",
+   "career_text": "경력무관",
+   "edu": "고졸 이상",
+   "regions": [
+    "서울"
+   ],
+   "region_text": "서울 중구",
+   "posted": "2026-12-01",
+   "deadline": null,
+   "deadline_note": "채용시까지",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55700860",
+   "food": "직무",
+   "detail": "영업관리 · 캐셔 · 판매직 · 식품/음료판매 · 매장관리",
+   "salary": null,
+   "csn": "eGk1Y2lpcWZ1d0JYTndINTh1Vk8rdz09",
+   "quals": {
+    "certs": [],
+    "langs": [],
+    "majors": [],
+    "limits": [],
+    "text": "- 경력 무관 (신입 지원 가능)\n- 학력 무관\n- 고객 중심 서비스 마인드 있으신 분\n- 매장 규정과 위생 수칙을 지킬 수 있는 분\n- 원활한 소통으로 팀을 이끌 수 있는 분\n- 책임감 있게 매장 운영에 임하시는 분\n- 기본적인 POS 사용이 가능하신 분",
+    "pref": "- 패스트푸드 매장 운영 경험이 있으신 분\n- 매니저 및 리더 역할 경험이 있으신 분\n- 피크타임 운영을 침착하게 하시는 분\n- 교육 및 코칭으로 팀을 키우는 역량\n- 문제 상황을 빠르게 해결하는 능력"
+   },
+   "salary_note": "면접 후 결정",
+   "address": "서울 / 경기 / 인천 등 - 희망 지점으로 추후 결정",
+   "detail_checked": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "company": {
+    "type": "중소기업",
+    "employees": 453,
+    "employees_src": "국민연금",
+    "revenue": "286억 610만원",
+    "revenue_eok": 286.06,
+    "founded": 2005,
+    "industry": "고용 알선업"
    }
   },
   {
@@ -45352,7 +45749,6 @@
    "detail": "식품/음료판매 · 영업MD · 고객응대 · 매장매니저 · 매장관리",
    "salary": null,
    "csn": "Tkc1dHM1TG9McUQ0MEFxS1NTalh2QT09",
-   "salary_note": "조건 : 경력별 협의(직전 연봉 및 희망 연봉 제출 必)",
    "quals": {
     "certs": [],
     "langs": [],
@@ -45361,6 +45757,7 @@
     "text": "판매사원\n■ 고객응대 및 판매\n■ 상품 및 재고 관리\n■ 본사 가이드 라인에 부합하는 고객 관리\n■ 브랜드 및 매장의 이미지 관리 및 유지\n■ 명품 및 국내외 컨템포러리 브랜드 판매 경력자\n■ 업무 관련\n자격증 소지자 우대",
     "pref": ""
    },
+   "salary_note": "조건 : 경력별 협의(직전 연봉 및 희망 연봉 제출 必)",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -45398,7 +45795,6 @@
    "detail": "식품/음료판매 · 고객응대 · 매장매니저 · 매장관리 · 판매직",
    "salary": null,
    "csn": "Tkc1dHM1TG9McUQ0MEFxS1NTalh2QT09",
-   "salary_note": "조건 : 기본급(경력별 협의) + 인센티브 + 각종 수당",
    "quals": {
     "certs": [],
     "langs": [],
@@ -45407,6 +45803,7 @@
     "text": "판매사원\n- 고객 응대 및 판매\n- 고객 이벤트 운영 및 지원\n- 상품 포장 및 계산\n- 매장 관리\n- 남, 녀 무관\n- 명품업계 판매 경력자 우대\n- 명품, 잡화, RTW 경력자 우대\n- 외국어 가능자 우대\n- VIP 관리 잘하시는 분 우대\n- 서비스 마인드 보유자\n-\n점장/부점장 지원자는 해당 포지션\n경력 必",
     "pref": ""
    },
+   "salary_note": "조건 : 기본급(경력별 협의) + 인센티브 + 각종 수당",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -45523,7 +45920,6 @@
     "text": "230만원 + 성과급 별도"
    },
    "csn": "dGlFcmtEdkF5Q2ZxWUFXb01RSndLdz09",
-   "address": "경기 화성시 동탄구 경기동로 470-6",
    "quals": {
     "certs": [
      "컴퓨터활용능력"
@@ -45534,6 +45930,7 @@
     "text": "•\n학력 무관\n•\n컴퓨터 활용 능력 우수자 (엑셀 등 기본 업무 소프트웨어)\n📋",
     "pref": "•\n<우대> 관련 또는 동종 업종 경력자\nㆍ\n급식, 물류 관련 업무 경험자\nㆍ\n엑셀 등 고급 문서 작업 가능자\n📋"
    },
+   "address": "경기 화성시 동탄구 경기동로 470-6",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -45651,8 +46048,6 @@
     "text": "월급 250만원"
    },
    "csn": "cmIrOGsrWW9TMzJlY3ZicTVQQ2d1Zz09",
-   "address": "부산 금정구 동천로7번길 34-9, 1층",
-   "headcount": 1,
    "quals": {
     "certs": [],
     "langs": [],
@@ -45661,6 +46056,8 @@
     "text": "• 경력 1년 이상\n• 학력무관\n• 식품공장 HACCP 운영 경험 있으신 분\n• 위생점검 기록관리 가능하신 분\n• 현장과 원활히 소통하실 수 있는 분\n• 기본 문서작성과 보고 가능하신 분\n• 경리업무해보신분",
     "pref": "• 닭고기 가공공장 경험을 가지신 분\n• 식품위생 관련 자격을 보유하신 분\n• 대관 대응 및 점검 준비 해보신 분\n• 공정개선과 원인분석 해보신 분\n• 학교급식 해보신분"
    },
+   "address": "부산 금정구 동천로7번길 34-9, 1층",
+   "headcount": 1,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01"
   },
@@ -45691,7 +46088,6 @@
    "detail": "식품연구 · 연구원 · R&D · 제약/바이오 · 제제연구",
    "salary": null,
    "csn": "MGZ1R1Y4azhMU3ovaGkwaVdpWnd0UT09",
-   "salary_note": "면접 후 결정",
    "quals": {
     "certs": [],
     "langs": [],
@@ -45700,6 +46096,7 @@
     "text": "• 경력 (연수 무관)\n• 석사졸업이상",
     "pref": "• 전공: 화학공학, 신소재/재료공학 등 관련 전공\n• 보유역량: 해당직무 근무경험, 박사학위 수여자, 관련SCI논문 및 특허 보유자, SEM 및 TEM등 나노소재 분석 경험자"
    },
+   "salary_note": "면접 후 결정",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -46163,8 +46560,6 @@
    "detail": "식품/음료영업 · 영업MD · 영업MD · 영업 · 영업직",
    "salary": null,
    "csn": "d3RLcG9YN3d6RHhPam9YdWhlSGdRZz09",
-   "salary_note": "회사 내규에 따름",
-   "address": "서울 종로구 본사 (내근 중심)",
    "quals": {
     "certs": [],
     "langs": [],
@@ -46173,6 +46568,8 @@
     "text": "필수\n신입 ~ 경력 3년 이하\n엑셀 등 기본 OA 활용 가능자\n꼼꼼하고 유관부서와 원활한 커뮤니케이션이 가능한 분\n우대\nB2B 영업지원·영업관리 실무 경험\n유통·식품·프랜차이즈 업계 경험\n발주 시스템·ERP 사용 또는 업무 AI 도구 활용 경험\n끝까지 챙기는 사람\n주문부터 정산까지, 요청한 일이 마무리될 때까지 놓치지 않고 확인하는 사람\n사이를 잇는 사람\n거래처와 유관부서 사이에서 필요한 정보를 정확하게 전달하고 일을 진행시키는 사람",
     "pref": ""
    },
+   "salary_note": "회사 내규에 따름",
+   "address": "서울 종로구 본사 (내근 중심)",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -46254,8 +46651,6 @@
    "detail": "생산관리 · 생산 · 공정관리 · 식품가공",
    "salary": null,
    "csn": "ZlF4NUQ3TzJMWk9QUXo2ZERVN1ZWQT09",
-   "salary_note": "면접 후 결정",
-   "address": "부산 서구 원양로 1 수산가공선진화단지 A동 305호",
    "quals": {
     "certs": [],
     "langs": [],
@@ -46264,6 +46659,8 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관",
     "pref": "• 보유역량: 인근거주자, 해당직무 근무경험"
    },
+   "salary_note": "면접 후 결정",
+   "address": "부산 서구 원양로 1 수산가공선진화단지 A동 305호",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01"
   },
@@ -46294,8 +46691,6 @@
    "detail": "조리사 · 주방보조 · 급식소 · 식당 · 영양사",
    "salary": null,
    "csn": "UEFGZ0VnSytqWFJhclBTRkFwVkhIZz09",
-   "address": "역 : 서울시 서초구 서초중앙로22길 17, 지하2층(서초동)",
-   "headcount": 1,
    "quals": {
     "certs": [
      "영양사 면허"
@@ -46306,6 +46701,8 @@
     "text": "• 경력 3년 이상\n• 영양사 면허 소지",
     "pref": "• 단체급식 경력자, 남성일 경우 취사병\n영양사\n- 근무지역 : 경기도 용인시 처인구 원삼면 모래실로 16, 지하1층\n- 근무시간 : 주5일 스케쥴 근무 9:00~19:00\n- 숙소 제공(원룸), 통근버스 운행"
    },
+   "address": "역 : 서울시 서초구 서초중앙로22길 17, 지하2층(서초동)",
+   "headcount": 1,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -46314,55 +46711,6 @@
     "employees_src": "국민연금",
     "founded": 2000,
     "industry": "교과서 및 학습서적 출판업"
-   }
-  },
-  {
-   "id": "saramin:55706623",
-   "source": "saramin",
-   "title": "건강기능식품 채널 MD(온·오프라인)",
-   "org": "뉴메드엘앤비(주)",
-   "org_type": "중견·중소기업",
-   "jobs": [
-    "생산·공정관리",
-    "영업·마케팅·MD",
-    "행정·사무"
-   ],
-   "emp": [
-    "정규직"
-   ],
-   "career": "경력",
-   "career_text": "경력3년↑",
-   "edu": "대졸(4년) 이상",
-   "regions": [
-    "서울"
-   ],
-   "region_text": "서울 동대문구",
-   "posted": "2026-11-30",
-   "deadline": null,
-   "deadline_note": "채용시까지",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55706623",
-   "food": "직무",
-   "detail": "기획MD · 오프라인MD · 온라인MD · 건강기능식품 · 채널관리",
-   "salary": null,
-   "csn": "RkxxaDNsSWl1L1F0YmJvLzllNStzZz09",
-   "quals": {
-    "certs": [],
-    "langs": [],
-    "majors": [],
-    "limits": [],
-    "text": "ㆍ학력 : 대학교 졸업(4년 이상)\nㆍ전공 : 무관\nㆍ경력 : 경력 3~5년 이상 대리급\n건강기능식품 채널 MD(온/오프라인)\n과차장급",
-    "pref": "1. 건강(기능)식품 카테고리 MD 3년이상 경력자\n2. 각종 마케팅 활동(키워드광고, 검색최적화 등) 집행 유경험자\n3. 지표관리 및 분석에 능숙한 분\n4. 홈쇼핑 방송 유경험자\nㆍ기타 필수 사항"
-   },
-   "detail_checked": "2026-12-01",
-   "first_seen": "2026-12-01",
-   "company": {
-    "type": "중소기업",
-    "employees": 4,
-    "employees_src": "국민연금",
-    "revenue": "13억 8,268만원",
-    "revenue_eok": 13.83,
-    "founded": 2019,
-    "industry": "건강보조식품 소매업"
    }
   },
   {
@@ -46611,8 +46959,6 @@
    "detail": "단순생산직 · 배합 · 생산 · 식품 · 식음료",
    "salary": null,
    "csn": "cmNjS2o1L1NFWEU0Sk5GZGVGT2xvUT09",
-   "salary_note": "회사 내규에 따름",
-   "address": "강원특별자치도 횡성군 우천면 우천제2농공단지로 77, (주)웰파인",
    "quals": {
     "certs": [],
     "langs": [],
@@ -46621,6 +46967,8 @@
     "text": "",
     "pref": "배합파트\n제품 제조의 시작, 원료 투입\n제조지시서에 맞춰 원료\n를 탱크에 착착!\n정확하게 넣어주세요.\n흐름의 완성, 필터링&이송\n우리가 만든 소중한 배합액이 이물질\n없이 깔끔하게 충전 라인까지 쾌속 질주\n할 수 있게 관리합니다.\n설비를 소중히, 데일리 체크\n탱크랑 주변 장비들이 아프지 않게\n매일매일 컨디션 체크! 우리 현장의\n'안전'과 '청결'은 여기서 시작됩니다."
    },
+   "salary_note": "회사 내규에 따름",
+   "address": "강원특별자치도 횡성군 우천면 우천제2농공단지로 77, (주)웰파인",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -46664,7 +47012,6 @@
     "text": "연봉 3,300만원"
    },
    "csn": "TlpuVzlZbjcvbnZ3Rk4raWh6WGdSUT09",
-   "address": "서울 서초구 서초대로 411 GT TOWER",
    "quals": {
     "certs": [],
     "langs": [],
@@ -46673,6 +47020,7 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관\n• 고객 서비스 마인드를 보유하신 분\n• 매장 위생 및 안전수칙 준수 가능하신 분\n• 원활한 커뮤니케이션이 가능하신 분\n• 기본적인 매장 운영 이해가 있으신 분\n• 책임감 있게 근무 수행 가능하신 분",
     "pref": "• 프랜차이즈 매장 운영 경험이 있으신 분\n• 식품 위생 관련 지식이 있으신 분\n• 재고 및 발주 관리 경험이 있으신 분\n• 직원 교육 및 코칭 경험이 있으신 분\n• 고객 불만 응대 경험이 있으신 분"
    },
+   "address": "서울 서초구 서초대로 411 GT TOWER",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -46730,55 +47078,6 @@
     "revenue_eok": 441.14,
     "founded": 2005,
     "industry": "김치류 제조업"
-   }
-  },
-  {
-   "id": "saramin:55700860",
-   "source": "saramin",
-   "title": "[유명 샌드위치 프랜차이즈] 정규직 매니저",
-   "org": "퍼솔코리아(유)",
-   "org_type": "중견·중소기업",
-   "jobs": [
-    "영업·마케팅·MD"
-   ],
-   "emp": [
-    "정규직"
-   ],
-   "career": "무관",
-   "career_text": "경력무관",
-   "edu": "고졸 이상",
-   "regions": [
-    "서울"
-   ],
-   "region_text": "서울 중구",
-   "posted": "2026-11-30",
-   "deadline": null,
-   "deadline_note": "채용시까지",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55700860",
-   "food": "직무",
-   "detail": "영업관리 · 캐셔 · 판매직 · 식품/음료판매 · 매장관리",
-   "salary": null,
-   "csn": "eGk1Y2lpcWZ1d0JYTndINTh1Vk8rdz09",
-   "quals": {
-    "certs": [],
-    "langs": [],
-    "majors": [],
-    "limits": [],
-    "text": "- 경력 무관 (신입 지원 가능)\n- 학력 무관\n- 고객 중심 서비스 마인드 있으신 분\n- 매장 규정과 위생 수칙을 지킬 수 있는 분\n- 원활한 소통으로 팀을 이끌 수 있는 분\n- 책임감 있게 매장 운영에 임하시는 분\n- 기본적인 POS 사용이 가능하신 분",
-    "pref": "- 패스트푸드 매장 운영 경험이 있으신 분\n- 매니저 및 리더 역할 경험이 있으신 분\n- 피크타임 운영을 침착하게 하시는 분\n- 교육 및 코칭으로 팀을 키우는 역량\n- 문제 상황을 빠르게 해결하는 능력"
-   },
-   "salary_note": "면접 후 결정",
-   "address": "서울 / 경기 / 인천 등 - 희망 지점으로 추후 결정",
-   "detail_checked": "2026-11-30",
-   "first_seen": "2026-11-30",
-   "company": {
-    "type": "중소기업",
-    "employees": 453,
-    "employees_src": "국민연금",
-    "revenue": "286억 610만원",
-    "revenue_eok": 286.06,
-    "founded": 2005,
-    "industry": "고용 알선업"
    }
   },
   {
@@ -46910,8 +47209,6 @@
    "detail": "건강식품판매 · 판매 · 잡화매장",
    "salary": null,
    "csn": "Y0lnTzNFKzAzYTZic29wWTVycmUwdz09",
-   "salary_note": "면접 후 결정",
-   "address": "서울 강서구 양천로 556 강서메디칼센터",
    "quals": {
     "certs": [],
     "langs": [],
@@ -46920,6 +47217,8 @@
     "text": "• 경력 무관 (신입 지원 가능)\n• 학력무관\n• 고객의 이야기를 듣고 친절히 응대하시는 분\n• 판매 업무를 배우며 성실하게 참여하시는 분\n• 동료와 원활하게 소통하며 협업하시는 분\n• 근무개시 및 근무 시간\n12월 중순 경 교육 시작 및 1월 초 투입 예정\n주 5일 평일 : 9시~6시\n토요일 : 8시 30분~1시 (토요일 근무 시, 평일 1일 휴무)\n• 조건\n3개월 수습 (급여 동일)\n6개월 단위 계약 (총 2년) 후 정규직 전환\n단, 개인 역량에 따라 평가 후 정규직 조기 전환 가능하며, 경력 많을 시 바로 정규직도 가능",
     "pref": "• 상품 안내나 고객 응대 경험을 가진 분\n• 상품 관리와 판매 업무에 관심이 있으신 분\n• 경력자 등 연봉협의가 필요한 경우는 입사서류 접수시 ‘희망연봉’을 표기해 주세요.\n그리고 면접시 본인의 희망연봉을 제시해 주셔야 협의가 가능합니다.\n경력 : (건기식 상담 경력) 협의가능"
    },
+   "salary_note": "면접 후 결정",
+   "address": "서울 강서구 양천로 556 강서메디칼센터",
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -47144,8 +47443,6 @@
     "text": "연봉 3,600만원"
    },
    "csn": "NTJXNHZ5eXZLalR4NlExTVJTd1U2Zz09",
-   "address": "경기 수원시 영통구 신원로 174",
-   "headcount": 1,
    "quals": {
     "certs": [],
     "langs": [],
@@ -47154,6 +47451,8 @@
     "text": "• 경력 (연수 무관)\n• 학력무관",
     "pref": "• 자기주도적 업무를 지향하시는 분\n• 꼼꼼하며, 솔선수범하는 분\n•급여_면접후 협의가능"
    },
+   "address": "경기 수원시 영통구 신원로 174",
+   "headcount": 1,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01"
   },
@@ -47187,7 +47486,16 @@
    "csn": "TWpaZ2N6aDlvRGxCUmNER0ViM2dKQT09",
    "salary_note": "면접 후 결정",
    "detail_checked": "2026-12-01",
-   "first_seen": "2026-12-01"
+   "first_seen": "2026-12-01",
+   "company": {
+    "type": "중소기업",
+    "employees": 44,
+    "employees_src": "국민연금",
+    "revenue": "52억 3,800만원",
+    "revenue_eok": 52.38,
+    "founded": 2017,
+    "industry": "차류 가공업"
+   }
   },
   {
    "id": "saramin:55702960",
@@ -47358,7 +47666,10 @@
    "csn": "L3pBWDcrMVNsU1d4MlZpeklrV1Uxdz09",
    "address": "대구 달서구 월배로 121 [인근 의약품 유통업체]",
    "detail_checked": "2026-12-01",
-   "first_seen": "2026-12-01"
+   "first_seen": "2026-12-01",
+   "company": {
+    "industry": "시설관리·경비·용역"
+   }
   },
   {
    "id": "saramin:55703127",
@@ -47443,9 +47754,6 @@
    "detail": "온라인MD · 온라인판매 · 온라인영업 · 식음료",
    "salary": null,
    "csn": "WDdRZGQxVUhLaHRCTXZpL0d4RFliZz09",
-   "salary_note": "면접 후 결정",
-   "address": "서울 송파구 새말로 114",
-   "headcount": 1,
    "quals": {
     "certs": [],
     "langs": [],
@@ -47454,6 +47762,9 @@
     "text": "• 경력 4년 이상 ~ 6년 이하\n• 대학교졸업(4년)이상",
     "pref": "• 네이버 스마트스토어 및 브랜드스토어 운영 경험자\n• 식품·음료·주류 등 소비재 업계 경험자"
    },
+   "salary_note": "면접 후 결정",
+   "address": "서울 송파구 새말로 114",
+   "headcount": 1,
    "detail_checked": "2026-12-01",
    "first_seen": "2026-12-01",
    "company": {
@@ -47637,7 +47948,12 @@
    "salary_note": "면접 후 결정",
    "address": "서울 용산구 청파로 1",
    "detail_checked": "2026-11-30",
-   "first_seen": "2026-11-30"
+   "first_seen": "2026-11-30",
+   "company": {
+    "type": "중소기업",
+    "founded": 2011,
+    "industry": "경영 컨설팅업"
+   }
   },
   {
    "id": "saramin:55696702",
@@ -50226,6 +50542,46 @@
     "employees_src": "국민연금",
     "founded": 2000,
     "industry": "교과서 및 학습서적 출판업"
+   }
+  },
+  {
+   "id": "saramin:55640819",
+   "source": "saramin",
+   "title": "동부자산관리(주) 단체급식 본사영양사 채용",
+   "org": "동부자산관리(주)",
+   "org_type": "중견·중소기업",
+   "jobs": [
+    "영양사·급식·조리",
+    "행정·사무"
+   ],
+   "emp": [
+    "정규직"
+   ],
+   "career": "경력",
+   "career_text": "경력2년↑",
+   "edu": "대졸(2~3년) 이상",
+   "regions": [
+    "서울"
+   ],
+   "region_text": "서울 강남구",
+   "posted": "2026-11-23",
+   "deadline": null,
+   "deadline_note": "채용시까지",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55640819",
+   "food": "직무",
+   "detail": "영양사 · 급식소 · 영양사 · 경영관리 · 식품·푸드",
+   "salary": null,
+   "csn": "ZzhLdlNMN3RhSjdFMkZOYjhtK25CZz09",
+   "salary_note": "면접 후 결정",
+   "detail_checked": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "company": {
+    "type": "중견기업",
+    "employees": 14,
+    "employees_src": "국민연금",
+    "revenue": "162억 2,232만원",
+    "revenue_eok": 162.22,
+    "founded": 2016
    }
   },
   {
