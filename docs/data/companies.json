@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02",
+"updated": "2026-12-03",
 "source": "사람인 기업정보",
 "items": {
 "TG9PRlNGak1hV29hU3duVTc4UGFsdz09": {
@@ -15311,6 +15311,644 @@
 "industry": "서비스업",
 "name": "디에스디엘 주식회사 (FPNS)",
 "checked": "2026-12-02"
+},
+"TSs4K1FMV0thRW5hNy9TYnVGY0pMQT09": {
+"industry": "외식업·식음료",
+"name": "카르보파스타바",
+"checked": "2026-12-03"
+},
+"VzlNRWU0c2FPT2kvMmtTZGV1dGNuQT09": {
+"founded": 2022,
+"type": "중소기업",
+"employees": 5,
+"employees_src": "국민연금",
+"industry": "비주거용 건물 임대업",
+"name": "(주)정인이엔씨",
+"checked": "2026-12-03"
+},
+"cVJWK0U2bDVtaFp1Y1owUlA0aFM5UT09": {
+"founded": 2022,
+"name": "(주)하이퍼플로우",
+"checked": "2026-12-03"
+},
+"akV2dmNVVHY4d1BvRER1eFh6S2Z5dz09": {
+"industry": "솔루션·SI·ERP·CRM",
+"name": "주식회사중산비앤에프",
+"checked": "2026-12-03"
+},
+"dUw2YU8wR0VKRU5TQTdET3c0VklXdz09": {
+"founded": 2016,
+"type": "중소기업",
+"employees": 26,
+"employees_src": "국민연금",
+"revenue": "79억 2,792만원",
+"revenue_eok": 79.28,
+"industry": "기타 식품 첨가물 제조업",
+"name": "(주)세림향료",
+"checked": "2026-12-03"
+},
+"ZVFFM1F1d3BuNjJHNkR2VHNaZFZIQT09": {
+"type": "중소기업",
+"employees": 12,
+"employees_src": "국민연금",
+"revenue": "20억 9,748만원",
+"revenue_eok": 20.97,
+"industry": "기타 가공식품 도매업",
+"name": "팜스랜드",
+"checked": "2026-12-03"
+},
+"ZVJWL0RCZFhXRVNzS1l5OCtudnkyQT09": {
+"founded": 2016,
+"type": "대기업",
+"employees": 82,
+"employees_src": "국민연금",
+"revenue": "511억 444만원",
+"revenue_eok": 511.04,
+"industry": "그 외 기타 식료품 제조업",
+"name": "오리온농협(주)",
+"checked": "2026-12-03"
+},
+"bzFlZVRnU2t6b1B0Z1FlaURtMzBzdz09": {
+"industry": "화장품·뷰티",
+"name": "주식회사 디에이치랩스컴퍼니",
+"checked": "2026-12-03"
+},
+"Q0daT1pnZElHRWpyMHAxVGpkY2FtUT09": {
+"founded": 2021,
+"type": "중소기업",
+"employees": 8,
+"employees_src": "국민연금",
+"revenue": "57억 8,368만원",
+"revenue_eok": 57.84,
+"industry": "기타 가공식품 도매업",
+"name": "(주)리얼통상",
+"checked": "2026-12-03"
+},
+"ZDUwakVHWGtWNC81MzkxK3JZdm1RZz09": {
+"founded": 2024,
+"type": "중소기업",
+"revenue": "1억 5,414만원",
+"revenue_eok": 1.54,
+"industry": "전시, 컨벤션 및 행사 대행업",
+"name": "(주)클루브",
+"checked": "2026-12-03"
+},
+"N0NVT3A5Mm4wZzJHWFhHVXZtVmRNZz09": {
+"founded": 2025,
+"type": "중소기업",
+"employees": 9,
+"employees_src": "국민연금",
+"revenue": "3억 4,809만원",
+"revenue_eok": 3.48,
+"industry": "육류 기타 가공 및 저장처리업 (가금류 제외)",
+"name": "(주)쿠앤코수비드",
+"checked": "2026-12-03"
+},
+"YnhvK1FmZUJ2Vjk2UUJXMUJqcVlkQT09": {
+"type": "중소기업",
+"employees": 53,
+"employees_src": "국민연금",
+"name": "농업회사법인한생(주)",
+"checked": "2026-12-03"
+},
+"aHlwUDB1ckUvK0h4WC9ZTkh3ZUlqdz09": {
+"founded": 2025,
+"type": "중소기업",
+"employees": 7,
+"employees_src": "국민연금",
+"revenue": "1,623만원",
+"revenue_eok": 0.16,
+"industry": "디스플레이 제조용 기계 제조업",
+"name": "(주)우원에프엠",
+"checked": "2026-12-03"
+},
+"MjkxeW5DQ3ZvbnMxL0dlMmRFc0Vmdz09": {
+"founded": 2023,
+"type": "중소기업",
+"employees": 3,
+"employees_src": "국민연금",
+"revenue": "2억 3,091만원",
+"revenue_eok": 2.31,
+"industry": "여관업",
+"name": "(주)스테이솔",
+"checked": "2026-12-03"
+},
+"S0RNZGM1RUVkcXRHTytPZS9iWHhLZz09": {
+"founded": 2011,
+"type": "중소기업",
+"employees": 24,
+"employees_src": "국민연금",
+"revenue": "78억 1,952만원",
+"revenue_eok": 78.2,
+"industry": "곡물 제분업",
+"name": "(주)삼정",
+"checked": "2026-12-03"
+},
+"NTFkWDY3c3FKQWMrZW5mQ09YTWFZZz09": {
+"founded": 1995,
+"type": "중소기업",
+"employees": 14,
+"employees_src": "국민연금",
+"revenue": "19억 5,787만원",
+"revenue_eok": 19.58,
+"industry": "건강보조용 액화식품 제조업",
+"name": "(주)녹십초알로에",
+"checked": "2026-12-03"
+},
+"SHFiWkVPMlNJcVpjRDBzaDVVOUptQT09": {
+"founded": 2022,
+"type": "중소기업",
+"employees": 19,
+"employees_src": "국민연금",
+"revenue": "85억 9,311만원",
+"revenue_eok": 85.93,
+"industry": "전자상거래 소매업",
+"name": "(주)팜",
+"checked": "2026-12-03"
+},
+"MEVySFcrQk1QRE41aGFZWTEydW1tZz09": {
+"founded": 2025,
+"employees": 10,
+"employees_src": "사람인",
+"industry": "외식업·식음료",
+"name": "주식회사메이타왕에그타르트크리프트",
+"checked": "2026-12-03"
+},
+"L2I3NEd3ZkQrNHVNTkVOVGJGKzRTUT09": {
+"founded": 1997,
+"type": "중소기업",
+"employees": 37,
+"employees_src": "국민연금",
+"revenue": "118억 8,717만원",
+"revenue_eok": 118.87,
+"industry": "기타 과실ㆍ채소 가공 및 저장 처리업",
+"name": "(주)참가득에프앤케이",
+"checked": "2026-12-03"
+},
+"aFM3QTM2MW5YQTd0Z2FMSmloZkNUQT09": {
+"founded": 1991,
+"employees": 173,
+"employees_src": "국민연금",
+"revenue": "650억 6,483만원",
+"revenue_eok": 650.65,
+"industry": "과실 및 그 외 채소 절임식품 제조업",
+"name": "(주)일미농수산",
+"checked": "2026-12-03"
+},
+"WUZpeVRQcGd1R25ucE85MUMyRmVNZz09": {
+"founded": 2023,
+"type": "중소기업",
+"employees": 5,
+"employees_src": "국민연금",
+"revenue": "16억 1,924만원",
+"revenue_eok": 16.19,
+"industry": "기타 비알코올 음료 제조업",
+"name": "울루루커피(주)",
+"checked": "2026-12-03"
+},
+"ZjhMQ2VTYTJWSWUvU2s1VHQxNGU4dz09": {
+"founded": 2016,
+"type": "중소기업",
+"employees": 65,
+"employees_src": "국민연금",
+"revenue": "546억 5,269만원",
+"revenue_eok": 546.53,
+"industry": "그 외 기타 식료품 제조업",
+"name": "(주)델리캡",
+"checked": "2026-12-03"
+},
+"N2JMWndnWFZSaUNMQ2ovdnFFWEhQQT09": {
+"founded": 2015,
+"type": "중소기업",
+"employees": 16,
+"employees_src": "국민연금",
+"revenue": "176억 1,043만원",
+"revenue_eok": 176.1,
+"industry": "기타 가공식품 도매업",
+"name": "(주)에스씨코리아",
+"checked": "2026-12-03"
+},
+"Nlg5d2ZIa21xZEZkTmsrZXk2VFJsQT09": {
+"founded": 2020,
+"type": "중소기업",
+"employees": 14,
+"employees_src": "국민연금",
+"industry": "그 외 기타 식료품 제조업",
+"name": "(주)아라리오제주",
+"checked": "2026-12-03"
+},
+"MVFHV2VUTktTR0JXNW1PcUxjb2ZLQT09": {
+"employees": 54,
+"employees_src": "국민연금",
+"industry": "사회복지",
+"name": "봄날북한산요양원",
+"checked": "2026-12-03"
+},
+"N2dPTXJEcXh5WnEzcGswN2psbVdwUT09": {
+"founded": 2019,
+"type": "스타트업",
+"employees": 6,
+"employees_src": "국민연금",
+"revenue": "6억 3,413만원",
+"revenue_eok": 6.34,
+"industry": "제과점업",
+"name": "(주)베스시프트",
+"checked": "2026-12-03"
+},
+"T0VFeklZOFJ1MkdWR2FWbzVOM3lFQT09": {
+"employees": 25,
+"employees_src": "국민연금",
+"industry": "기타제조업",
+"name": "㈜자연나라농업회사법인 천안지사",
+"checked": "2026-12-03"
+},
+"U0RiRUNUVS9wZ05KRTZIUUNzRVNidz09": {
+"type": "중소기업",
+"employees": 55,
+"employees_src": "국민연금",
+"name": "(주)다인솔루션",
+"checked": "2026-12-03"
+},
+"RHNlNm1yUFpZL2ZZa1d0V1cyVk9kQT09": {
+"founded": 2014,
+"type": "중견기업",
+"name": "㈜ 정다운",
+"checked": "2026-12-03"
+},
+"dnNkcHFqU1NRbmRRYUdmNWtUbE40QT09": {
+"founded": 2024,
+"employees": 12,
+"employees_src": "국민연금",
+"industry": "사회복지",
+"name": "우림재활주간보호센터",
+"checked": "2026-12-03"
+},
+"OW5XSmF4MHBBSmRGWUk4S3R1UUREdz09": {
+"industry": "사회복지",
+"name": "드림원",
+"checked": "2026-12-03"
+},
+"RHMzb0YrNGFubTN3V2thSGduUXFEdz09": {
+"founded": 1968,
+"type": "대기업",
+"employees": 786,
+"employees_src": "국민연금",
+"industry": "완제 의약품 제조업",
+"name": "삼진제약(주)",
+"checked": "2026-12-03"
+},
+"azFzYnduK3JFU2crbmtVM0QrWGI3dz09": {
+"founded": 2021,
+"type": "중소기업",
+"employees": 24,
+"employees_src": "국민연금",
+"revenue": "169억 1,200만원",
+"revenue_eok": 169.12,
+"industry": "면류, 마카로니 및 유사식품 제조업",
+"name": "(주)다원 식품",
+"checked": "2026-12-03"
+},
+"OFpVdnhraUZKVmdRWnM3SDAwN0hwUT09": {
+"founded": 1996,
+"type": "중소기업",
+"industry": "상품 종합 도매업",
+"name": "(주)해마글로벌",
+"checked": "2026-12-03"
+},
+"RGsrdzJDeGUrd2Z4aDYwVndKUDhaZz09": {
+"founded": 2026,
+"industry": "솔루션·SI·ERP·CRM",
+"name": "주식회사프리키친랩",
+"checked": "2026-12-03"
+},
+"MitKaVpPcld4VlB3b3NZSTVEbTl1UT09": {
+"type": "대기업",
+"employees": 9,
+"employees_src": "국민연금",
+"industry": "외식업·식음료",
+"name": "(주)바이오시스청통휴게소",
+"checked": "2026-12-03"
+},
+"NENGOVZ0V1QrSTErOUF2aldzVnI0UT09": {
+"founded": 2004,
+"type": "스타트업",
+"employees": 135,
+"employees_src": "국민연금",
+"revenue": "568억 8,965만원",
+"revenue_eok": 568.9,
+"industry": "채소작물 재배업",
+"name": "농업회사법인팜에이트(주)",
+"checked": "2026-12-03"
+},
+"eVA2eHZmNHc3WFNVc2Y5ZDJJcUszQT09": {
+"founded": 2022,
+"type": "중소기업",
+"employees": 14,
+"employees_src": "국민연금",
+"revenue": "14억 4,660만원",
+"revenue_eok": 14.47,
+"industry": "경영 컨설팅업",
+"name": "(주)제이푸드",
+"checked": "2026-12-03"
+},
+"N29NeWx0NEdHL0ZNYWlhSnFTTHhDZz09": {
+"founded": 2007,
+"type": "대기업",
+"employees": 45,
+"employees_src": "국민연금",
+"revenue": "234억 105만원",
+"revenue_eok": 234.01,
+"industry": "기타 비알코올 음료 제조업",
+"name": "(주) 한국음료",
+"checked": "2026-12-03"
+},
+"WGltNXkxenBQelNjTDNFSHY4YlNSQT09": {
+"founded": 2019,
+"employees": 261,
+"employees_src": "국민연금",
+"revenue": "1,444억 9,435만원",
+"revenue_eok": 1444.94,
+"industry": "육류 기타 가공 및 저장처리업 (가금류 제외)",
+"name": "타이슨푸드코리아(유)",
+"checked": "2026-12-03"
+},
+"eEgra0JVVUk5M0VmT2MrQVlQdFdpQT09": {
+"type": "중소기업",
+"employees": 175,
+"employees_src": "국민연금",
+"revenue": "202억 2,997만원",
+"revenue_eok": 202.3,
+"industry": "일반 병원",
+"name": "진주세란병원",
+"checked": "2026-12-03"
+},
+"N3ErSkZXeE13V1BkS1NNdWxjdEZSZz09": {
+"founded": 2010,
+"type": "기타",
+"employees": 60,
+"employees_src": "국민연금",
+"revenue": "79억 5,020만원",
+"revenue_eok": 79.5,
+"industry": "일반 병원",
+"name": "(의)이화의료재단",
+"checked": "2026-12-03"
+},
+"ZzU2N3ZNRVJWbW42YjUwbFdXdmJ6UT09": {
+"type": "중소기업",
+"industry": "피자, 햄버거, 샌드위치 및 유사 음식점업",
+"name": "더피자스탠드",
+"checked": "2026-12-03"
+},
+"dHdsQmdkWWg4VENVd3dwR0dQeWV4UT09": {
+"founded": 2016,
+"type": "중소기업",
+"employees": 18,
+"employees_src": "국민연금",
+"revenue": "35억 3,699만원",
+"revenue_eok": 35.37,
+"industry": "면류, 마카로니 및 유사식품 제조업",
+"name": "(주)밀락",
+"checked": "2026-12-03"
+},
+"OG9VMlBWZVhuR014TE9GaHJXVHNPUT09": {
+"founded": 2000,
+"type": "스타트업",
+"employees": 39,
+"employees_src": "국민연금",
+"revenue": "239억 3,029만원",
+"revenue_eok": 239.3,
+"industry": "그 외 기타 특수목적용 기계 제조업",
+"name": "(주)엔티텍",
+"checked": "2026-12-03"
+},
+"UzgwREFuL1FYM3MrZ2ZJeFFxRTRFQT09": {
+"founded": 2019,
+"type": "중소기업",
+"employees": 36,
+"employees_src": "국민연금",
+"revenue": "86억 8,637만원",
+"revenue_eok": 86.86,
+"industry": "도시락류 제조업",
+"name": "(주)제이비프레시",
+"checked": "2026-12-03"
+},
+"Ylk2eUsxd1VIKzJGa213RUE1Qm5SUT09": {
+"type": "중소기업",
+"employees": 15,
+"employees_src": "국민연금",
+"revenue": "3억 738만원",
+"revenue_eok": 3.07,
+"industry": "도시락류 제조업",
+"name": "온다푸드시스템",
+"checked": "2026-12-03"
+},
+"Mk1rUmdURlNZQ1hBYkxGclV4MjBVQT09": {
+"founded": 1979,
+"type": "중견기업",
+"employees": 255,
+"employees_src": "국민연금",
+"revenue": "1,867억 8,859만원",
+"revenue_eok": 1867.89,
+"industry": "수프 및 균질화식품 제조업",
+"name": "일동후디스(주)",
+"checked": "2026-12-03"
+},
+"UVJrNlh6MnVRbUE4MmUyNTY3QUQ5Zz09": {
+"founded": 2018,
+"type": "중소기업",
+"employees": 67,
+"employees_src": "국민연금",
+"revenue": "149억 1,004만원",
+"revenue_eok": 149.1,
+"industry": "단미 사료 및 기타 사료 제조업",
+"name": "(주)바우와우코리아",
+"checked": "2026-12-03"
+},
+"U1pqVm5SdnRRQzk1U2hLVjVCZ1BJUT09": {
+"founded": 1994,
+"employees": 49,
+"employees_src": "국민연금",
+"industry": "기타제조업",
+"name": "우경축산",
+"checked": "2026-12-03"
+},
+"Z1I0WFlPQys4WCs2MFJQdHAyMDZkZz09": {
+"founded": 2022,
+"type": "중소기업",
+"employees": 13,
+"employees_src": "국민연금",
+"revenue": "4억 5,000만원",
+"revenue_eok": 4.5,
+"industry": "조선·항공·우주",
+"name": "한국설계기술주식회사",
+"checked": "2026-12-03"
+},
+"M2QzMFNNNmNEdk5Eb0p1V3VxcVU1Zz09": {
+"founded": 2013,
+"type": "중소기업",
+"employees": 52,
+"employees_src": "국민연금",
+"revenue": "192억 5,507만원",
+"revenue_eok": 192.55,
+"industry": "육류 기타 가공 및 저장처리업 (가금류 제외)",
+"name": "한맥식품",
+"checked": "2026-12-03"
+},
+"K2MxWEErR1BVbll2akdjTDhuRzVsQT09": {
+"founded": 2022,
+"type": "중소기업",
+"employees": 44,
+"employees_src": "국민연금",
+"revenue": "684억 4,525만원",
+"revenue_eok": 684.45,
+"industry": "건강기능식품 제조업",
+"name": "(주)위바이옴",
+"checked": "2026-12-03"
+},
+"WEVTbytWV2cvSGlIYTJGelE3ODlHQT09": {
+"type": "중소기업",
+"industry": "유아 교육기관",
+"name": "신하나유치원",
+"checked": "2026-12-03"
+},
+"VXA0cUROamdyRFNZYUwxR1piNVl4QT09": {
+"founded": 2018,
+"type": "중소기업",
+"employees": 18,
+"employees_src": "국민연금",
+"revenue": "41억 8,469만원",
+"revenue_eok": 41.85,
+"industry": "냉장 및 냉동 창고업",
+"name": "솜티앤엘(주)",
+"checked": "2026-12-03"
+},
+"cWh0eXY3dE90ZE1vUmxEMU5DNEFPUT09": {
+"type": "중소기업",
+"revenue": "11억 7,192만원",
+"revenue_eok": 11.72,
+"industry": "빵류, 과자류, 당류, 초콜릿 도매업",
+"name": "그린푸드",
+"checked": "2026-12-03"
+},
+"b3lOQlZ4SjRuUmlXQVZlK2JWdmNHdz09": {
+"type": "중소기업",
+"employees": 73,
+"employees_src": "국민연금",
+"name": "(주)동우일렉트로닉스",
+"checked": "2026-12-03"
+},
+"bTJZeFU1N25jZnZTdUlpYVh6MXNMdz09": {
+"founded": 2020,
+"type": "중소기업",
+"employees": 13,
+"employees_src": "국민연금",
+"revenue": "37억 9,263만원",
+"revenue_eok": 37.93,
+"industry": "육류 기타 가공 및 저장처리업 (가금류 제외)",
+"name": "(주)불스에프앤비",
+"checked": "2026-12-03"
+},
+"cTArN2t0Ri90V0FUdnNQSmNXcVRGQT09": {
+"founded": 2019,
+"type": "기타",
+"employees": 5,
+"employees_src": "국민연금",
+"revenue": "22억 715만원",
+"revenue_eok": 22.07,
+"industry": "종합 병원",
+"name": "(의)자비의료재단",
+"checked": "2026-12-03"
+},
+"Mkw4a2U4ZjNlNUF5enFNZWhlYnN0QT09": {
+"founded": 2020,
+"type": "중소기업",
+"employees": 22,
+"employees_src": "국민연금",
+"revenue": "121억 5,387만원",
+"revenue_eok": 121.54,
+"industry": "김치류 제조업",
+"name": "(주)하루식품",
+"checked": "2026-12-03"
+},
+"aDhzVkUybkRKOVorWDhpem1UQUVsQT09": {
+"founded": 2023,
+"type": "중소기업",
+"employees": 8,
+"employees_src": "국민연금",
+"revenue": "471억 4,958만원",
+"revenue_eok": 471.5,
+"industry": "건강보조식품 소매업",
+"name": "(주)파인네스트",
+"checked": "2026-12-03"
+},
+"eFRESVRsTFhWdFpjeTFmRGk1SVg1dz09": {
+"founded": 2014,
+"type": "중소기업",
+"employees": 22,
+"employees_src": "국민연금",
+"industry": "기타 식품 첨가물 제조업",
+"name": "(주)알티스트",
+"checked": "2026-12-03"
+},
+"a2tsS2lhZnVUckI3SnRTNi9WajhKQT09": {
+"founded": 2015,
+"type": "중소기업",
+"employees": 17,
+"employees_src": "국민연금",
+"revenue": "179억 9,206만원",
+"revenue_eok": 179.92,
+"industry": "커피 및 차류 도매업",
+"name": "(주)케이에스에프",
+"checked": "2026-12-03"
+},
+"TmZOclZzUzcrVkhGaURVUlJPZ0xQUT09": {
+"founded": 2007,
+"type": "중소기업",
+"employees": 11,
+"employees_src": "국민연금",
+"industry": "기타 곡물 가공품 제조업",
+"name": "(주)이슬나라",
+"checked": "2026-12-03"
+},
+"WkVCZ2pUNHJUYlNNUkZ2VW4rcXFrdz09": {
+"founded": 2024,
+"type": "중소기업",
+"employees": 11,
+"employees_src": "국민연금",
+"revenue": "35억 959만원",
+"revenue_eok": 35.1,
+"industry": "전자상거래 소매업",
+"name": "(주)컨택터",
+"checked": "2026-12-03"
+},
+"SzEvVDZNdW5XcnM2S3dvcFpEajREQT09": {
+"founded": 2019,
+"type": "중소기업",
+"employees": 83,
+"employees_src": "국민연금",
+"industry": "영화, 비디오물 및 방송프로그램 제작 관련 서비스업",
+"name": "글로우업리즈(주)",
+"checked": "2026-12-03"
+},
+"V3JCbTBzM2FNcUZrWEVTaVFJeXBZQT09": {
+"founded": 2013,
+"type": "중소기업",
+"employees": 69,
+"employees_src": "국민연금",
+"industry": "기타 가공식품 도매업",
+"name": "(주)지엔엠라이프",
+"checked": "2026-12-03"
+},
+"disyeFZDNHFlU2lDOXpLbnJSU0lOdz09": {
+"founded": 2016,
+"type": "중소기업",
+"employees": 76,
+"employees_src": "국민연금",
+"revenue": "275억 5,807만원",
+"revenue_eok": 275.58,
+"industry": "시스템 소프트웨어 개발 및 공급업",
+"name": "(주)미래이씨피",
+"checked": "2026-12-03"
 }
 }
 }
