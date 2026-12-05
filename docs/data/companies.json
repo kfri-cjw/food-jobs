@@ -18025,6 +18025,52 @@
 "industry": "외식업·식음료",
 "name": "레이지케틀서비스(LazyKettleService)",
 "checked": "2026-12-05"
+},
+"NHorU3k1M05pbWczRVI2RU5DKzQ2Zz09": {
+"employees": 11,
+"employees_src": "국민연금",
+"industry": "레저·스포츠·여가",
+"name": "신창기업(주) 발리오스 승마장",
+"checked": "2026-12-05"
+},
+"dGd0bXBEb2UvRFVTeDJDcUZRRTRNQT09": {
+"founded": 2019,
+"type": "중소기업",
+"employees": 4,
+"employees_src": "국민연금",
+"revenue": "24억 700만원",
+"revenue_eok": 24.07,
+"industry": "그 외 기타 종이 및 판지 제품 제조업",
+"name": "(주)두성플러스",
+"checked": "2026-12-05"
+},
+"eUdUdlJGbExhekxkZHZMcXBXT1pTdz09": {
+"employees": 3,
+"employees_src": "국민연금",
+"industry": "유통·무역·상사",
+"name": "주식회사송산제과",
+"checked": "2026-12-05"
+},
+"S1VMZEMyWVRxbUlseVhoU09oY0gzdz09": {
+"founded": 2013,
+"type": "중소기업",
+"employees": 24,
+"employees_src": "국민연금",
+"revenue": "33억 9,569만원",
+"revenue_eok": 33.96,
+"industry": "과실 및 그 외 채소 절임식품 제조업",
+"name": "(주)자연애",
+"checked": "2026-12-05"
+},
+"SnBYMDk4a29UOFVIK0V5TjBrNk13Zz09": {
+"type": "중소기업",
+"employees": 13,
+"employees_src": "국민연금",
+"revenue": "20억 2,127만원",
+"revenue_eok": 20.21,
+"industry": "치과 의원",
+"name": "비에스치과교정과치과의원",
+"checked": "2026-12-05"
 }
 }
 }
