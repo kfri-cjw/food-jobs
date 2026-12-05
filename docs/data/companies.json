@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05",
+"updated": "2026-12-06",
 "source": "사람인 기업정보",
 "items": {
 "TG9PRlNGak1hV29hU3duVTc4UGFsdz09": {
@@ -18071,6 +18071,119 @@
 "industry": "치과 의원",
 "name": "비에스치과교정과치과의원",
 "checked": "2026-12-05"
+},
+"dWx2WThHOENrN2NOeVFMd05RV2J5Zz09": {
+"founded": 2021,
+"type": "중소기업",
+"revenue": "148억 3,707만원",
+"revenue_eok": 148.37,
+"industry": "과실류 도매업",
+"name": "다조은프레시(주)",
+"checked": "2026-12-06"
+},
+"UE9rdHhLT3V2bXR2OHR5dzFreWlmZz09": {
+"industry": "외식업·식음료",
+"name": "파루 닭한마리 경복궁점",
+"checked": "2026-12-06"
+},
+"cTRWTHhrRjB6VE5jRWxubHMzaTlOZz09": {
+"type": "중소기업",
+"employees": 10,
+"employees_src": "국민연금",
+"industry": "기타 기술 및 직업훈련학원",
+"name": "한국외식제과직업전문학교",
+"checked": "2026-12-06"
+},
+"VmpBUU1ZSVNta0IwekFia3BkcU1PUT09": {
+"founded": 2016,
+"type": "대기업",
+"employees": 9,
+"employees_src": "국민연금",
+"industry": "고용 알선업",
+"name": "(주)마이나비코리아",
+"checked": "2026-12-06"
+},
+"Qk43cEw5OTNxS2lpOEFQREozWndOZz09": {
+"founded": 2015,
+"type": "중소기업",
+"employees": 31,
+"employees_src": "국민연금",
+"revenue": "12억 5,047만원",
+"revenue_eok": 12.5,
+"industry": "간이음식 포장 판매 전문점",
+"name": "(주)성수동대림창고갤러리",
+"checked": "2026-12-06"
+},
+"d0JoUnZaY0ZGdnFmQjFYdW9nWVBpUT09": {
+"type": "중소기업",
+"revenue": "13억 307만원",
+"revenue_eok": 13.03,
+"industry": "커피 및 차류 도매업",
+"name": "코타",
+"checked": "2026-12-06"
+},
+"SEh2QzVrWVNGUkRrT01ob0E0MExLUT09": {
+"founded": 2015,
+"type": "중소기업",
+"employees": 86,
+"employees_src": "국민연금",
+"revenue": "172억 6,121만원",
+"revenue_eok": 172.61,
+"industry": "호텔업",
+"name": "타니베이관광호텔(주)",
+"checked": "2026-12-06"
+},
+"ZnpFUVdPUzZEU0hqWk1jek81SWZwUT09": {
+"founded": 2018,
+"type": "중소기업",
+"employees": 12,
+"employees_src": "국민연금",
+"revenue": "25억 9,701만원",
+"revenue_eok": 25.97,
+"industry": "그 외 기타 식료품 제조업",
+"name": "(주)아침아니면저녁",
+"checked": "2026-12-06"
+},
+"YmIzRDZlUzcxYTVsd25DQjVZdG5sdz09": {
+"type": "중소기업",
+"name": "(주) 앙비뉴",
+"checked": "2026-12-06"
+},
+"TkZXU2QzOHA4K2JGeFNqcytkVWtOdz09": {
+"founded": 1998,
+"type": "중소기업",
+"employees": 77,
+"employees_src": "국민연금",
+"revenue": "140억 8,757만원",
+"revenue_eok": 140.88,
+"industry": "기타 과실ㆍ채소 가공 및 저장 처리업",
+"name": "(주)에프엔디",
+"checked": "2026-12-06"
+},
+"VmE3Mi9SZHh6YkxTWjBQT2ZkRUtodz09": {
+"founded": 2017,
+"type": "중소기업",
+"employees": 10,
+"employees_src": "국민연금",
+"revenue": "24억 1,411만원",
+"revenue_eok": 24.14,
+"industry": "호텔업",
+"name": "(유)씨에스호텔",
+"checked": "2026-12-06"
+},
+"MzRaTjVpV2x1SlY5ZTFQYWlTZVR1dz09": {
+"founded": 1987,
+"type": "중견기업",
+"revenue": "1,427억 375만원",
+"revenue_eok": 1427.04,
+"industry": "호텔·여행·항공",
+"name": "아난티 펜트하우스",
+"checked": "2026-12-06"
+},
+"RjZHTU13UzhrY3kvcUJleGRFd0VjQT09": {
+"industry": "외식업·식음료",
+"name": "주식회사블랑제리르팡",
+"checked": "2026-12-06"
 }
 }
 }
