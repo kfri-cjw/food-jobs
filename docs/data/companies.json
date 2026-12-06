@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06",
+"updated": "2026-12-07",
 "source": "사람인 기업정보",
 "items": {
 "TG9PRlNGak1hV29hU3duVTc4UGFsdz09": {
@@ -18200,6 +18200,144 @@
 "industry": "경영 컨설팅업",
 "name": "(주)코리아휴먼리소시스",
 "checked": "2026-12-06"
+},
+"MW5lOExPV1lVcVhsbXgyU210Tnk4dz09": {
+"founded": 2018,
+"type": "중소기업",
+"employees": 22,
+"employees_src": "국민연금",
+"revenue": "104억 586만원",
+"revenue_eok": 104.06,
+"industry": "화장품 및 화장용품 도매업",
+"name": "(주)제이씨오르",
+"checked": "2026-12-07"
+},
+"TmIvVEdRck9aSnd6Y21rTE1WTjVQZz09": {
+"founded": 2022,
+"type": "중소기업",
+"employees": 31,
+"employees_src": "국민연금",
+"revenue": "39억 8,914만원",
+"revenue_eok": 39.89,
+"industry": "제과점업",
+"name": "(주)더원아카데미카엘리움",
+"checked": "2026-12-07"
+},
+"T1R6YUVvWjA0bUtGbjdJeXZTRkhsQT09": {
+"founded": 2015,
+"type": "중소기업",
+"employees": 4,
+"employees_src": "국민연금",
+"industry": "기타 비알코올 음료 제조업",
+"name": "(주)천지개벽",
+"checked": "2026-12-07"
+},
+"SDN5MlVkM0Z4YXhyYkRDODNsTVEzdz09": {
+"founded": 2014,
+"type": "중소기업",
+"employees": 4,
+"employees_src": "국민연금",
+"revenue": "4억 8,342만원",
+"revenue_eok": 4.83,
+"industry": "커피 가공업",
+"name": "(주)다빈",
+"checked": "2026-12-07"
+},
+"a0VoNTRUOVpHczFFOEJzZk1oeG43UT09": {
+"founded": 2017,
+"type": "중소기업",
+"employees": 6,
+"employees_src": "국민연금",
+"industry": "호텔업",
+"name": "(주)3월",
+"checked": "2026-12-07"
+},
+"RG9NZHh3RGYzbnVQRWZoMkhtQXo3Zz09": {
+"industry": "외식업·식음료",
+"name": "록커피부산대점",
+"checked": "2026-12-07"
+},
+"NEljR24rbWhQbEhqMXBKWXY4dVhxUT09": {
+"founded": 2003,
+"type": "중소기업",
+"employees": 20,
+"employees_src": "국민연금",
+"revenue": "116억 2,392만원",
+"revenue_eok": 116.24,
+"industry": "인삼식품 제조업",
+"name": "고려인삼(주)",
+"checked": "2026-12-07"
+},
+"U0U4bXZtb0R4cE9aQ3FSank1cjhoZz09": {
+"type": "중소기업",
+"industry": "떡류 제조업",
+"name": "시루본떡",
+"checked": "2026-12-07"
+},
+"SEhtdUtQcFRYcEIvMTltU3Y1ZDJIUT09": {
+"founded": 2005,
+"type": "중소기업",
+"employees": 27,
+"employees_src": "국민연금",
+"revenue": "23억 2,645만원",
+"revenue_eok": 23.26,
+"industry": "노인 양로 복지시설 운영업",
+"name": "서울실버케어스",
+"checked": "2026-12-07"
+},
+"cDRXMytjQ0RpVFA1YXNzYWlaZzBNdz09": {
+"founded": 2014,
+"type": "중소기업",
+"employees": 3,
+"employees_src": "국민연금",
+"revenue": "3억 7,458만원",
+"revenue_eok": 3.75,
+"industry": "김치류 제조업",
+"name": "미더덕협동조합",
+"checked": "2026-12-07"
+},
+"YTQrN1VTRHNkcUxqUjBCcVQxNmFnZz09": {
+"industry": "외식업·식음료",
+"name": "하마미터",
+"checked": "2026-12-07"
+},
+"QXR5R1dzOWZ4b01GdmtnZUM0bEIwZz09": {
+"industry": "외식업·식음료",
+"name": "뚜레쥬르(녹번역점)",
+"checked": "2026-12-07"
+},
+"cnpFVEx5UlZ4UmMyb3RKMnRrYlZtdz09": {
+"founded": 2008,
+"type": "중소기업",
+"employees": 19,
+"employees_src": "국민연금",
+"revenue": "80억 308만원",
+"revenue_eok": 80.03,
+"industry": "상품 종합 도매업",
+"name": "(주)코어랜드마크",
+"checked": "2026-12-07"
+},
+"Qm9nMkNMb1h3eW8yTExORWliYlcrdz09": {
+"founded": 2020,
+"type": "중소기업",
+"employees": 15,
+"employees_src": "국민연금",
+"revenue": "34억 5,410만원",
+"revenue_eok": 34.54,
+"industry": "산업용 로봇 제조업",
+"name": "(주)한국로보틱스",
+"checked": "2026-12-07"
+},
+"YWJTR2xoaE9FZ0N4V2ZSeStmVlhsdz09": {
+"founded": 2012,
+"type": "중소기업",
+"employees": 12,
+"employees_src": "국민연금",
+"revenue": "10억 6,807만원",
+"revenue_eok": 10.68,
+"industry": "기타 외국식 음식점업",
+"name": "(주)수하담",
+"checked": "2026-12-07"
 }
 }
 }
