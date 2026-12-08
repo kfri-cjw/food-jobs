@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08",
+"updated": "2026-12-09",
 "source": "사람인 기업정보",
 "items": {
 "TG9PRlNGak1hV29hU3duVTc4UGFsdz09": {
@@ -20286,6 +20286,383 @@
 "industry": "전자상거래 소매업",
 "name": "(주)룩플",
 "checked": "2026-12-08"
+},
+"dWVxUEhBSWtrNTJmL25Vc3Y5MWNOQT09": {
+"founded": 2020,
+"type": "중소기업",
+"employees": 99,
+"employees_src": "국민연금",
+"revenue": "733억 1,962만원",
+"revenue_eok": 733.2,
+"industry": "기타 비알코올 음료 제조업",
+"name": "(주)에프앤엘코퍼레이션",
+"checked": "2026-12-09"
+},
+"enQxN3I3bzNFbWRheUVlZG5oenJQdz09": {
+"type": "중소기업",
+"employees": 10,
+"employees_src": "국민연금",
+"revenue": "47억 2,046만원",
+"revenue_eok": 47.2,
+"industry": "면류, 마카로니 및 유사식품 제조업",
+"name": "효천푸드",
+"checked": "2026-12-09"
+},
+"LzByeWhvMnZNV0dkR1dOclBWTHhvdz09": {
+"founded": 2013,
+"type": "중소기업",
+"employees": 11,
+"employees_src": "국민연금",
+"industry": "빵류, 과자류, 당류, 초콜릿 도매업",
+"name": "(주)스위트조이",
+"checked": "2026-12-09"
+},
+"K1g0dlBmTGdOVTlVOTh3ZUdCK3FiQT09": {
+"founded": 2008,
+"type": "중소기업",
+"employees": 119,
+"employees_src": "국민연금",
+"revenue": "225억 7,425만원",
+"revenue_eok": 225.74,
+"industry": "빵류 제조업",
+"name": "(주)고메베이글",
+"checked": "2026-12-09"
+},
+"aW0waDJrWnNaQVdwdEw4VW10MjdXZz09": {
+"industry": "외식업·식음료",
+"name": "올바른",
+"checked": "2026-12-09"
+},
+"Sy9nNGRrQkFLSHpkRG5PZmJqOWp1dz09": {
+"founded": 2017,
+"type": "중소기업",
+"employees": 10,
+"employees_src": "국민연금",
+"industry": "기타 곡물 가공품 제조업",
+"name": "(주)더플랜잇",
+"checked": "2026-12-09"
+},
+"UXI4MlFuQkE0NHUwZlBYU1pjejJNdz09": {
+"employees": 10,
+"employees_src": "국민연금",
+"industry": "외식업·식음료",
+"name": "떡산안국",
+"checked": "2026-12-09"
+},
+"amFIWGh3bUJBZU1Pb2JPRTBuOXlTQT09": {
+"founded": 2013,
+"type": "중소기업",
+"employees": 17,
+"employees_src": "국민연금",
+"revenue": "28억 2,893만원",
+"revenue_eok": 28.29,
+"industry": "서양식 음식점업",
+"name": "아크랜드서비스코리아(주)",
+"checked": "2026-12-09"
+},
+"WFhsZ0tnejRUMGU4aWFnQ2ZLNDNCUT09": {
+"type": "중소기업",
+"industry": "고용 알선업",
+"name": "피플투피플",
+"checked": "2026-12-09"
+},
+"ay83Wk5tTS91QndMVnZuUmpHOE91dz09": {
+"founded": 2017,
+"type": "중견기업",
+"employees": 1686,
+"employees_src": "국민연금",
+"industry": "과자류 및 코코아 제품 제조업",
+"name": "(주)오리온",
+"checked": "2026-12-09"
+},
+"LytGa2dWOU1zakxNZ3NKcFRKaFdGUT09": {
+"type": "중소기업",
+"revenue": "17억 9,422만원",
+"revenue_eok": 17.94,
+"industry": "수산동물 건조 및 염장품 제조업",
+"name": "풍미 식품",
+"checked": "2026-12-09"
+},
+"cGdSVFhFTkozTHJYZGplNmcrNGg5dz09": {
+"founded": 2015,
+"type": "중소기업",
+"employees": 9,
+"employees_src": "국민연금",
+"revenue": "79억 7,609만원",
+"revenue_eok": 79.76,
+"industry": "수산동물 냉동품 제조업",
+"name": "(주)에스엔씨메이드",
+"checked": "2026-12-09"
+},
+"RmQ3Rk9wTXRMaFdMM05WZFlEMlg3Zz09": {
+"founded": 2006,
+"type": "중소기업",
+"employees": 38,
+"employees_src": "국민연금",
+"revenue": "1,475억 2,494만원",
+"revenue_eok": 1475.25,
+"industry": "기타 가공식품 도매업",
+"name": "정우통상주식회사",
+"checked": "2026-12-09"
+},
+"bHpWSzkrcU9ySTN2MWZUQ2cxK2lEdz09": {
+"founded": 2021,
+"type": "중소기업",
+"employees": 0,
+"employees_src": "국민연금",
+"revenue": "3억 8,208만원",
+"revenue_eok": 3.82,
+"industry": "김치류 제조업",
+"name": "키친스토리(주)",
+"checked": "2026-12-09"
+},
+"RDFSc1htYkxBaC9EVzc1bTZWQ3V0QT09": {
+"industry": "식품가공·개발",
+"name": "(주)오뗄포천용정지점",
+"checked": "2026-12-09"
+},
+"WEdFYUVFSURsWkkyWFVuMGtGK3JJdz09": {
+"founded": 2024,
+"type": "중소기업",
+"employees": 37,
+"employees_src": "국민연금",
+"revenue": "18억 6,615만원",
+"revenue_eok": 18.66,
+"industry": "기타 가공식품 도매업",
+"name": "(주)두드림비엔비",
+"checked": "2026-12-09"
+},
+"TDd4U0FsWGlKcXZrdGFoWnFWeTZuQT09": {
+"founded": 2023,
+"type": "중소기업",
+"employees": 65,
+"employees_src": "국민연금",
+"revenue": "1,009억 5,665만원",
+"revenue_eok": 1009.57,
+"industry": "육류 도축업(가금류 제외)",
+"name": "(주)삼정푸드",
+"checked": "2026-12-09"
+},
+"WjMzejlXN3FtdUN6bWI0VVN4NUFldz09": {
+"founded": 2018,
+"type": "중소기업",
+"employees": 38,
+"employees_src": "국민연금",
+"revenue": "330억 2,673만원",
+"revenue_eok": 330.27,
+"industry": "기타 가공식품 도매업",
+"name": "칠갑농산(유)",
+"checked": "2026-12-09"
+},
+"aHVYV0ZzR1VISnQxeDc4aHd4V1hUZz09": {
+"founded": 2020,
+"type": "중소기업",
+"employees": 10,
+"employees_src": "국민연금",
+"industry": "광고 대행업",
+"name": "(주)온더트리플러스",
+"checked": "2026-12-09"
+},
+"VjR2MUdmYjJBMjdsSUZTcVlWL2VYQT09": {
+"industry": "식품가공·개발",
+"name": "주식회사고고트레이딩인터내셔널",
+"checked": "2026-12-09"
+},
+"RUFTeldwemFKUzZ1YlB4K1R3dEk4QT09": {
+"founded": 1945,
+"employees": 149,
+"employees_src": "국민연금",
+"industry": "식품가공·개발",
+"name": "해태제과 식품 (주) 청주공장",
+"checked": "2026-12-09"
+},
+"Q1hJdUxJTjFaZDR0eDZId09RUWJqdz09": {
+"founded": 2020,
+"type": "중소기업",
+"employees": 13,
+"employees_src": "국민연금",
+"revenue": "40억 5,016만원",
+"revenue_eok": 40.5,
+"industry": "가금류 가공 및 저장 처리업",
+"name": "프론티어 식품 (주)",
+"checked": "2026-12-09"
+},
+"QjF3VkZBVTZJaXlWcENYaTZqdlVndz09": {
+"founded": 2024,
+"type": "중소기업",
+"employees": 9,
+"employees_src": "국민연금",
+"revenue": "5억 3,084만원",
+"revenue_eok": 5.31,
+"industry": "기관 구내식당업",
+"name": "(주)정푸드",
+"checked": "2026-12-09"
+},
+"b1JrTVU2bXdSZnVCejRCY0cyN050dz09": {
+"founded": 2021,
+"type": "중소기업",
+"employees": 8,
+"employees_src": "국민연금",
+"revenue": "17억 8,259만원",
+"revenue_eok": 17.83,
+"industry": "경영 컨설팅업",
+"name": "(주)헬시픽플러스",
+"checked": "2026-12-09"
+},
+"dHVFNGxsNXhzb2UzWitvZU9VeU5kQT09": {
+"founded": 2010,
+"type": "중소기업",
+"employees": 76,
+"employees_src": "국민연금",
+"revenue": "275억 3,231만원",
+"revenue_eok": 275.32,
+"industry": "가금류 가공 및 저장 처리업",
+"name": "(주)씨티푸드",
+"checked": "2026-12-09"
+},
+"d0g2d3VQM0w4MlJCMHFVTWJPR1VMdz09": {
+"founded": 1995,
+"type": "중견기업",
+"employees": 247,
+"employees_src": "국민연금",
+"industry": "완제 의약품 제조업",
+"name": "(주)씨티씨바이오",
+"checked": "2026-12-09"
+},
+"MzUyK0ZMZ1liaDJPbFJxVWJ1bFlWdz09": {
+"founded": 1989,
+"type": "중소기업",
+"employees": 802,
+"employees_src": "국민연금",
+"revenue": "2,108억 6,087만원",
+"revenue_eok": 2108.61,
+"industry": "기타 식사용 가공처리 조리식품 제조업",
+"name": "청오디피케이(주)",
+"checked": "2026-12-09"
+},
+"MmM1VitVWFVXUWZXaTNDTCt0L2gydz09": {
+"founded": 2000,
+"type": "중소기업",
+"employees": 254,
+"employees_src": "국민연금",
+"revenue": "639억 640만원",
+"revenue_eok": 639.06,
+"industry": "자동판매기 운영업",
+"name": "(주)이스턴웰스",
+"checked": "2026-12-09"
+},
+"RjZCb0N0QTk3Q2JyODZSWVVaR0tlUT09": {
+"type": "중소기업",
+"employees": 9,
+"employees_src": "국민연금",
+"industry": "식품가공·개발",
+"name": "농업회사법인(주) 디와이후레쉬 (이천공장)",
+"checked": "2026-12-09"
+},
+"eUh4NkpyUCthalVtZnJjUEVlb2lpQT09": {
+"type": "중소기업",
+"employees": 387,
+"employees_src": "국민연금",
+"revenue": "535억 2,541만원",
+"revenue_eok": 535.25,
+"industry": "종합 병원",
+"name": "여천전남병원",
+"checked": "2026-12-09"
+},
+"TWErM295MjVkbjFISEQrTFI5MHpidz09": {
+"employees": 18,
+"employees_src": "국민연금",
+"industry": "제조·화학",
+"name": "(주)삼아아시아",
+"checked": "2026-12-09"
+},
+"VCtmRmhkN0lnSzh6NjFkNmRUYi9HQT09": {
+"founded": 2011,
+"type": "중소기업",
+"employees": 24,
+"employees_src": "국민연금",
+"revenue": "93억 8,034만원",
+"revenue_eok": 93.8,
+"industry": "떡류 제조업",
+"name": "(주)진현",
+"checked": "2026-12-09"
+},
+"bDBiUHhZbjhyQmdkRmFLWDZjOW45Zz09": {
+"type": "중소기업",
+"employees": 14,
+"employees_src": "국민연금",
+"name": "인덕식품",
+"checked": "2026-12-09"
+},
+"blg1Mnp6UlNYcGt6dEZ5NjR3UVR3dz09": {
+"founded": 2016,
+"type": "중소기업",
+"employees": 9,
+"employees_src": "국민연금",
+"revenue": "91억 2,005만원",
+"revenue_eok": 91.2,
+"industry": "주류 도매업",
+"name": "(주)제이와인컴퍼니",
+"checked": "2026-12-09"
+},
+"TktNUFhIV2hFcFVYTE51c1N1czBDUT09": {
+"type": "중소기업",
+"industry": "전자상거래 소매 중개업",
+"name": "어장관리",
+"checked": "2026-12-09"
+},
+"RHNNbjdIZEtERG1wR0VRaEJEL1JRQT09": {
+"founded": 2015,
+"type": "중소기업",
+"employees": 29,
+"employees_src": "국민연금",
+"revenue": "251억 909만원",
+"revenue_eok": 251.09,
+"industry": "기타 음ㆍ식료품 위주 종합 소매업",
+"name": "(주)예진",
+"checked": "2026-12-09"
+},
+"RllzVnN5WjdjVDNYZVFNODVOdUZpUT09": {
+"industry": "외식업·식음료",
+"name": "테라스안",
+"checked": "2026-12-09"
+},
+"bFBFcDVxMzM5VS9BYnNOVDlJRmxIdz09": {
+"founded": 1964,
+"type": "중견기업",
+"employees": 276,
+"employees_src": "국민연금",
+"industry": "액상시유 및 기타 낙농제품 제조업",
+"name": "남양유업 주식회사",
+"checked": "2026-12-09"
+},
+"Y2V1OEFIT1lxSjRZZEEyRmhzM2NrQT09": {
+"type": "중소기업",
+"industry": "기타 기술 및 직업훈련학원",
+"name": "더아트바리스타제과제빵학원",
+"checked": "2026-12-09"
+},
+"YllnbVNXR3pSQkJWUjQ5NHJJd0t6QT09": {
+"type": "중소기업",
+"revenue": "2억 6,364만원",
+"revenue_eok": 2.64,
+"industry": "비주거용 건물 임대업",
+"name": "트리브링",
+"checked": "2026-12-09"
+},
+"azBwVUsvTkN4ZmMrY2EzWkI0WmlzUT09": {
+"employees": 22,
+"employees_src": "국민연금",
+"industry": "식품가공·개발",
+"name": "서산나래",
+"checked": "2026-12-09"
+},
+"U2liaEtGYnZBcm96U1VUdXowN3J4dz09": {
+"employees": 25,
+"employees_src": "국민연금",
+"industry": "외식업·식음료",
+"name": "보나리베",
+"checked": "2026-12-09"
 }
 }
 }
