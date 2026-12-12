@@ -23097,6 +23097,78 @@
 "type": "중소기업",
 "name": "위하다글로벌(주)",
 "checked": "2026-12-12"
+},
+"VUpNZktyN0d5ZGwzMTRCclJzczhBdz09": {
+"industry": "외식업·식음료",
+"name": "파파존스영종하늘도시점",
+"checked": "2026-12-12"
+},
+"ZlgrN0I5cjBrV1hzMWVWVnozYVMwQT09": {
+"industry": "외식업·식음료",
+"name": "푸드박스울산점",
+"checked": "2026-12-12"
+},
+"VmcrbHJUM2xhdjRaaHZ6alhxckQyQT09": {
+"type": "중소기업",
+"employees": 0,
+"employees_src": "국민연금",
+"revenue": "38억 8,217만원",
+"revenue_eok": 38.82,
+"industry": "육류 도매업",
+"name": "세이브푸드",
+"checked": "2026-12-12"
+},
+"aE5KOEZXdzlILzFoNE4zNWt0ank1dz09": {
+"employees": 72,
+"employees_src": "국민연금",
+"industry": "의료(병원종류별)",
+"name": "강동삼성재활의학과병원",
+"checked": "2026-12-12"
+},
+"SUdLSzc3dGl1NGtEVUc0QzliZ1Jydz09": {
+"founded": 2019,
+"type": "중소기업",
+"employees": 4,
+"employees_src": "국민연금",
+"revenue": "13억 2,483만원",
+"revenue_eok": 13.25,
+"industry": "기타 식사용 가공처리 조리식품 제조업",
+"name": "농업회사법인(주)바른네이처",
+"checked": "2026-12-12"
+},
+"T0RyakRLL2lHOFJEV0ZvV0piV2NRZz09": {
+"founded": 2021,
+"type": "중소기업",
+"employees": 7,
+"employees_src": "국민연금",
+"revenue": "39억 9,813만원",
+"revenue_eok": 39.98,
+"industry": "속옷 및 잠옷 제조업",
+"name": "(주)보노",
+"checked": "2026-12-12"
+},
+"SnVBRDA1RVBrZGF1WlRlVDVucVJGdz09": {
+"founded": 2021,
+"employees": 15,
+"employees_src": "국민연금",
+"industry": "사회복지",
+"name": "금비노인주간보호센터",
+"checked": "2026-12-12"
+},
+"d1hSUmswQ0VKTUxXSXBCem10L29lUT09": {
+"founded": 2001,
+"type": "기타",
+"revenue": "118억 5,878만원",
+"revenue_eok": 118.59,
+"industry": "일반 병원",
+"name": "(의)선덕의료재단",
+"checked": "2026-12-12"
+},
+"Z3BuNXJubS9ycVN3UUF1Nm8xaUlFUT09": {
+"type": "중소기업",
+"industry": "한식 일반 음식점업",
+"name": "마르케",
+"checked": "2026-12-12"
 }
 }
 }
