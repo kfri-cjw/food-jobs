@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11",
+"updated": "2026-12-12",
 "source": "사람인 기업정보",
 "items": {
 "TG9PRlNGak1hV29hU3duVTc4UGFsdz09": {
@@ -23030,6 +23030,73 @@
 "industry": "호텔·여행·항공",
 "name": "하단레이어스호텔점",
 "checked": "2026-12-11"
+},
+"SXd4LzJMUFBGR3lucXk2QlhpajMrUT09": {
+"founded": 2024,
+"type": "중소기업",
+"employees": 4,
+"employees_src": "국민연금",
+"industry": "기타 신선식품 및 단순 가공식품 도매업",
+"name": "(주)시온",
+"checked": "2026-12-12"
+},
+"YkdlL1lPMmljMG5qZDFCRHFZY25XQT09": {
+"type": "중소기업",
+"employees": 12,
+"employees_src": "국민연금",
+"revenue": "39억 1,767만원",
+"revenue_eok": 39.18,
+"industry": "전자 응용 절삭기계 제조업",
+"name": "태창레이저",
+"checked": "2026-12-12"
+},
+"N0ZSK1kzL2hORiszYklVMjFNT3Nadz09": {
+"type": "중소기업",
+"employees": 6,
+"employees_src": "국민연금",
+"name": "(주)태능푸드시스템",
+"checked": "2026-12-12"
+},
+"M1FSZWJ3TlN2SU5JNW5FSzk4QW5mZz09": {
+"founded": 2024,
+"type": "중소기업",
+"employees": 6,
+"employees_src": "국민연금",
+"revenue": "2억 332만원",
+"revenue_eok": 2.03,
+"industry": "제과점업",
+"name": "(주)윤연웰에프앤비",
+"checked": "2026-12-12"
+},
+"R2pGa3E0eFRkL1RrVC9yNFBDeGdQZz09": {
+"industry": "외식업·식음료",
+"name": "성지당",
+"checked": "2026-12-12"
+},
+"R1JUNURvRlBNaXBuU1ljSTNwMDZiZz09": {
+"founded": 2025,
+"type": "중소기업",
+"employees": 6,
+"employees_src": "국민연금",
+"revenue": "429만원",
+"revenue_eok": 0.04,
+"industry": "배합 사료 제조업",
+"name": "바이오핏(주)",
+"checked": "2026-12-12"
+},
+"eUQzaUJzaTlFeU0rRndxTzNEblFXdz09": {
+"founded": 1998,
+"type": "중소기업",
+"revenue": "269억 5,959만원",
+"revenue_eok": 269.6,
+"industry": "상품 종합 도매업",
+"name": "(주)우원홀딩스",
+"checked": "2026-12-12"
+},
+"M3JEcVByOHdVUEVQRFJYTGJqRGxsZz09": {
+"type": "중소기업",
+"name": "위하다글로벌(주)",
+"checked": "2026-12-12"
 }
 }
 }
