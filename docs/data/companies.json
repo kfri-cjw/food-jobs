@@ -23183,6 +23183,49 @@
 "industry": "김밥 및 기타 간이 음식점업",
 "name": "토끼네빵",
 "checked": "2026-12-13"
+},
+"aHYvckpZTTJXN2R4RWpJaEhmOXBRZz09": {
+"founded": 2021,
+"type": "중소기업",
+"employees": 10,
+"employees_src": "국민연금",
+"revenue": "96억 112만원",
+"revenue_eok": 96.01,
+"industry": "기타 곡물 가공품 제조업",
+"name": "(주)웰니스엠에스",
+"checked": "2026-12-13"
+},
+"Y24yZk9EZXJRbjFxQUZsazFvaGNadz09": {
+"founded": 2010,
+"type": "중소기업",
+"employees": 12,
+"employees_src": "국민연금",
+"revenue": "40억 6,503만원",
+"revenue_eok": 40.65,
+"industry": "시스템 소프트웨어 개발 및 공급업",
+"name": "(주)블루시스",
+"checked": "2026-12-13"
+},
+"N0JjTUt3QmpET3pSaE9PQVBvV1NqQT09": {
+"founded": 2024,
+"type": "중소기업",
+"employees": 7,
+"employees_src": "국민연금",
+"revenue": "1억 9,472만원",
+"revenue_eok": 1.95,
+"industry": "커피 가공업",
+"name": "(주)뵤뵤",
+"checked": "2026-12-13"
+},
+"dVlER0ZuWENveVgzRURuWFJKbDVlZz09": {
+"industry": "외식업·식음료",
+"name": "파파존스운서점",
+"checked": "2026-12-13"
+},
+"WSt2aFdtK0tZWUhLa0I4c0ZTaGdRZz09": {
+"industry": "유통·무역·상사",
+"name": "비트윈스",
+"checked": "2026-12-13"
 }
 }
 }
