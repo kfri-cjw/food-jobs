@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12",
+"updated": "2026-12-13",
 "source": "사람인 기업정보",
 "items": {
 "TG9PRlNGak1hV29hU3duVTc4UGFsdz09": {
@@ -23169,6 +23169,20 @@
 "industry": "한식 일반 음식점업",
 "name": "마르케",
 "checked": "2026-12-12"
+},
+"RmZBQUl0bXR6SWVpUHVnN3FrdjZSUT09": {
+"type": "중소기업",
+"revenue": "3억 5,410만원",
+"revenue_eok": 3.54,
+"industry": "기관 구내식당업",
+"name": "율무",
+"checked": "2026-12-13"
+},
+"R1ZDbVJ2dVArOWdrSW9BRHdzdDg3dz09": {
+"type": "중소기업",
+"industry": "김밥 및 기타 간이 음식점업",
+"name": "토끼네빵",
+"checked": "2026-12-13"
 }
 }
 }
