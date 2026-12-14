@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13",
+"updated": "2026-12-14",
 "source": "사람인 기업정보",
 "items": {
 "TG9PRlNGak1hV29hU3duVTc4UGFsdz09": {
@@ -23226,6 +23226,221 @@
 "industry": "유통·무역·상사",
 "name": "비트윈스",
 "checked": "2026-12-13"
+},
+"V3RTWWZJV1ZqcWx0NkNWWlk5SUhPQT09": {
+"founded": 2025,
+"type": "중소기업",
+"employees": 3,
+"employees_src": "국민연금",
+"revenue": "31만원",
+"revenue_eok": 0.0,
+"industry": "기타 가정용 전기기기 제조업",
+"name": "(주)스팩",
+"checked": "2026-12-14"
+},
+"dzZmaURwRkEvUUU3YW4weWtNWWErdz09": {
+"founded": 1991,
+"type": "중소기업",
+"employees": 255,
+"employees_src": "국민연금",
+"revenue": "1,261억 8,048만원",
+"revenue_eok": 1261.8,
+"industry": "육류 기타 가공 및 저장처리업 (가금류 제외)",
+"name": "(주)오뗄",
+"checked": "2026-12-14"
+},
+"S25TTjhvdjZtUzBMN0RBKzJqWWF4QT09": {
+"employees": 15,
+"employees_src": "국민연금",
+"industry": "외식업·식음료",
+"name": "주식회사테이블",
+"checked": "2026-12-14"
+},
+"UzFqNUttck5VdERxbDRvbnhCYldzZz09": {
+"founded": 1990,
+"employees": 71,
+"employees_src": "국민연금",
+"revenue": "134억 7,242만원",
+"revenue_eok": 134.72,
+"industry": "골프장 운영업",
+"name": "제이레저(주)",
+"checked": "2026-12-14"
+},
+"MnJvQWRWM29Qdk1JU3p5czJ4RVVsZz09": {
+"founded": 2020,
+"type": "중소기업",
+"employees": 23,
+"employees_src": "국민연금",
+"revenue": "10억 9,981만원",
+"revenue_eok": 11.0,
+"industry": "그 외 기타 보건업",
+"name": "(주)코랩",
+"checked": "2026-12-14"
+},
+"Ty9OSUYyYXdXdVhBNmQrYTZPYlhOZz09": {
+"founded": 2024,
+"type": "중소기업",
+"employees": 5,
+"employees_src": "국민연금",
+"revenue": "32억 4,533만원",
+"revenue_eok": 32.45,
+"industry": "기타 과실ㆍ채소 가공 및 저장 처리업",
+"name": "(주)켈리함",
+"checked": "2026-12-14"
+},
+"WVN4TjljVjR5MTRGeE9Pb0c3MldOQT09": {
+"type": "중소기업",
+"employees": 19,
+"employees_src": "국민연금",
+"revenue": "51억 9,366만원",
+"revenue_eok": 51.94,
+"industry": "기타 곡물 가공품 제조업",
+"name": "원미가",
+"checked": "2026-12-14"
+},
+"Q011WjJucFpPeXhpMmhubnlKa0NFZz09": {
+"founded": 2021,
+"type": "중소기업",
+"employees": 19,
+"employees_src": "국민연금",
+"industry": "기타 가공식품 도매업",
+"name": "한경어게인",
+"checked": "2026-12-14"
+},
+"ZnF0bVNlUlJRdkVBb2JCMTdGcGlhZz09": {
+"founded": 2018,
+"type": "중소기업",
+"employees": 33,
+"employees_src": "국민연금",
+"revenue": "18억 2,241만원",
+"revenue_eok": 18.22,
+"industry": "물리, 화학 및 생물학 연구개발업",
+"name": "(주)리스큐어바이오",
+"checked": "2026-12-14"
+},
+"QXQ3VFJybDlnVXBNUzR4M3hVSVA1QT09": {
+"founded": 2002,
+"type": "중소기업",
+"employees": 9,
+"employees_src": "국민연금",
+"revenue": "43억 8,537만원",
+"revenue_eok": 43.85,
+"industry": "상품 종합 도매업",
+"name": "농업회사법인그린(명)",
+"checked": "2026-12-14"
+},
+"dDI2YTUxOXRhUnF6MHhUSWpHTExKdz09": {
+"founded": 2014,
+"type": "중소기업",
+"employees": 13,
+"employees_src": "국민연금",
+"revenue": "59억 8,318만원",
+"revenue_eok": 59.83,
+"industry": "육류 도매업",
+"name": "(농)수덕푸드(주)",
+"checked": "2026-12-14"
+},
+"NERpcFBmSHI2RGFYN2daSEd2ZDRhUT09": {
+"founded": 1995,
+"type": "중소기업",
+"employees": 36,
+"employees_src": "국민연금",
+"revenue": "115억 9,513만원",
+"revenue_eok": 115.95,
+"industry": "두부 및 유사식품 제조업",
+"name": "(주)신원에프아이",
+"checked": "2026-12-14"
+},
+"NVFpekJVTG9pMmVkMDcrMzdoLzJqdz09": {
+"founded": 2007,
+"type": "중소기업",
+"employees": 54,
+"employees_src": "국민연금",
+"revenue": "39억 8,397만원",
+"revenue_eok": 39.84,
+"industry": "그 외 기타 분류 안된 전문, 과학 및 기술 서비스업",
+"name": "(주)에스엘에스바이오",
+"checked": "2026-12-14"
+},
+"eVpyYndleEtJZ3dJbjBYb1FUMW1Fdz09": {
+"founded": 2017,
+"type": "중소기업",
+"employees": 12,
+"employees_src": "국민연금",
+"industry": "그 외 기타 식료품 제조업",
+"name": "(주)숲푸드",
+"checked": "2026-12-14"
+},
+"ckF2bGthSmZvRkU3bGw1SUJKQmtEQT09": {
+"founded": 1983,
+"employees": 125,
+"employees_src": "국민연금",
+"revenue": "125억 454만원",
+"revenue_eok": 125.05,
+"industry": "과자류 및 코코아 제품 제조업",
+"name": "(주)코롬방제과",
+"checked": "2026-12-14"
+},
+"eGs2T2dSaHNRbEZUdWxLNVpEMmF4Zz09": {
+"founded": 2012,
+"type": "중소기업",
+"employees": 30,
+"employees_src": "국민연금",
+"industry": "면류, 마카로니 및 유사식품 제조업",
+"name": "(주)평화 식품",
+"checked": "2026-12-14"
+},
+"eFhZNnM2OU9YcCtrVVJLUVladWRHZz09": {
+"industry": "외식업·식음료",
+"name": "강남축산",
+"checked": "2026-12-14"
+},
+"L3p5VHplZ0ViT1hvMklCalVxTzF3QT09": {
+"type": "기타",
+"industry": "기타 간이 음식점업",
+"name": "그롬",
+"checked": "2026-12-14"
+},
+"TmcvZktvVzJ4WUU2TjFMRjNtaVpEQT09": {
+"founded": 2026,
+"industry": "외식업·식음료",
+"name": "프랭크버거 신내갈매점",
+"checked": "2026-12-14"
+},
+"ekIzSWF0bDFiOGpQWnZleUNvOEhudz09": {
+"founded": 2011,
+"type": "기타",
+"employees": 268,
+"employees_src": "국민연금",
+"revenue": "598억 9,895만원",
+"revenue_eok": 598.99,
+"industry": "기타 전문 서비스업",
+"name": "단국대학교천안캠퍼스산학협력단",
+"checked": "2026-12-14"
+},
+"Q3YzZUptVk1ta3dieCt1WmVQTEFhQT09": {
+"employees": 162,
+"employees_src": "국민연금",
+"industry": "의료(병원종류별)",
+"name": "비에스길종합병원",
+"checked": "2026-12-14"
+},
+"TEhJd05id2IwWU11clgyNGZxL3dodz09": {
+"founded": 2001,
+"type": "대기업",
+"employees": 3970,
+"employees_src": "국민연금",
+"industry": "화장품 제조업",
+"name": "(주)LG생활건강",
+"checked": "2026-12-14"
+},
+"S1I4NnR6K1BaZmEwazBGOVlQYVN6QT09": {
+"type": "중소기업",
+"employees": 100,
+"employees_src": "국민연금",
+"industry": "의료(병원종류별)",
+"name": "한가족요양병원",
+"checked": "2026-12-14"
 }
 }
 }
