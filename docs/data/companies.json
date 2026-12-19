@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19",
+"updated": "2026-12-20",
 "source": "사람인 기업정보",
 "items": {
 "TG9PRlNGak1hV29hU3duVTc4UGFsdz09": {
@@ -27121,6 +27121,135 @@
 "industry": "빵류 제조업",
 "name": "어썸브레드(주)",
 "checked": "2026-12-19"
+},
+"dmlPUjVoVkJFN0Y0bTZWMlgwbVJKQT09": {
+"founded": 2020,
+"type": "중소기업",
+"employees": 18,
+"employees_src": "국민연금",
+"revenue": "72억 6,134만원",
+"revenue_eok": 72.61,
+"industry": "응용 소프트웨어 개발 및 공급업",
+"name": "퓨처커넥트(주)",
+"checked": "2026-12-20"
+},
+"TnFwZDZlbEFQVzdaWEg4MDd1TVdWQT09": {
+"type": "중소기업",
+"industry": "간이음식 포장 판매 전문점",
+"name": "언노운카페다이너",
+"checked": "2026-12-20"
+},
+"VkI1RSs3Tk9Kb2lGcUVENjJvTTY5Zz09": {
+"founded": 2019,
+"type": "중소기업",
+"employees": 4,
+"employees_src": "국민연금",
+"industry": "그 외 기타 식료품 제조업",
+"name": "(유)카페캔버스",
+"checked": "2026-12-20"
+},
+"ZjVFUklHcWJZT3NmUVVra3VWZlNXZz09": {
+"founded": 2026,
+"type": "중소기업",
+"employees": 6,
+"employees_src": "국민연금",
+"industry": "가금류 가공 및 저장 처리업",
+"name": "(주)디저트연구소",
+"checked": "2026-12-20"
+},
+"Qlh6dkhYLzZtOWdITkRXcGtFZ09WUT09": {
+"founded": 2022,
+"type": "중소기업",
+"employees": 12,
+"employees_src": "국민연금",
+"revenue": "5억 8,198만원",
+"revenue_eok": 5.82,
+"industry": "커피 전문점",
+"name": "(주)폭스조이",
+"checked": "2026-12-20"
+},
+"YVB5TlEvTVh0ZDh1cWZrRGlpcDhsUT09": {
+"employees": 11,
+"employees_src": "국민연금",
+"industry": "사회복지",
+"name": "밀알의집",
+"checked": "2026-12-20"
+},
+"eFVzQ2RtSUlhdUpvWkhLRURXMmVBZz09": {
+"founded": 2016,
+"type": "중소기업",
+"employees": 3,
+"employees_src": "국민연금",
+"revenue": "7억 4,756만원",
+"revenue_eok": 7.48,
+"industry": "기타 곡물 가공품 제조업",
+"name": "(주)메가홀딩스",
+"checked": "2026-12-20"
+},
+"NVRLamtzNktVNzg1R01NRHZpeFk3Zz09": {
+"founded": 2021,
+"type": "중소기업",
+"employees": 8,
+"employees_src": "국민연금",
+"revenue": "40억 3,396만원",
+"revenue_eok": 40.34,
+"industry": "커피 가공업",
+"name": "워너빈로스터리(주)",
+"checked": "2026-12-20"
+},
+"VndjQWE2UEw5SjFxMXdjbkovKzdnUT09": {
+"type": "중소기업",
+"employees": 18,
+"employees_src": "국민연금",
+"name": "(주)가온에프앤비",
+"checked": "2026-12-20"
+},
+"RWd0NWNEeThHelhTelM0OFpuY0lVZz09": {
+"type": "중소기업",
+"industry": "고용 알선업",
+"name": "닥터파인드",
+"checked": "2026-12-20"
+},
+"MUc0TnFuZnFnbmwrNUdUUmVqUmQ2dz09": {
+"founded": 2020,
+"industry": "사회복지",
+"name": "성미노인데이케어센터",
+"checked": "2026-12-20"
+},
+"SUlzaW5wdG5OMlZHaHg1Q3gvbFNaZz09": {
+"founded": 2006,
+"employees": 17,
+"employees_src": "국민연금",
+"industry": "의료(진료과목별)",
+"name": "(재)원불교원병원",
+"checked": "2026-12-20"
+},
+"RFovNHBuSllicDJBcGU4TmRnekwrQT09": {
+"employees": 15,
+"employees_src": "국민연금",
+"industry": "외식업·식음료",
+"name": "(주)브릿지14",
+"checked": "2026-12-20"
+},
+"MFZxMzNvZGhoaHR5RHF2bzJ4dnp6QT09": {
+"type": "기타",
+"employees": 47,
+"employees_src": "국민연금",
+"revenue": "64억 9,881만원",
+"revenue_eok": 64.99,
+"industry": "산업 단체",
+"name": "부산대학교소비자생활협동조합",
+"checked": "2026-12-20"
+},
+"dVpxNC9KT203cWpkZlpkamhXNWdhUT09": {
+"founded": 1998,
+"employees": 69,
+"employees_src": "국민연금",
+"revenue": "1,159억 4,896만원",
+"revenue_eok": 1159.49,
+"industry": "간이음식 포장 판매 전문점",
+"name": "태아산업(주)",
+"checked": "2026-12-20"
 }
 }
 }
