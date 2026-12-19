@@ -27031,6 +27031,96 @@
 "industry": "경영 컨설팅업",
 "name": "(주)밀집",
 "checked": "2026-12-19"
+},
+"TGVnVlhQQWxjM2h4MkpXRFZvOWZSUT09": {
+"founded": 2020,
+"type": "중소기업",
+"employees": 9,
+"employees_src": "국민연금",
+"revenue": "8억 8,843만원",
+"revenue_eok": 8.88,
+"industry": "빵류 제조업",
+"name": "(주)제이팩토리",
+"checked": "2026-12-19"
+},
+"WXV2OXRuMnlPM25TbHBTcmVTUk5pUT09": {
+"employees": 10,
+"employees_src": "국민연금",
+"industry": "외식업·식음료",
+"name": "벨베꼼메",
+"checked": "2026-12-19"
+},
+"NXZtKzBHQnNkU2NzOHd3TytlaG1ZUT09": {
+"founded": 2025,
+"type": "중소기업",
+"employees": 5,
+"employees_src": "국민연금",
+"industry": "기타 가공식품 도매업",
+"name": "(주)팜스틱",
+"checked": "2026-12-19"
+},
+"SzZhVnVPNytCZC9EODRGYzZMcENxZz09": {
+"employees": 29,
+"employees_src": "국민연금",
+"industry": "외식업·식음료",
+"name": "루미테라김해점",
+"checked": "2026-12-19"
+},
+"bnpESVg1akhFRHp1dE1oSVV5aisrUT09": {
+"founded": 2001,
+"type": "중소기업",
+"employees": 11,
+"employees_src": "국민연금",
+"revenue": "120억 3,723만원",
+"revenue_eok": 120.37,
+"industry": "기타 가공식품 도매업",
+"name": "커머스파크(주)",
+"checked": "2026-12-19"
+},
+"ZmppcmN2SG9tYzZ3akxmYnRpdGlKUT09": {
+"industry": "외식업·식음료",
+"name": "블루그로브남포",
+"checked": "2026-12-19"
+},
+"SVNSclZ0Y1QzTEtPWWJVa05JS01HZz09": {
+"employees": 5,
+"employees_src": "국민연금",
+"industry": "외식업·식음료",
+"name": "주식회사다다스낵(DaDaSnak.Inc)",
+"checked": "2026-12-19"
+},
+"ams2dnJ2T1Vtc1NFQnJ5K2xiQlVlQT09": {
+"founded": 1973,
+"type": "중소기업",
+"employees": 88,
+"employees_src": "국민연금",
+"revenue": "308억 5,278만원",
+"revenue_eok": 308.53,
+"industry": "호텔업",
+"name": "(주)희앤썬",
+"checked": "2026-12-19"
+},
+"aUgyZStGV0xteDR0T0dMeW1HMVdTUT09": {
+"founded": 2011,
+"type": "중소기업",
+"employees": 31,
+"employees_src": "국민연금",
+"revenue": "34억 3,880만원",
+"revenue_eok": 34.39,
+"industry": "과자류 및 코코아 제품 제조업",
+"name": "(주）쿠키아",
+"checked": "2026-12-19"
+},
+"OHJCaXFpb01SeWlwUXp6Vk9PeVZ6QT09": {
+"founded": 2024,
+"type": "중소기업",
+"employees": 8,
+"employees_src": "국민연금",
+"revenue": "18억 5,220만원",
+"revenue_eok": 18.52,
+"industry": "빵류 제조업",
+"name": "어썸브레드(주)",
+"checked": "2026-12-19"
 }
 }
 }
