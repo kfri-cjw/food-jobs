@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20",
+"updated": "2026-12-21",
 "source": "사람인 기업정보",
 "items": {
 "TG9PRlNGak1hV29hU3duVTc4UGFsdz09": {
@@ -27250,6 +27250,93 @@
 "industry": "간이음식 포장 판매 전문점",
 "name": "태아산업(주)",
 "checked": "2026-12-20"
+},
+"OHEycVRrdVRIbkV1ZXlzelFRa00vdz09": {
+"founded": 2015,
+"type": "중소기업",
+"employees": 17,
+"employees_src": "국민연금",
+"revenue": "10억 5,864만원",
+"revenue_eok": 10.59,
+"industry": "커피 가공업",
+"name": "(주)제이씨피인터내셔날오라운트",
+"checked": "2026-12-21"
+},
+"SnFvc2Z3QTdZWndMdjVtMnJuNURKdz09": {
+"founded": 2020,
+"type": "중소기업",
+"employees": 9,
+"employees_src": "국민연금",
+"revenue": "51억 6,181만원",
+"revenue_eok": 51.62,
+"industry": "천연 및 혼합조제 조미료 제조업",
+"name": "(주)강푸드",
+"checked": "2026-12-21"
+},
+"dllTR2gxaE1sanVVQmU2a2NLaHQ0Zz09": {
+"industry": "판매(매장종류별)",
+"name": "메디플렉스",
+"checked": "2026-12-21"
+},
+"MnlnN25ONTJSOE9vN3FQRG5Dc05FZz09": {
+"founded": 2013,
+"type": "중소기업",
+"employees": 39,
+"employees_src": "국민연금",
+"revenue": "113억 272만원",
+"revenue_eok": 113.03,
+"industry": "두부 및 유사식품 제조업",
+"name": "소이미푸드(주)",
+"checked": "2026-12-21"
+},
+"amg0K3dVVkx3bisxRFBzMTllR1hsdz09": {
+"founded": 2023,
+"type": "중소기업",
+"employees": 13,
+"employees_src": "국민연금",
+"revenue": "32억 3,893만원",
+"revenue_eok": 32.39,
+"industry": "빵류 제조업",
+"name": "빵터지는집(주)",
+"checked": "2026-12-21"
+},
+"dW10cHRlVHN3bFloa1VnS0JZYzR0UT09": {
+"founded": 2024,
+"employees": 18,
+"employees_src": "국민연금",
+"industry": "외식업·식음료",
+"name": "주식회사 해목경복궁(해목 서촌)",
+"checked": "2026-12-21"
+},
+"VXM5NnB1bkpYQ3RrL2FndkR4K1lLZz09": {
+"founded": 2020,
+"employees": 16,
+"employees_src": "국민연금",
+"industry": "외식업·식음료",
+"name": "버드나무크래프트",
+"checked": "2026-12-21"
+},
+"REpSTFlQSGVCL0RUTFhVeVpxWjdPZz09": {
+"founded": 1994,
+"type": "중소기업",
+"employees": 8,
+"employees_src": "국민연금",
+"revenue": "75억 6,516만원",
+"revenue_eok": 75.65,
+"industry": "합성수지 및 기타 플라스틱 물질 제조업",
+"name": "대진실업(주)",
+"checked": "2026-12-21"
+},
+"UmlNcmRkbjhjcStOZHJkQVpRL0RJZz09": {
+"founded": 2024,
+"type": "중소기업",
+"employees": 141,
+"employees_src": "국민연금",
+"revenue": "84억 1,449만원",
+"revenue_eok": 84.14,
+"industry": "떡류 제조업",
+"name": "(주)에이치제이에스홀딩스",
+"checked": "2026-12-21"
 }
 }
 }
