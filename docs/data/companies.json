@@ -27337,6 +27337,39 @@
 "industry": "떡류 제조업",
 "name": "(주)에이치제이에스홀딩스",
 "checked": "2026-12-21"
+},
+"RkpsQTlKRmdoYUdzSnpZZk1IQVViUT09": {
+"type": "중소기업",
+"industry": "상품 종합 도매업",
+"name": "헬스리브",
+"checked": "2026-12-21"
+},
+"dHBDZmVxMTQ0THF5alhhcy9GamlKZz09": {
+"founded": 2021,
+"type": "중소기업",
+"employees": 4,
+"employees_src": "국민연금",
+"industry": "신선, 냉동 및 기타 수산물 도매업",
+"name": "(주)몰리스",
+"checked": "2026-12-21"
+},
+"RDlmTUpBWkhvV3d5TFYvYjhGNHNLZz09": {
+"employees": 3,
+"employees_src": "국민연금",
+"industry": "외식업·식음료",
+"name": "(주)지은파라다이스화이트리에마린시티점",
+"checked": "2026-12-21"
+},
+"V1VhcnhRWC9XQ0xOdzhDblB5R3Q1UT09": {
+"type": "중소기업",
+"industry": "커피 및 차류 도매업",
+"name": "동일산유통",
+"checked": "2026-12-21"
+},
+"UmVxWVFRQ0Q1VWJnbTk5QUUxUVhXZz09": {
+"industry": "외식업·식음료",
+"name": "이지화이트브레드나주혁신점",
+"checked": "2026-12-21"
 }
 }
 }
