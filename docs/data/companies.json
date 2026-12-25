@@ -29467,6 +29467,107 @@
 "industry": "전자상거래 소매업",
 "name": "엘림컴퍼니",
 "checked": "2026-12-25"
+},
+"S2t3N0JUVC9tNjlEWDFOR0dNUFNYQT09": {
+"founded": 2015,
+"type": "중소기업",
+"industry": "경영 컨설팅업",
+"name": "(주)케이에스컨설팅",
+"checked": "2026-12-25"
+},
+"dDhXR1ExcjRmdnFhS0dQaDJIZHBNdz09": {
+"founded": 2023,
+"type": "중소기업",
+"employees": 7,
+"employees_src": "국민연금",
+"revenue": "64억 356만원",
+"revenue_eok": 64.04,
+"industry": "신선, 냉동 및 기타 수산물 도매업",
+"name": "(주)제이제이국제유통",
+"checked": "2026-12-25"
+},
+"RytsdlNiT282TFViYU9lL0x1dkp5UT09": {
+"type": "대기업",
+"employees": 116,
+"employees_src": "국민연금",
+"industry": "의료·제약·복지",
+"name": "동국대학교 의료원 (일산)",
+"checked": "2026-12-25"
+},
+"dXUrNmhURExCeWp4RkdGK3RTSFl6UT09": {
+"founded": 2009,
+"type": "중소기업",
+"employees": 113,
+"employees_src": "국민연금",
+"revenue": "261억 9,065만원",
+"revenue_eok": 261.91,
+"industry": "영상게임기 제조업",
+"name": "(주)피닉스다트",
+"checked": "2026-12-25"
+},
+"Nmk0T1lqNCttT05PWUdXbGFGazBrQT09": {
+"founded": 2016,
+"employees": 102,
+"employees_src": "국민연금",
+"industry": "호텔·여행·항공",
+"name": "주식회사 티시스 호텔(남대문)",
+"checked": "2026-12-25"
+},
+"aUNCMEZTeFdHc1Q0bGp1RzJkRVJlUT09": {
+"founded": 2018,
+"type": "대기업",
+"employees": 39,
+"employees_src": "국민연금",
+"industry": "경영 컨설팅업",
+"name": "(주)더블유디",
+"checked": "2026-12-25"
+},
+"UzI3UklMcVl1RU13d3U2YSt2cktwUT09": {
+"founded": 2013,
+"type": "대기업",
+"employees": 71,
+"employees_src": "국민연금",
+"industry": "레저·스포츠·여가",
+"name": "효성중공업(주)웰링턴컨트리클럽",
+"checked": "2026-12-25"
+},
+"STJmTDZ0S1AySjFOUThUSFF0eFlxZz09": {
+"founded": 2022,
+"type": "중소기업",
+"employees": 12,
+"employees_src": "국민연금",
+"revenue": "14억 3,500만원",
+"revenue_eok": 14.35,
+"industry": "커피 전문점",
+"name": "(주)나눔과동행",
+"checked": "2026-12-25"
+},
+"SFQzVVRqWHM0ZnV1WWtNbTJjVENDQT09": {
+"founded": 1965,
+"type": "기타",
+"employees": 89,
+"employees_src": "국민연금",
+"revenue": "415억 7,008만원",
+"revenue_eok": 415.7,
+"industry": "상호저축은행 및 기타 저축기관",
+"name": "김천축산업협동조합",
+"checked": "2026-12-25"
+},
+"WFBsOEZJL1pHcnNiQytrRE9Jd1dXUT09": {
+"industry": "외식업·식음료",
+"name": "굳앤구디(Good&Goody)",
+"checked": "2026-12-25"
+},
+"NWo2QUN4bmpIZ1Ewa1VvT1hMZVJ5dz09": {
+"founded": 2016,
+"type": "중소기업",
+"employees": 3,
+"employees_src": "국민연금",
+"revenue": "2억 1,946만원",
+"revenue_eok": 2.19,
+"industry": "커피 및 차류 도매업",
+"name": "(주)인디펜던트에프앤비",
+"checked": "2026-12-25"
 }
 }
 }
