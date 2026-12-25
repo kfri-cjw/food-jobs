@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25",
+"updated": "2026-12-26",
 "source": "사람인 기업정보",
 "items": {
 "TG9PRlNGak1hV29hU3duVTc4UGFsdz09": {
@@ -29568,6 +29568,87 @@
 "industry": "커피 및 차류 도매업",
 "name": "(주)인디펜던트에프앤비",
 "checked": "2026-12-25"
+},
+"bWZJTm1jT2dSYUYvK082VE0rS3NjQT09": {
+"industry": "외식업·식음료",
+"name": "스웨이드스튜디오",
+"checked": "2026-12-26"
+},
+"M05jVm5VZ2tIU2YwQnJIV2x5RGNmUT09": {
+"founded": 2024,
+"type": "중소기업",
+"employees": 7,
+"employees_src": "국민연금",
+"industry": "한식 일반 음식점업",
+"name": "(주)비스포킷",
+"checked": "2026-12-26"
+},
+"cENjOTZjdThqWStWZmdrbFVKeWRoUT09": {
+"employees": 10,
+"employees_src": "국민연금",
+"industry": "농업·어업·광업·임업",
+"name": "오경 식품",
+"checked": "2026-12-26"
+},
+"UGNuTFdsVHdnYUUyRjJucndLbVViZz09": {
+"founded": 2013,
+"type": "중소기업",
+"employees": 12,
+"employees_src": "국민연금",
+"name": "(주)낭만연구소",
+"checked": "2026-12-26"
+},
+"VDNwY2NXYU9jZnpiNUMvaFR0ay9zZz09": {
+"founded": 2021,
+"name": "그레이스K",
+"checked": "2026-12-26"
+},
+"TG90dkhiK1NhSXR0OUo1cGRwbThSQT09": {
+"founded": 2006,
+"type": "기타",
+"employees": 23,
+"employees_src": "국민연금",
+"revenue": "44억 2,685만원",
+"revenue_eok": 44.27,
+"industry": "일반 병원",
+"name": "(의)홍영의료재단",
+"checked": "2026-12-26"
+},
+"SEpGNFRyLzZHNkllODhlVWpxamE1UT09": {
+"employees": 14,
+"employees_src": "국민연금",
+"industry": "사회복지",
+"name": "온종일재활주간보호",
+"checked": "2026-12-26"
+},
+"NGlKeWdETTBmSXc0aGoxQlh6dWJYUT09": {
+"founded": 2016,
+"type": "중소기업",
+"revenue": "49억 2,778만원",
+"revenue_eok": 49.28,
+"industry": "빵류 제조업",
+"name": "(주)라온씨앤비",
+"checked": "2026-12-26"
+},
+"SEhiUHJueXc4OGhMSlBCVWUrNGRrQT09": {
+"founded": 2022,
+"type": "중소기업",
+"employees": 12,
+"employees_src": "국민연금",
+"industry": "외식업·식음료",
+"name": "더멜",
+"checked": "2026-12-26"
+},
+"dWRDdVhmY3lKd3RDVThITGlNbk0rQT09": {
+"founded": 2009,
+"type": "중소기업",
+"employees": 10,
+"employees_src": "국민연금",
+"revenue": "28억 112만원",
+"revenue_eok": 28.01,
+"industry": "천연 및 혼합조제 조미료 제조업",
+"name": "(주)서래식구들",
+"checked": "2026-12-26"
 }
 }
 }
