@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26",
+"updated": "2026-12-27",
 "source": "사람인 기업정보",
 "items": {
 "TG9PRlNGak1hV29hU3duVTc4UGFsdz09": {
@@ -29669,6 +29669,92 @@
 "industry": "전자상거래 소매업",
 "name": "(주)아팅",
 "checked": "2026-12-26"
+},
+"dDNpSDJ3bXlSRHorcDVsdG1iTGtrQT09": {
+"founded": 2016,
+"type": "중소기업",
+"employees": 4,
+"employees_src": "국민연금",
+"revenue": "47억 5,692만원",
+"revenue_eok": 47.57,
+"industry": "데이터베이스 및 온라인정보 제공업",
+"name": "(주)더라이징스타헤딩",
+"checked": "2026-12-27"
+},
+"eFFsWjNxQVJia3VIU0tpaXI1bGs0Zz09": {
+"founded": 2023,
+"type": "중소기업",
+"employees": 8,
+"employees_src": "국민연금",
+"revenue": "103억 9,593만원",
+"revenue_eok": 103.96,
+"industry": "과실류 도매업",
+"name": "(주)블루밍그린",
+"checked": "2026-12-27"
+},
+"bnVFelpwQTlIcDdpRXF5b1cwUkk3QT09": {
+"employees": 12,
+"employees_src": "국민연금",
+"industry": "외식업·식음료",
+"name": "투썸플레이스파인애비뉴점",
+"checked": "2026-12-27"
+},
+"Zi9tT3J0U2hWaTdXZUZPRFJMZDI3QT09": {
+"founded": 2025,
+"type": "중소기업",
+"employees": 5,
+"employees_src": "국민연금",
+"industry": "김치류 제조업",
+"name": "(주)영일만김치연구소",
+"checked": "2026-12-27"
+},
+"WGRxdHdJS2pOdjJaYnRUZWR1eVF5QT09": {
+"type": "중소기업",
+"revenue": "9억 1,469만원",
+"revenue_eok": 9.15,
+"industry": "경영 컨설팅업",
+"name": "그린팜에프앤씨",
+"checked": "2026-12-27"
+},
+"NTF4U1doTnVObm5mSUQ0dlVtdjJldz09": {
+"industry": "외식업·식음료",
+"name": "시즌파이브프리미엄본점",
+"checked": "2026-12-27"
+},
+"S01na3hZRW5jVkZYcytwOWVpWkx6UT09": {
+"founded": 2019,
+"type": "중소기업",
+"employees": 7,
+"employees_src": "국민연금",
+"revenue": "9억 6,221만원",
+"revenue_eok": 9.62,
+"industry": "그 외 기타 분류 안된 사업지원 서비스업",
+"name": "(주)잇펀",
+"checked": "2026-12-27"
+},
+"akhTY002MGhCOXVFd0dDbksxTlpTQT09": {
+"founded": 1992,
+"revenue": "70억원",
+"revenue_eok": 70.0,
+"industry": "외식업·식음료",
+"name": "성산웰푸드",
+"checked": "2026-12-27"
+},
+"Y3lnUzNJbDErL3JSN0ltN2lveS9LUT09": {
+"founded": 2023,
+"type": "중소기업",
+"employees": 21,
+"employees_src": "국민연금",
+"revenue": "82억 4,306만원",
+"revenue_eok": 82.43,
+"industry": "전자상거래 소매업",
+"name": "(주)지엠",
+"checked": "2026-12-27"
+},
+"Vms1UVZFN0VIemhITmJYK0kzWFVYdz09": {
+"industry": "외식업·식음료",
+"name": "라파리나",
+"checked": "2026-12-27"
 }
 }
 }
