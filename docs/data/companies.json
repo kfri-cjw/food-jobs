@@ -29649,6 +29649,26 @@
 "industry": "천연 및 혼합조제 조미료 제조업",
 "name": "(주)서래식구들",
 "checked": "2026-12-26"
+},
+"RGhzZlp5cHV4ZzQvUDRwTVpPMnY5QT09": {
+"founded": 2003,
+"type": "기타",
+"employees": 37,
+"employees_src": "국민연금",
+"revenue": "50억 4,732만원",
+"revenue_eok": 50.47,
+"industry": "요양 병원",
+"name": "의료법인 예향의료재단 예향요양병원",
+"checked": "2026-12-26"
+},
+"c1RKU1BTQmdaQ29oWmk4dTJUbU4rUT09": {
+"founded": 2018,
+"type": "중소기업",
+"revenue": "4,827만원",
+"revenue_eok": 0.48,
+"industry": "전자상거래 소매업",
+"name": "(주)아팅",
+"checked": "2026-12-26"
 }
 }
 }
