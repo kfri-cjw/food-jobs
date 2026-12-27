@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27",
+"updated": "2026-12-28",
 "source": "사람인 기업정보",
 "items": {
 "TG9PRlNGak1hV29hU3duVTc4UGFsdz09": {
@@ -29766,6 +29766,63 @@
 "industry": "인삼식품 제조업",
 "name": "(주)삼온",
 "checked": "2026-12-27"
+},
+"eTZnR2RzcEJpME96OUc5RkJIalMwZz09": {
+"industry": "외식업·식음료",
+"name": "가마치통닭롯데캐슬라센트점",
+"checked": "2026-12-28"
+},
+"OUVHL1BhYUYycWREOTlKYWpJUFZodz09": {
+"industry": "외식업·식음료",
+"name": "포베오",
+"checked": "2026-12-28"
+},
+"dnU2TUdwTzkwZng4UjNFY3poVXJZdz09": {
+"industry": "외식업·식음료",
+"name": "키다리 식품 (주)홍천(서울)휴게소",
+"checked": "2026-12-28"
+},
+"UWRnOHhIelNleEJyY1dwMEoyZjV5QT09": {
+"industry": "제약·보건·바이오",
+"name": "주)너의 머리속에 서커스단",
+"checked": "2026-12-28"
+},
+"N2Q0czlVcXMvZ08rYmlseVgzbmhIQT09": {
+"founded": 2022,
+"type": "중소기업",
+"employees": 3,
+"employees_src": "국민연금",
+"revenue": "3억 8,406만원",
+"revenue_eok": 3.84,
+"industry": "빵류 제조업",
+"name": "(주)커빈도너츠",
+"checked": "2026-12-28"
+},
+"NzA0NkhrY00wOU9aNHFnTW43UWNIZz09": {
+"employees": 13,
+"employees_src": "국민연금",
+"industry": "판매(매장종류별)",
+"name": "그랜드백화점 일산점",
+"checked": "2026-12-28"
+},
+"SHVXRkluc3VicGlDM3VlSVJ5Q3B6UT09": {
+"founded": 2019,
+"type": "중소기업",
+"employees": 7,
+"employees_src": "국민연금",
+"revenue": "13억 7,825만원",
+"revenue_eok": 13.78,
+"industry": "서양식 음식점업",
+"name": "(주)식사",
+"checked": "2026-12-28"
+},
+"TFFCL0lWUSthcVRUb25PUE5WYnRkUT09": {
+"type": "중소기업",
+"revenue": "8억 5,919만원",
+"revenue_eok": 8.59,
+"industry": "전자상거래 소매업",
+"name": "호커스포커스로스터스",
+"checked": "2026-12-28"
 }
 }
 }
