@@ -29755,6 +29755,17 @@
 "industry": "외식업·식음료",
 "name": "라파리나",
 "checked": "2026-12-27"
+},
+"SmJDS3RQbnllaXJ4SDRVb3lXOGc1UT09": {
+"founded": 2025,
+"type": "중소기업",
+"employees": 4,
+"employees_src": "국민연금",
+"revenue": "330만원",
+"revenue_eok": 0.03,
+"industry": "인삼식품 제조업",
+"name": "(주)삼온",
+"checked": "2026-12-27"
 }
 }
 }
