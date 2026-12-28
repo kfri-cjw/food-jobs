@@ -29823,6 +29823,135 @@
 "industry": "전자상거래 소매업",
 "name": "호커스포커스로스터스",
 "checked": "2026-12-28"
+},
+"Sjc0NlMxYmdlSGk4VVA3VFIxc2hpUT09": {
+"founded": 2005,
+"type": "중소기업",
+"employees": 31,
+"employees_src": "국민연금",
+"revenue": "205억 9,415만원",
+"revenue_eok": 205.94,
+"industry": "전자상거래 소매업",
+"name": "패션지오(주)",
+"checked": "2026-12-28"
+},
+"bExMS3FLMENnU2lnWW5rbEZlcjNLdz09": {
+"founded": 2015,
+"type": "중소기업",
+"employees": 29,
+"employees_src": "국민연금",
+"revenue": "258억 5,742만원",
+"revenue_eok": 258.57,
+"industry": "낙농품 및 동ㆍ식물성 유지 도매업",
+"name": "(주)치즈앤푸드",
+"checked": "2026-12-28"
+},
+"ZEZZRzk4dWljZmo0bXUwTVNhclhHUT09": {
+"founded": 2017,
+"type": "중소기업",
+"employees": 39,
+"employees_src": "국민연금",
+"revenue": "454억 4,261만원",
+"revenue_eok": 454.43,
+"industry": "두부 및 유사식품 제조업",
+"name": "(주)정남 식품",
+"checked": "2026-12-28"
+},
+"cFRiYnJvc29RZmYvb3kxTTk2ZFdMQT09": {
+"industry": "외식업·식음료",
+"name": "청춘떡볶이",
+"checked": "2026-12-28"
+},
+"UUZzdmxTakJTWFRvRE1tL3B3d3BFZz09": {
+"founded": 2019,
+"type": "중소기업",
+"employees": 101,
+"employees_src": "국민연금",
+"revenue": "109억 5,864만원",
+"revenue_eok": 109.59,
+"industry": "기관 구내식당업",
+"name": "(주)선한푸드앤컬처",
+"checked": "2026-12-28"
+},
+"dVpIZDRtYzhFS3pWUG1RbHdoNUkyUT09": {
+"industry": "기타제조업",
+"name": "심스미트",
+"checked": "2026-12-28"
+},
+"b1l5d2xUR1Robm1aaWo1d0JiMndZUT09": {
+"founded": 2002,
+"type": "중견기업",
+"employees": 175,
+"employees_src": "국민연금",
+"industry": "완제 의약품 제조업",
+"name": "(주)비보존제약",
+"checked": "2026-12-28"
+},
+"RFU0eWpaYXZsaFFDbC91SUNqNjI0QT09": {
+"founded": 2015,
+"type": "중소기업",
+"employees": 13,
+"employees_src": "국민연금",
+"revenue": "70억 4,803만원",
+"revenue_eok": 70.48,
+"industry": "빵류 제조업",
+"name": "(주)케익모아",
+"checked": "2026-12-28"
+},
+"UlpNZ05USnRVelV3TmNESU84bGZ3dz09": {
+"founded": 2022,
+"type": "중소기업",
+"employees": 18,
+"employees_src": "국민연금",
+"revenue": "635억 3,843만원",
+"revenue_eok": 635.38,
+"industry": "신선, 냉동 및 기타 수산물 도매업",
+"name": "(주)성공무역",
+"checked": "2026-12-28"
+},
+"R2VRL1VqTXhqWXZkYzVjZVFJN05rUT09": {
+"type": "중소기업",
+"revenue": "9억 8,538만원",
+"revenue_eok": 9.85,
+"industry": "기타 가공식품 도매업",
+"name": "행복푸드",
+"checked": "2026-12-28"
+},
+"OGdVODlFM25nTE8xMFhMY0F6NmVKZz09": {
+"industry": "초중고·대학",
+"name": "경동대학교",
+"checked": "2026-12-28"
+},
+"d3hLKzBJUExDK0pjdU1nRC9acVowZz09": {
+"type": "중소기업",
+"employees": 107,
+"employees_src": "국민연금",
+"revenue": "123억 524만원",
+"revenue_eok": 123.05,
+"industry": "요양 병원",
+"name": "대구명성요양병원",
+"checked": "2026-12-28"
+},
+"U21JNHJFUUs0S3A4UmRNSnBqUjNzZz09": {
+"founded": 1988,
+"employees": 43,
+"employees_src": "국민연금",
+"revenue": "127억 9,065만원",
+"revenue_eok": 127.91,
+"industry": "호텔업",
+"name": "(주)호텔인터내셔널",
+"checked": "2026-12-28"
+},
+"ZFFvVndHQll5cFQ1T285elBIYTN5UT09": {
+"founded": 2016,
+"type": "중소기업",
+"employees": 22,
+"employees_src": "국민연금",
+"revenue": "193억 7,500만원",
+"revenue_eok": 193.75,
+"industry": "경영 컨설팅업",
+"name": "(주)홀딩핸즈앤코",
+"checked": "2026-12-28"
 }
 }
 }
