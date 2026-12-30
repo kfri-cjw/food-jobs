@@ -31091,6 +31091,177 @@
 "industry": "외식업·식음료",
 "name": "메종듀크",
 "checked": "2026-12-30"
+},
+"dmRiMS9BQ1JKWVlSYlRNaFJjcEpDdz09": {
+"founded": 2025,
+"type": "중소기업",
+"employees": 7,
+"employees_src": "국민연금",
+"industry": "식품가공·개발",
+"name": "주식회사이오푸드랩",
+"checked": "2026-12-30"
+},
+"STVPcGJqV1g3WUhJVzFQM20ycmEyZz09": {
+"founded": 2007,
+"type": "중소기업",
+"employees": 36,
+"employees_src": "국민연금",
+"industry": "김치류 제조업",
+"name": "농업회사법인(주)운림가",
+"checked": "2026-12-30"
+},
+"bFZkUXVjdWhhRjVybEVqVVNGNUpLQT09": {
+"type": "중소기업",
+"employees": 60,
+"employees_src": "국민연금",
+"revenue": "61억 1,294만원",
+"revenue_eok": 61.13,
+"industry": "요양 병원",
+"name": "곽요양병원",
+"checked": "2026-12-30"
+},
+"K0RYOTNMeTJFL0dMVFV4SllRRXZqUT09": {
+"employees": 3,
+"employees_src": "국민연금",
+"industry": "제약·보건·바이오",
+"name": "주식회사 페노젠 (PHENOGEN)",
+"checked": "2026-12-30"
+},
+"cHNoMnJRYk5ueWlJeEI5RGd2QmdFdz09": {
+"founded": 2006,
+"type": "중소기업",
+"employees": 15,
+"employees_src": "국민연금",
+"revenue": "49억 4,129만원",
+"revenue_eok": 49.41,
+"industry": "산업용 냉장 및 냉동 장비 제조업",
+"name": "(주)웰큐즈",
+"checked": "2026-12-30"
+},
+"WC9Hdm1OZjRtSngvcFp5ZlYzbUJFdz09": {
+"type": "중소기업",
+"name": "농업회사법인깊은숲속행복한 식품 (주)",
+"checked": "2026-12-30"
+},
+"OGFVbFBPSEFHQUtEYTdpUjBEM3VBQT09": {
+"founded": 2006,
+"type": "중소기업",
+"revenue": "116억 6,696만원",
+"revenue_eok": 116.67,
+"industry": "사업시설 유지ㆍ관리 서비스업",
+"name": "(주)에프앤비네트웍스",
+"checked": "2026-12-30"
+},
+"amdlWm5GU3czN2M1bVpoeG8ycUhaUT09": {
+"type": "중소기업",
+"industry": "커피 전문점",
+"name": "오르디",
+"checked": "2026-12-30"
+},
+"aisyMmkxaHE4K0hvbExaTmtReWE4UT09": {
+"founded": 2018,
+"type": "중소기업",
+"employees": 9,
+"employees_src": "국민연금",
+"revenue": "108억 3,850만원",
+"revenue_eok": 108.39,
+"industry": "육류 포장육 및 냉동육 가공업 (가금류 제외)",
+"name": "(주)한우비상",
+"checked": "2026-12-30"
+},
+"dUtqbUczcTlTZFdBTXg3aGx6OXplQT09": {
+"founded": 2021,
+"type": "중소기업",
+"employees": 34,
+"employees_src": "국민연금",
+"revenue": "28억 3,670만원",
+"revenue_eok": 28.37,
+"industry": "빵류 제조업",
+"name": "(주)브레젤르",
+"checked": "2026-12-30"
+},
+"MGtKZHpaajgxN3UrWElJMDVMVTYwZz09": {
+"founded": 2024,
+"type": "중소기업",
+"revenue": "49억 9,919만원",
+"revenue_eok": 49.99,
+"industry": "육류 도매업",
+"name": "(주)청운에프에스",
+"checked": "2026-12-30"
+},
+"UEQ5RnJYT1laZlBtbjR4SjdGUS92dz09": {
+"industry": "외식업·식음료",
+"name": "이프덴",
+"checked": "2026-12-30"
+},
+"QnhoMkpIQ1pPVmN0R1NhVWg4ZnRCZz09": {
+"founded": 2016,
+"type": "중소기업",
+"employees": 9,
+"employees_src": "국민연금",
+"revenue": "48억 4,102만원",
+"revenue_eok": 48.41,
+"industry": "산업용 농ㆍ축산물, 섬유 원료 및 동물 중개업",
+"name": "(주)이베르코",
+"checked": "2026-12-30"
+},
+"djBSZy9STXBJM09hSjV5bEpEWnNvUT09": {
+"industry": "외식업·식음료",
+"name": "이얼즈",
+"checked": "2026-12-30"
+},
+"STFQRnYrT2xFai9lM2hPeVVkejlDdz09": {
+"industry": "외식업·식음료",
+"name": "엠바시",
+"checked": "2026-12-30"
+},
+"ejFPQ2tRNUJ1SWQxeWE5UTJyU09jQT09": {
+"type": "중소기업",
+"employees": 10,
+"employees_src": "국민연금",
+"industry": "커피 전문점",
+"name": "88베이커리카페",
+"checked": "2026-12-30"
+},
+"VHVpZnhSUjNYRGREb0lidUIzenBJQT09": {
+"founded": 2022,
+"type": "중소기업",
+"employees": 59,
+"employees_src": "국민연금",
+"industry": "의료(병원종류별)",
+"name": "리움한방병원",
+"checked": "2026-12-30"
+},
+"N3NUaXQzY1pDZjlBdTlzNEVlK2Rjdz09": {
+"founded": 2012,
+"type": "중소기업",
+"employees": 76,
+"employees_src": "국민연금",
+"revenue": "134억 6,227만원",
+"revenue_eok": 134.62,
+"industry": "호텔업",
+"name": "디케이관광개발(주)",
+"checked": "2026-12-30"
+},
+"b3BTWlRoRnVtbEZVSEZQVkMyNzgydz09": {
+"employees": 17,
+"employees_src": "국민연금",
+"industry": "의료(진료과목별)",
+"name": "마디고운의원",
+"checked": "2026-12-30"
+},
+"NzN5SnNDSzdNV3Jya3A2MlFSbnVUdz09": {
+"industry": "판매(상품품목별)",
+"name": "마레씨푸드주식회사",
+"checked": "2026-12-30"
+},
+"NVZoRm4zVXNWWUIzRkNXYmV4ODd3Zz09": {
+"founded": 1956,
+"employees": 57,
+"employees_src": "국민연금",
+"industry": "호텔·여행·항공",
+"name": "신창기업(주) 알로프트 바이 메리어트 서울 명동",
+"checked": "2026-12-30"
 }
 }
 }
