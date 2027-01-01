@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01",
+"updated": "2027-01-02",
 "source": "사람인 기업정보",
 "items": {
 "TG9PRlNGak1hV29hU3duVTc4UGFsdz09": {
@@ -31890,6 +31890,132 @@
 "industry": "외식업·식음료",
 "name": "마노디셰프 잠실점",
 "checked": "2027-01-01"
+},
+"ZFYzeDZrcWNmRDVib2dCK3NwQXhUZz09": {
+"employees": 10,
+"employees_src": "국민연금",
+"industry": "외식업·식음료",
+"name": "주식회사 더랜치브루잉 을지로3가점(맥주덕후)",
+"checked": "2027-01-02"
+},
+"VWowTTFhcUlSemtRVUJheFpjakd2dz09": {
+"employees": 4,
+"employees_src": "국민연금",
+"industry": "외식업·식음료",
+"name": "택산가든",
+"checked": "2027-01-02"
+},
+"bzJ5dEhzMTlaWGZicU96eGswN01tQT09": {
+"industry": "외식업·식음료",
+"name": "상무초밥 남포점",
+"checked": "2027-01-02"
+},
+"Qm1FTzlzS1hta3NGV20ya0xZV2ZkQT09": {
+"founded": 2013,
+"type": "중소기업",
+"employees": 11,
+"employees_src": "국민연금",
+"revenue": "15억 8,295만원",
+"revenue_eok": 15.83,
+"industry": "한식 일반 음식점업",
+"name": "(주)생어거스틴일루아",
+"checked": "2027-01-02"
+},
+"UjdZMUtqTG1QV0NrKzN5akVCcS9ydz09": {
+"founded": 2020,
+"type": "중소기업",
+"employees": 5,
+"employees_src": "국민연금",
+"revenue": "1억 4,924만원",
+"revenue_eok": 1.49,
+"industry": "과실류 도매업",
+"name": "(주)동동",
+"checked": "2027-01-02"
+},
+"alpzbjdxZ3ZmL2hSNStqRTYwSk01UT09": {
+"founded": 2026,
+"type": "중소기업",
+"industry": "판매(매장종류별)",
+"name": "주식회사 일품가 해물치킨",
+"checked": "2027-01-02"
+},
+"bHRXaTkrRTBKaVN2Qjg3YTBYN1F1Zz09": {
+"founded": 2022,
+"type": "중소기업",
+"employees": 3,
+"employees_src": "국민연금",
+"revenue": "8억 3,260만원",
+"revenue_eok": 8.33,
+"industry": "고용 알선업",
+"name": "(주)하이스트컨설팅그룹",
+"checked": "2027-01-02"
+},
+"cklLeE03Wmc0L0o1Vi9BUGQxSDdQdz09": {
+"industry": "외식업·식음료",
+"name": "동일유통",
+"checked": "2027-01-02"
+},
+"d0k3a2M5cjArMVlCSWx6bmh5elowdz09": {
+"industry": "외식업·식음료",
+"name": "(주)크라운제과성북영업소",
+"checked": "2027-01-02"
+},
+"akRpWjhLeEg0MG9tYmJpUU9rWjYvdz09": {
+"founded": 2016,
+"type": "중소기업",
+"employees": 26,
+"employees_src": "국민연금",
+"revenue": "63억 5,538만원",
+"revenue_eok": 63.55,
+"industry": "음ㆍ식료품 및 담배 가공기계 제조업",
+"name": "(주)모든다해",
+"checked": "2027-01-02"
+},
+"QkhQSGNQM0FadGp3MzluclVMYzBnQT09": {
+"type": "중소기업",
+"revenue": "4억 4,766만원",
+"revenue_eok": 4.48,
+"industry": "커피 전문점",
+"name": "일일일락",
+"checked": "2027-01-02"
+},
+"bC96WFQwRGFQRjVKbmF4Zm91V1hoZz09": {
+"industry": "외식업·식음료",
+"name": "콘피",
+"checked": "2027-01-02"
+},
+"N0tpcmg3bW8zYXVla2VzUWgvSXRUdz09": {
+"founded": 2011,
+"type": "중소기업",
+"employees": 26,
+"employees_src": "국민연금",
+"revenue": "136억 849만원",
+"revenue_eok": 136.08,
+"industry": "기타 시설작물 재배업",
+"name": "참살이(주)",
+"checked": "2027-01-02"
+},
+"Tkl5MUdEUjE0SUtnZ3pqWmJFTFkxZz09": {
+"founded": 2000,
+"type": "중소기업",
+"employees": 25,
+"employees_src": "국민연금",
+"revenue": "29억 7,791만원",
+"revenue_eok": 29.78,
+"industry": "한식 일반 음식점업",
+"name": "(주)더늘봄",
+"checked": "2027-01-02"
+},
+"NUxEdVNiRUg0Yjh6dUNUZUVkN04rdz09": {
+"founded": 2022,
+"type": "중소기업",
+"employees": 6,
+"employees_src": "국민연금",
+"revenue": "2억 122만원",
+"revenue_eok": 2.01,
+"industry": "커피 전문점",
+"name": "(주)로우앤스윗",
+"checked": "2027-01-02"
 }
 }
 }
