@@ -32016,6 +32016,47 @@
 "industry": "커피 전문점",
 "name": "(주)로우앤스윗",
 "checked": "2027-01-02"
+},
+"WW9KU0pWUEZwOFpCNkFLK0VDT0xrUT09": {
+"industry": "제약·보건·바이오",
+"name": "다나약국",
+"checked": "2027-01-02"
+},
+"OHl4WkRnd2tJcTNQdCtOc2lZdzRWUT09": {
+"founded": 1988,
+"type": "중소기업",
+"employees": 32,
+"employees_src": "국민연금",
+"revenue": "69억 6,987만원",
+"revenue_eok": 69.7,
+"industry": "피자, 햄버거, 샌드위치 및 유사 음식점업",
+"name": "(주)세우리",
+"checked": "2027-01-02"
+},
+"Sm1ZYTd2WUhBWDgwTGgyblpEdUgvZz09": {
+"industry": "외식업·식음료",
+"name": "듀레베이커리본점",
+"checked": "2027-01-02"
+},
+"eDlSVlRjQnFaNTdtTnlaREJWajJtdz09": {
+"founded": 2010,
+"type": "기타",
+"employees": 128,
+"employees_src": "국민연금",
+"revenue": "219억 9,610만원",
+"revenue_eok": 219.96,
+"industry": "요양 병원",
+"name": "(의)동일의료재단수영나라요양병원",
+"checked": "2027-01-02"
+},
+"aGQyNXVsTWp6Rm44MTRydEVjWnZXUT09": {
+"founded": 2015,
+"type": "중소기업",
+"revenue": "120억 3,425만원",
+"revenue_eok": 120.34,
+"industry": "음ㆍ식료품 및 담배 중개업",
+"name": "(주)정담",
+"checked": "2027-01-02"
 }
 }
 }
