@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02",
+"updated": "2027-01-03",
 "source": "사람인 기업정보",
 "items": {
 "TG9PRlNGak1hV29hU3duVTc4UGFsdz09": {
@@ -32057,6 +32057,62 @@
 "industry": "음ㆍ식료품 및 담배 중개업",
 "name": "(주)정담",
 "checked": "2027-01-02"
+},
+"VkprdmhWWjRzVE9XL2pDa0lORWpkUT09": {
+"type": "중소기업",
+"employees": 10,
+"employees_src": "국민연금",
+"revenue": "2억 7,679만원",
+"revenue_eok": 2.77,
+"industry": "커피 전문점",
+"name": "소맥베이커리",
+"checked": "2027-01-03"
+},
+"TDNIbjJUd3hzRkVFVXpRVnJWTDFtQT09": {
+"founded": 2022,
+"type": "중소기업",
+"revenue": "14억 6,072만원",
+"revenue_eok": 14.61,
+"industry": "상품 종합 도매업",
+"name": "(주)마담",
+"checked": "2027-01-03"
+},
+"Z1N0alU4UmMxajdpMVpESDZCUVJ1UT09": {
+"type": "중소기업",
+"industry": "제과점업",
+"name": "송스베이커리",
+"checked": "2027-01-03"
+},
+"WnhVNEcvNjNHNlNsVVp6VDEwbUpRUT09": {
+"type": "중소기업",
+"revenue": "21억 9,728만원",
+"revenue_eok": 21.97,
+"industry": "건어물 및 젓갈류 소매업",
+"name": "경남성경 식품",
+"checked": "2027-01-03"
+},
+"cFQ1UUF3ejFrdkpheXB0TmxSbHJ3QT09": {
+"employees": 11,
+"employees_src": "국민연금",
+"industry": "외식업·식음료",
+"name": "바오하우스 광안",
+"checked": "2027-01-03"
+},
+"VmFJL2dyOTdJK0FoTC80RkNJM2tIQT09": {
+"founded": 2018,
+"employees": 10,
+"employees_src": "국민연금",
+"industry": "외식업·식음료",
+"name": "머문",
+"checked": "2027-01-03"
+},
+"WDkrVzZzZ1Rvd0VaRGNLSDAvNU0rUT09": {
+"type": "중소기업",
+"employees": 38,
+"employees_src": "국민연금",
+"industry": "외식업·식음료",
+"name": "(주)포이드캐롯",
+"checked": "2027-01-03"
 }
 }
 }
